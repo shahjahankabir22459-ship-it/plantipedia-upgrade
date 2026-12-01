@@ -1,842 +1,603 @@
 <!DOCTYPE html>
-
 <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantipedia | Explore the World of Plants</title>
 
-    <head>
+    <!-- Primary SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Explore 107 botanical species on Plantipedia. Discover flowering plants, fruit trees, indoor plants, scientific classification, habitats, and care guides."
+    >
+    <meta
+      name="keywords"
+      content="Plantipedia, botanical encyclopedia, plant species, flowers, fruit trees, botanical classification, plant identification, gardening, indoor plants"
+    >
+    <meta name="author" content="Rayaan Tasnim">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#082619">
+    <link rel="icon" type="image/svg+xml" href="assets/vectors/favicon.svg">
+    <link rel="shortcut icon" href="assets/vectors/favicon.svg">
+    <link rel="canonical" href="https://rayaantasnim.github.io/plantipedia-clone/">
 
-        <meta charset="UTF-8">
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:site_name" content="Plantipedia">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Plantipedia | Explore the World of Plants">
+    <meta
+      property="og:description"
+      content="Explore 107 botanical species on Plantipedia. Discover flowering plants, fruit trees, indoor plants, scientific classification, habitats, and care guides."
+    >
+    <meta property="og:url" content="https://rayaantasnim.github.io/plantipedia-clone/">
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80"
+    >
 
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Plantipedia | Explore the World of Plants">
+    <meta
+      name="twitter:description"
+      content="Explore 107 botanical species on Plantipedia. Discover flowering plants, fruit trees, indoor plants, scientific classification, habitats, and care guides."
+    >
+    <meta
+      name="twitter:image"
+      content="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80"
+    >
 
-        <meta name="description"
-            content="Plantipedia is a botanical encyclopedia exploring the diversity of the plant kingdom. Discover flowering plants, trees, fruits, botanical classification, habitats and cultivation.">
+    <!-- Modular Stylesheet -->
+    <link rel="stylesheet" href="styles/main.css">
 
-        <meta name="keywords"
-            content="Plantipedia, plant encyclopedia, botany, flowers, trees, plant species, botanical classification, plant identification, gardening">
+    <!-- Structured Data (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://rayaantasnim.github.io/plantipedia-clone/#website",
+            "url": "https://rayaantasnim.github.io/plantipedia-clone/",
+            "name": "Plantipedia",
+            "description": "An online botanical encyclopedia exploring 107 flowering plants, fruit trees, herbs, succulents, palms, and indoor species.",
+            "inLanguage": "en",
+            "author": {
+              "@type": "Person",
+              "name": "Rayaan Tasnim"
+            },
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://rayaantasnim.github.io/plantipedia-clone/explore.html?q={search_term_string}"
+              },
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://rayaantasnim.github.io/plantipedia-clone/#webpage",
+            "url": "https://rayaantasnim.github.io/plantipedia-clone/",
+            "name": "Plantipedia | Explore the World of Plants",
+            "description": "Discover the diversity of the plant kingdom through featured botanical profiles, interactive categories, and plant biology guides.",
+            "isPartOf": {
+              "@id": "https://rayaantasnim.github.io/plantipedia-clone/#website"
+            },
+            "inLanguage": "en",
+            "about": {
+              "@type": "Thing",
+              "name": "Botany and Plant Taxonomy"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
 
-        <meta name="author" content="Plantipedia">
+  <body id="top">
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="index.html" class="logo brand-logo" aria-label="Plantipedia Home">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0d3523"/>
+          <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+          <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+          <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+          <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+      </a>
 
-        <meta name="robots" content="index, follow">
+      <div class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+      </div>
 
-        <link rel="canonical"
-            href="https://shahjahankabir22459-ship-it.github.io/plantipedia/">
+      <button
+        type="button"
+        class="nav-search-toggle"
+        aria-label="Search plants"
+        aria-expanded="false"
+        aria-controls="nav-search-drawer"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2"/>
+          <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
 
-        <meta property="og:title"
-            content="Plantipedia | Explore the World of Plants">
+      <div id="nav-search-drawer" class="nav-search">
+        <form id="nav-search-form" class="nav-search-form" autocomplete="off">
+          <input
+            type="search"
+            id="nav-search-input"
+            class="nav-search-input"
+            placeholder="Search plants..."
+            aria-label="Quick search plants"
+            aria-autocomplete="list"
+            aria-controls="nav-search-results"
+            spellcheck="false"
+          >
+          <button type="submit">Go</button>
+          <button type="button" class="nav-search-close" aria-label="Close search">✕</button>
+        </form>
+        <div
+          id="nav-search-results"
+          class="nav-search-results"
+          role="listbox"
+          aria-label="Quick plant suggestions"
+          hidden
+        ></div>
+      </div>
+    </nav>
 
-        <meta property="og:description"
-            content="Discover the fascinating diversity of the plant kingdom through Plantipedia, an online botanical encyclopedia.">
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+    <header class="hero" id="home">
+      <div class="hero-content">
+        <span class="hero-label">THE WORLD OF BOTANY</span>
 
-        <meta property="og:type" content="website">
+        <h1>
+          Discover the Diversity
+          of the <span>Plant Kingdom.</span>
+        </h1>
 
-        <meta property="og:url"
-            content="https://shahjahankabir22459-ship-it.github.io/plantipedia/">
+        <p class="hero-description">
+          Explore the extraordinary world of plants.
+          From delicate flowers to magnificent trees,
+          discover their biology, classification,
+          habitats, ecological importance and more.
+        </p>
 
-        <meta name="theme-color" content="#082619">
+        <!-- SEARCH -->
+        <div class="search-container">
+          <form id="search-form" class="search-form" autocomplete="off">
+            <div class="search-input-wrapper">
+              <input
+                type="search"
+                id="search-input"
+                placeholder="Search for a plant..."
+                aria-label="Search for a plant"
+                aria-autocomplete="list"
+                aria-controls="search-results"
+                autocomplete="off"
+                spellcheck="false"
+              >
 
-        <title>Plantipedia | Explore the World of Plants</title>
-
-        <link rel="stylesheet" href="style.css">
-
-    </head>
-
-    <body>
-
-        <!-- =========================
-     NAVIGATION
-========================== -->
-
-        <nav class="navbar">
-
-            <a href="index.html" class="logo">
-                <span>plant</span>ipedia 🌺
-            </a>
-
-            <div class="nav-links">
-
-                <a href="#home">Home</a>
-
-                <a href="#explore">Explore</a>
-
-                <a href="#categories">Categories</a>
-
-                <a href="#about">About</a>
-
+              <button type="submit" id="search-button">
+                Search
+              </button>
             </div>
 
-            <a href="#explore" class="nav-button">
-                Explore Plants
-            </a>
+            <div
+              id="search-results"
+              class="search-results"
+              role="listbox"
+              aria-label="Plant suggestions"
+              hidden
+            ></div>
 
-        </nav>
+            <p id="search-message" role="status" aria-live="polite"></p>
+          </form>
 
-        <!-- =========================
-     HERO SECTION
-========================== -->
+          <div class="search-examples">
+            <span>Try:</span>
+            <button type="button" class="search-example" data-search="rose">Rose</button>
+            <button type="button" class="search-example" data-search="mango">Mango</button>
+            <button type="button" class="search-example" data-search="sunflower">Sunflower</button>
+          </div>
+        </div>
+      </div>
 
-        <header class="hero" id="home">
+      <div class="hero-bottom">
+        <span>AN ONLINE BOTANICAL ENCYCLOPEDIA</span>
+        <span>LEARN · EXPLORE · DISCOVER</span>
+      </div>
+    </header>
 
-            <div class="hero-content">
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+    <main>
+      <!-- INTRODUCTION -->
+      <section class="introduction" id="about">
+        <div class="section-heading">
+          <span class="section-label">WELCOME TO PLANTIPEDIA</span>
+          <h2>Every Plant Has a Story.</h2>
+          <p>
+            Plants are among the most remarkable forms
+            of life on Earth. They shape ecosystems,
+            support biodiversity and sustain countless
+            organisms.
+          </p>
+          <p>
+            Plantipedia is an educational botanical
+            encyclopedia dedicated to exploring
+            this extraordinary diversity.
+            Our goal is to make botanical knowledge
+            accessible, organized and interesting
+            for everyone.
+          </p>
+        </div>
 
-                <span class="hero-label">
-                    THE WORLD OF BOTANY
-                </span>
+        <div class="introduction-features">
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">🌿</span>
+            <h3>Discover</h3>
+            <p>
+              Explore different plant species
+              and their fascinating characteristics.
+            </p>
+          </article>
 
-                <h1>
-                    Discover the Diversity
-                    of the <span>Plant Kingdom.</span>
-                </h1>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">🔬</span>
+            <h3>Understand</h3>
+            <p>
+              Learn about plant anatomy,
+              taxonomy, reproduction and ecology.
+            </p>
+          </article>
 
-                <p class="hero-description">
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">🌍</span>
+            <h3>Explore</h3>
+            <p>
+              Understand the habitats,
+              geographical distribution and
+              ecological importance of plants.
+            </p>
+          </article>
+        </div>
+      </section>
 
-                    Explore the extraordinary world of plants.
-                    From delicate flowers to magnificent trees,
-                    discover their biology, classification,
-                    habitats, ecological importance and more.
+      <!-- TOP 3 FEATURED PLANTS -->
+      <section class="explore-section" id="explore">
+        <div class="section-heading">
+          <span class="section-label">THE COLLECTION</span>
+          <h2>Featured Plants</h2>
+          <p>
+            Begin your botanical journey with three signature species,
+            or browse our full collection of 107 cataloged plants.
+          </p>
+        </div>
 
+        <div class="plant-grid" id="plant-grid">
+          <!-- 1. IXORA -->
+          <article class="plant-card">
+            <a href="plants/ixora.html" class="plant-card-link">
+              <div class="plant-card-image">
+                <img
+                  src="https://images.pexels.com/photos/30122830/pexels-photo-30122830.jpeg"
+                  alt="Dense clusters of red Ixora coccinea flowers"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                >
+              </div>
+
+              <div class="plant-card-content">
+                <span class="plant-type">Flowering Shrub</span>
+                <h3>Ixora</h3>
+                <p class="plant-scientific"><i>Ixora coccinea</i></p>
+                <p class="plant-card-description">
+                  A tropical evergreen shrub known for its dense clusters of colourful flowers.
                 </p>
-
-                <!-- SEARCH -->
-
-                <div class="search-container">
-                    <form id="search-form" class="search-form"
-                        autocomplete="off">
-                        <div class="search-input-wrapper">
-                            <input
-                                type="search"
-                                id="search-input"
-                                placeholder="Search for a plant..."
-                                aria-label="Search for a plant"
-                                aria-autocomplete="list"
-                                aria-controls="search-results"
-                                autocomplete="off"
-                                spellcheck="false">
-
-                            <button type="submit" id="search-button">
-                                Search
-                            </button>
-                        </div>
-
-                        <div
-                            id="search-results"
-                            class="search-results"
-                            role="listbox"
-                            aria-label="Plant suggestions"
-                            hidden></div>
-
-                        <p id="search-message" role="status"
-                            aria-live="polite"></p>
-                    </form>
-
-                    <div class="search-examples">
-                        <span>Try:</span>
-                        <button type="button" class="search-example"
-                            data-search="rose">Rose</button>
-                        <button type="button" class="search-example"
-                            data-search="mango">Mango</button>
-                        <button type="button" class="search-example"
-                            data-search="sunflower">Sunflower</button>
-                    </div>
+                <div class="plant-card-footer">
+                  <span class="plant-cta-btn">
+                    <span>View Botanical Profile</span>
+                    <span class="plant-cta-arrow" aria-hidden="true">→</span>
+                  </span>
                 </div>
-
-            </div>
-
-            <div class="hero-bottom">
-
-                <span>AN ONLINE BOTANICAL ENCYCLOPEDIA</span>
-
-                <span>LEARN · EXPLORE · DISCOVER</span>
-
-            </div>
-
-        </header>
-
-        <!-- =========================
-     INTRODUCTION
-========================== -->
-
-        <main>
-
-            <section class="introduction" id="about">
-
-                <div class="section-heading">
-
-                    <span class="section-label">
-                        WELCOME TO PLANTIPEDIA
-                    </span>
-
-                    <h2>
-                        Every Plant Has a Story.
-                    </h2>
-
-                    <p>
-
-                        Plants are among the most remarkable forms
-                        of life on Earth. They shape ecosystems,
-                        support biodiversity and sustain countless
-                        organisms.
-
-                    </p>
-
-                    <p>
-
-                        Plantipedia is an educational botanical
-                        encyclopedia dedicated to exploring
-                        this extraordinary diversity.
-
-                        Our goal is to make botanical knowledge
-                        accessible, organized and interesting
-                        for everyone.
-
-                    </p>
-
-                </div>
-
-                <div class="introduction-features">
-
-                    <article class="feature">
-
-                        <span class="feature-icon">🌿</span>
-
-                        <h3>Discover</h3>
-
-                        <p>
-                            Explore different plant species
-                            and their fascinating characteristics.
-                        </p>
-
-                    </article>
-
-                    <article class="feature">
-
-                        <span class="feature-icon">🔬</span>
-
-                        <h3>Understand</h3>
-
-                        <p>
-                            Learn about plant anatomy,
-                            taxonomy, reproduction and ecology.
-                        </p>
-
-                    </article>
-
-                    <article class="feature">
-
-                        <span class="feature-icon">🌍</span>
-
-                        <h3>Explore</h3>
-
-                        <p>
-                            Understand the habitats,
-                            geographical distribution and
-                            ecological importance of plants.
-                        </p>
-
-                    </article>
-
-                </div>
-
-            </section>
-
-            <!-- =========================
-         FEATURED PLANTS
-    ========================== -->
-
-            <section class="explore-section" id="explore">
-
-                <div class="section-heading">
-
-                    <span class="section-label">
-                        THE COLLECTION
-                    </span>
-
-                    <h2>
-                        Explore the Plants
-                    </h2>
-
-                    <p>
-
-                        Begin your botanical journey by
-                        exploring the plants featured
-                        in our encyclopedia.
-
-                    </p>
-
-                </div>
-
-                <div class="plant-grid" id="plant-grid">
-
-                    <!-- IXORA -->
-
-                    <article class="plant-card">
-
-                        <a href="Plants/ixora.html"
-                            class="plant-card-image">
-
-                            <img
-                                src="https://images.pexels.com/photos/30122830/pexels-photo-30122830.jpeg"
-                                alt="Red Ixora flowers"
-                                loading="lazy">
-
-                        </a>
-
-                        <div class="plant-card-content">
-
-                            <span class="plant-type">
-                                FLOWERING SHRUB
-                            </span>
-
-                            <h3>Ixora</h3>
-
-                            <p>
-                                <i>Ixora coccinea</i>
-                            </p>
-
-                            <a href="Plants/ixora.html"
-                                class="plant-link">
-
-                                Explore plant →
-
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <!-- MANGO -->
-
-                    <article class="plant-card">
-
-                        <a href="Plants/mango.html"
-                            class="plant-card-image">
-
-                            <img
-                                src="https://thumbs.dreamstime.com/b/mature-mango-tree-heavy-fruit-clusters-mature-mango-tree-heavy-fruit-clusters-357374391.jpg"
-                                alt="Ripe mango fruits"
-                                loading="lazy">
-
-                        </a>
-
-                        <div class="plant-card-content">
-
-                            <span class="plant-type">
-                                FRUIT TREE
-                            </span>
-
-                            <h3>Mango</h3>
-
-                            <p>
-                                <i>Mangifera indica</i>
-                            </p>
-
-                            <a href="Plants/mango.html"
-                                class="plant-link">
-
-                                Explore plant →
-
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <!-- MARIGOLD -->
-
-                    <article class="plant-card">
-
-                        <a href="Plants/marigold.html"
-                            class="plant-card-image">
-
-                            <img
-                                src="https://media.istockphoto.com/id/1132589722/photo/marygold-flowers-in-the-garden.jpg?s=612x612&w=0&k=20&c=d2OxM8aS4B7DgsCPeS7ca10v3vGD4pf0FaLb2dCDo8o="
-                                alt="Orange marigold flowers"
-                                loading="lazy">
-
-                        </a>
-
-                        <div class="plant-card-content">
-
-                            <span class="plant-type">
-                                FLOWERING PLANT
-                            </span>
-
-                            <h3>Marigold</h3>
-
-                            <p>
-                                <i>Tagetes</i> spp.
-                            </p>
-
-                            <a href="Plants/marigold.html"
-                                class="plant-link">
-
-                                Explore plant →
-
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <!-- PERIWINKLE -->
-
-                    <article class="plant-card">
-
-                        <a href="Plants/periwinkle.html"
-                            class="plant-card-image">
-
-                            <img
-                                src="https://media.istockphoto.com/id/2228927148/photo/madagascar-periwinkle-plant-in-bloom.jpg?s=612x612&w=0&k=20&c=x7xjUK6UGcU_X0LEdGadcgK7nxJ7vN16QaX6uo-UsEk="
-                                alt="Pink periwinkle flowers"
-                                loading="lazy">
-
-                        </a>
-
-                        <div class="plant-card-content">
-
-                            <span class="plant-type">
-                                FLOWERING PLANT
-                            </span>
-
-                            <h3>Periwinkle</h3>
-
-                            <p>
-                                <i>Catharanthus roseus</i>
-                            </p>
-
-                            <a href="Plants/periwinkle.html"
-                                class="plant-link">
-
-                                Explore plant →
-
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <!-- ROSE -->
-
-                    <article class="plant-card">
-
-                        <a href="Plants/rose.html"
-                            class="plant-card-image">
-
-                            <img
-                                src="https://images.pexels.com/photos/56866/garden-rose-red-pink-56866.jpeg"
-                                alt="Beautiful red rose"
-                                loading="lazy">
-
-                        </a>
-
-                        <div class="plant-card-content">
-
-                            <span class="plant-type">
-                                FLOWERING SHRUB
-                            </span>
-
-                            <h3>Rose</h3>
-
-                            <p>
-                                <i>Rosa</i> spp.
-                            </p>
-
-                            <a href="Plants/rose.html"
-                                class="plant-link">
-
-                                Explore plant →
-
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <!-- SUNFLOWER -->
-
-                    <article class="plant-card">
-
-                        <a href="Plants/sunflower.html"
-                            class="plant-card-image">
-
-                            <img
-                                src="https://media.istockphoto.com/id/182776799/photo/field-of-sunflowers.jpg?s=612x612&w=0&k=20&c=OXAY03tI06hyJoRWF6qG1doqkhfxbtz0Kywt15S2KdU="
-                                alt="Yellow sunflower"
-                                loading="lazy">
-
-                        </a>
-
-                        <div class="plant-card-content">
-
-                            <span class="plant-type">
-                                FLOWERING PLANT
-                            </span>
-
-                            <h3>Sunflower</h3>
-
-                            <p>
-                                <i>Helianthus annuus</i>
-                            </p>
-
-                            <a href="Plants/sunflower.html"
-                                class="plant-link">
-
-                                Explore plant →
-
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </section>
-
-            <!-- =========================
-         CATEGORIES
-    ========================== -->
-
-            <section class="categories-section" id="categories">
-
-                <div class="section-heading">
-
-                    <span class="section-label">
-                        EXPLORE THE PLANT KINGDOM
-                    </span>
-
-                    <h2>
-                        Discover by Category
-                    </h2>
-
-                    <p>
-
-                        The plant kingdom contains an
-                        extraordinary variety of life forms.
-                        Explore some of its major groups.
-
-                    </p>
-
-                </div>
-
-                <div class="category-grid">
-
-                    <article class="category-card">
-
-                        <span>🌺</span>
-
-                        <h3>Flowering Plants</h3>
-
-                        <p>
-                            Discover the diversity of
-                            angiosperms and their flowers.
-                        </p>
-
-                    </article>
-
-                    <article class="category-card">
-
-                        <span>🌳</span>
-
-                        <h3>Trees</h3>
-
-                        <p>
-                            Explore woody perennial plants
-                            and their ecological importance.
-                        </p>
-
-                    </article>
-
-                    <article class="category-card">
-
-                        <span>🍃</span>
-
-                        <h3>Herbs & Shrubs</h3>
-
-                        <p>
-                            Learn about smaller plants,
-                            their characteristics and uses.
-                        </p>
-
-                    </article>
-
-                    <article class="category-card">
-
-                        <span>🍎</span>
-
-                        <h3>Fruit Plants</h3>
-
-                        <p>
-                            Explore fruit-producing plants
-                            and their botanical properties.
-                        </p>
-
-                    </article>
-
-                    <article class="category-card">
-
-                        <span>🌵</span>
-
-                        <h3>Succulents</h3>
-
-                        <p>
-                            Discover plants adapted to
-                            dry environments.
-                        </p>
-
-                    </article>
-
-                    <article class="category-card">
-
-                        <span>🌿</span>
-
-                        <h3>Climbers & Creepers</h3>
-
-                        <p>
-                            Explore plants with specialized
-                            climbing and spreading habits.
-                        </p>
-
-                    </article>
-
-                </div>
-
-            </section>
-
-            <!-- =========================
-         BOTANICAL KNOWLEDGE
-    ========================== -->
-
-            <section class="knowledge-section">
-
-                <div class="section-heading">
-
-                    <span class="section-label">
-                        BEYOND IDENTIFICATION
-                    </span>
-
-                    <h2>
-                        Understand the Science of Plants
-                    </h2>
-
-                    <p>
-
-                        Botanical knowledge goes far beyond
-                        identifying a plant. Every species
-                        has a unique evolutionary history,
-                        biological structure and ecological role.
-
-                    </p>
-
-                </div>
-
-                <div class="knowledge-grid">
-
-                    <article class="knowledge-card">
-
-                        <h3>Botanical Classification</h3>
-
-                        <p>
-
-                            Discover how plants are classified
-                            into kingdoms, divisions, classes,
-                            orders, families, genera and species.
-
-                        </p>
-
-                    </article>
-
-                    <article class="knowledge-card">
-
-                        <h3>Plant Morphology</h3>
-
-                        <p>
-
-                            Study the structure and form of
-                            roots, stems, leaves, flowers,
-                            fruits and seeds.
-
-                        </p>
-
-                    </article>
-
-                    <article class="knowledge-card">
-
-                        <h3>Habitat & Distribution</h3>
-
-                        <p>
-
-                            Explore where plants naturally
-                            occur and how environmental
-                            conditions influence their growth.
-
-                        </p>
-
-                    </article>
-
-                    <article class="knowledge-card">
-
-                        <h3>Ecology & Evolution</h3>
-
-                        <p>
-
-                            Understand the relationships
-                            between plants, their environments
-                            and other living organisms.
-
-                        </p>
-
-                    </article>
-
-                </div>
-
-            </section>
-
-            <!-- =========================
-         ABOUT SECTION
-    ========================== -->
-
-            <section class="mission-section">
-
-                <div class="mission-content">
-
-                    <span class="section-label">
-                        OUR MISSION
-                    </span>
-
-                    <h2>
-                        Making Botanical Knowledge
-                        Accessible to Everyone.
-                    </h2>
-
-                    <p>
-
-                        Plantipedia aims to become a comprehensive
-                        and reliable online resource for
-                        understanding the plant kingdom.
-
-                        From familiar garden flowers to
-                        fascinating tropical species,
-                        every plant deserves to be explored.
-
-                    </p>
-
-                    <a href="#explore" class="mission-button">
-
-                        Start Exploring →
-
-                    </a>
-
-                </div>
-
-            </section>
-
-        </main>
-
-        <!-- =========================
-     FOOTER
-========================== -->
-
-        <footer class="site-footer">
-
-            <div class="footer-content">
-
-                <div class="footer-main">
-
-                    <h2>
-                        🌺 Plantipedia
-                    </h2>
-
-                    <p class="footer-description">
-
-                        Exploring the fascinating world
-                        of plants, one species at a time.
-
-                    </p>
-
-                </div>
-
-                <div class="footer-links">
-
-                    <div>
-
-                        <h3>Explore</h3>
-
-                        <a href="#home">Home</a>
-
-                        <a href="#explore">Plants</a>
-
-                        <a href="#categories">Categories</a>
-
-                        <a href="#about">About</a>
-
-                    </div>
-
-                    <div>
-
-                        <h3>Featured Plants</h3>
-
-                        <a href="Plants/ixora.html">Ixora</a>
-
-                        <a href="Plants/mango.html">Mango</a>
-
-                        <a href="Plants/rose.html">Rose</a>
-
-                        <a href="Plants/sunflower.html">Sunflower</a>
-
-                    </div>
-
-                    <div>
-
-                        <h3>Information</h3>
-
-                        <a href="#about">Our Mission</a>
-
-                        <a href="#categories">Botany</a>
-
-                        <a href="#explore">Plant Collection</a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="footer-divider"></div>
-
-            <div class="disclaimer">
-
-                <h3>Disclaimer</h3>
-
-                <p>
-
-                    Plantipedia is an educational and informational
-                    botanical resource. Information presented on
-                    this website is intended for general educational
-                    purposes and should not replace professional
-                    scientific or medical advice.
-
-                    All third-party photographs and materials
-                    remain the property of their respective owners
-                    and are subject to their applicable licenses.
-
+              </div>
+            </a>
+          </article>
+
+          <!-- 2. MANGO -->
+          <article class="plant-card">
+            <a href="plants/mango.html" class="plant-card-link">
+              <div class="plant-card-image">
+                <img
+                  src="https://images.pexels.com/photos/918643/pexels-photo-918643.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Ripe tropical mango fruits from Mangifera indica"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                >
+              </div>
+
+              <div class="plant-card-content">
+                <span class="plant-type">Fruit Tree</span>
+                <h3>Mango</h3>
+                <p class="plant-scientific"><i>Mangifera indica</i></p>
+                <p class="plant-card-description">
+                  A tropical evergreen tree cultivated for its delicious edible fruits.
                 </p>
+                <div class="plant-card-footer">
+                  <span class="plant-cta-btn">
+                    <span>View Botanical Profile</span>
+                    <span class="plant-cta-arrow" aria-hidden="true">→</span>
+                  </span>
+                </div>
+              </div>
+            </a>
+          </article>
 
+          <!-- 3. ROSE -->
+          <article class="plant-card">
+            <a href="plants/rose.html" class="plant-card-link">
+              <div class="plant-card-image">
+                <img
+                  src="https://images.pexels.com/photos/56866/garden-rose-red-pink-56866.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Blooming red garden rose from genus Rosa"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                >
+              </div>
+
+              <div class="plant-card-content">
+                <span class="plant-type">Flowering Shrub</span>
+                <h3>Rose</h3>
+                <p class="plant-scientific"><i>Rosa</i> spp.</p>
+                <p class="plant-card-description">
+                  A famous flowering plant cultivated for its beautiful and fragrant flowers.
+                </p>
+                <div class="plant-card-footer">
+                  <span class="plant-cta-btn">
+                    <span>View Botanical Profile</span>
+                    <span class="plant-cta-arrow" aria-hidden="true">→</span>
+                  </span>
+                </div>
+              </div>
+            </a>
+          </article>
+        </div>
+
+        <div class="explore-actions">
+          <a href="explore.html" class="explore-all-btn">
+            Explore All 107 Plants →
+          </a>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE CATEGORIES -->
+      <section class="categories-section" id="categories">
+        <div class="section-heading">
+          <span class="section-label">EXPLORE THE PLANT KINGDOM</span>
+          <h2>Discover by Category</h2>
+          <p>
+            Select any botanical group below to filter the full
+            Plantipedia encyclopedia collection.
+          </p>
+        </div>
+
+        <div class="category-grid">
+          <a href="explore.html?category=flowering-plants" class="category-card">
+            <span class="category-card-icon" aria-hidden="true">🌺</span>
+            <h3>Flowering Plants</h3>
+            <p>
+              Discover ornamental angiosperms, flowering shrubs,
+              aquatic blooms, and tropical blossoms.
+            </p>
+            <div class="category-card-footer">
+              <span data-category-count="flowering-plants">Species</span>
+              <span>Filter →</span>
             </div>
+          </a>
 
-            <div class="copyright">
-
-                &copy; 2026 Plantipedia.
-                All rights reserved.
-
+          <a href="explore.html?category=fruit-plants" class="category-card">
+            <span class="category-card-icon" aria-hidden="true">🍎</span>
+            <h3>Fruit Plants</h3>
+            <p>
+              Explore fruit-bearing trees, shrubs, palms, vines,
+              and tropical fruiting species.
+            </p>
+            <div class="category-card-footer">
+              <span data-category-count="fruit-plants">Species</span>
+              <span>Filter →</span>
             </div>
+          </a>
 
-        </footer>
+          <a href="explore.html?category=trees-palms" class="category-card">
+            <span class="category-card-icon" aria-hidden="true">🌳</span>
+            <h3>Trees &amp; Palms</h3>
+            <p>
+              Explore woody perennial trees, medicinal canopy
+              species, and tropical palms.
+            </p>
+            <div class="category-card-footer">
+              <span data-category-count="trees-palms">Species</span>
+              <span>Filter →</span>
+            </div>
+          </a>
 
-        <!-- =========================
-     ADVANCED SEARCH ENGINE
-========================== -->
-<script src="script.js"></script>
+          <a href="explore.html?category=herbs-shrubs" class="category-card">
+            <span class="category-card-icon" aria-hidden="true">🍃</span>
+            <h3>Herbs &amp; Shrubs</h3>
+            <p>
+              Learn about culinary herbs, medicinal plants,
+              ornamental shrubs, and leafy greens.
+            </p>
+            <div class="category-card-footer">
+              <span data-category-count="herbs-shrubs">Species</span>
+              <span>Filter →</span>
+            </div>
+          </a>
 
-    </body>
+          <a href="explore.html?category=succulents-cacti" class="category-card">
+            <span class="category-card-icon" aria-hidden="true">🌵</span>
+            <h3>Succulents &amp; Cacti</h3>
+            <p>
+              Discover drought-tolerant succulents, desert roses,
+              and water-storing cacti.
+            </p>
+            <div class="category-card-footer">
+              <span data-category-count="succulents-cacti">Species</span>
+              <span>Filter →</span>
+            </div>
+          </a>
 
+          <a href="explore.html?category=indoor-climbers" class="category-card">
+            <span class="category-card-icon" aria-hidden="true">🌿</span>
+            <h3>Indoor &amp; Climbers</h3>
+            <p>
+              Explore popular houseplants alongside vigorous
+              climbing vines and creepers.
+            </p>
+            <div class="category-card-footer">
+              <span data-category-count="indoor-climbers">Species</span>
+              <span>Filter →</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- BOTANICAL KNOWLEDGE -->
+      <section class="knowledge-section">
+        <div class="section-heading">
+          <span class="section-label">BEYOND IDENTIFICATION</span>
+          <h2>Understand the Science of Plants</h2>
+          <p>
+            Botanical knowledge goes far beyond identifying a plant.
+            Every species has a unique evolutionary history,
+            biological structure and ecological role.
+          </p>
+        </div>
+
+        <div class="knowledge-grid">
+          <article class="knowledge-card">
+            <h3>Botanical Classification</h3>
+            <p>
+              Discover how plants are classified into kingdoms,
+              divisions, classes, orders, families, genera and species.
+            </p>
+          </article>
+
+          <article class="knowledge-card">
+            <h3>Plant Morphology</h3>
+            <p>
+              Study the structure and form of roots, stems,
+              leaves, flowers, fruits and seeds.
+            </p>
+          </article>
+
+          <article class="knowledge-card">
+            <h3>Habitat &amp; Distribution</h3>
+            <p>
+              Explore where plants naturally occur and how
+              environmental conditions influence their growth.
+            </p>
+          </article>
+
+          <article class="knowledge-card">
+            <h3>Ecology &amp; Evolution</h3>
+            <p>
+              Understand the relationships between plants,
+              their environments and other living organisms.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- MISSION SECTION -->
+      <section class="mission-section">
+        <div class="mission-content">
+          <span class="section-label">OUR MISSION</span>
+          <h2>
+            Making Botanical Knowledge
+            Accessible to Everyone.
+          </h2>
+          <p>
+            Plantipedia aims to become a comprehensive and reliable
+            online resource for understanding the plant kingdom.
+            From familiar garden flowers to fascinating tropical
+            species, every plant deserves to be explored.
+          </p>
+          <a href="explore.html" class="mission-button">
+            Start Exploring →
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================
+         UNIFIED FOOTER
+    ========================== -->
+    <footer class="plantipedia-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo brand-logo-footer" aria-label="Plantipedia Home">
+            <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="16" fill="#0d3523"/>
+              <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+              <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+              <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+              <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+          </a>
+          <p>
+            Discover the beauty, diversity, and importance of the
+            plant kingdom. Explore nature, one plant at a time.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="explore.html">All Plants (107)</a>
+          <a href="#categories">Categories</a>
+          <a href="#about">About</a>
+        </div>
+
+        <div class="footer-links">
+          <h3>Featured Species</h3>
+          <a href="plants/ixora.html">Ixora</a>
+          <a href="plants/mango.html">Mango</a>
+          <a href="plants/rose.html">Rose</a>
+          <a href="#top">Back to Top ↑</a>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer">
+        <p>
+          Plantipedia is an educational botanical resource intended for
+          general informational purposes and does not replace
+          professional scientific or medical advice. Third-party
+          photographs remain the property of their respective owners.
+        </p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Plantipedia. All rights reserved.</p>
+        <span>Made for nature lovers 🌱</span>
+      </div>
+    </footer>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
 </html>

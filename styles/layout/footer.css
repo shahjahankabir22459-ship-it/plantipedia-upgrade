@@ -1,0 +1,147 @@
+/* =========================================================
+   PLANTIPEDIA — Unified Site Footer
+========================================================= */
+
+.plantipedia-footer {
+    position: relative;
+    margin-top: 100px;
+    padding: 55px 8% 25px;
+    background: linear-gradient(135deg, #04150e, #09291b, #061b13);
+    border-top: 1px solid rgba(165, 255, 155, 0.18);
+    overflow: hidden;
+}
+
+.plantipedia-footer::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    top: -180px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(104, 215, 123, 0.1);
+    filter: blur(80px);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.footer-main {
+    position: relative;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    max-width: 1150px;
+    margin: auto;
+    padding-bottom: 40px;
+}
+
+.footer-brand .brand-logo-footer {
+    margin-bottom: 16px;
+    font-size: 1.65rem;
+}
+
+.footer-brand .brand-logo-footer .brand-mark {
+    width: 32px;
+    height: 32px;
+}
+
+.footer-brand p {
+    max-width: 360px;
+    color: #a9c4b0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.footer-links h3 {
+    color: #e8f5e9;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.footer-links a {
+    width: fit-content;
+    color: #a9c4b0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #a5ff9b;
+    transform: translateX(5px);
+}
+
+.footer-disclaimer {
+    position: relative;
+    max-width: 1150px;
+    margin: 0 auto 25px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(165, 255, 155, 0.12);
+}
+
+.footer-disclaimer p {
+    color: #779582;
+    font-size: 12.5px;
+    line-height: 1.75;
+}
+
+.footer-bottom {
+    position: relative;
+    max-width: 1150px;
+    margin: auto;
+    padding-top: 18px;
+    border-top: 1px solid rgba(165, 255, 155, 0.12);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-bottom p,
+.footer-bottom span {
+    color: #779582;
+    font-size: 12px;
+    margin: 0;
+}
+
+@media (max-width: 1000px) {
+    .footer-main {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 700px) {
+    .plantipedia-footer {
+        padding: 45px 7% 20px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 25px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 400px) {
+    .footer-main {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+}

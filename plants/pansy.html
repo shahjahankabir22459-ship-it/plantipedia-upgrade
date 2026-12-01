@@ -1,517 +1,343 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Pansy (Viola × wittrockiana) | Plantipedia</title>
-    <meta name="description" content="Discover Pansy, Viola × wittrockiana. Explore its botanical description, classification, habitat, ecology, uses, cultivation and interesting facts.">
-    <link rel="stylesheet" href="../style.css">
 
-    <style>
-        /* Article layout */
+    <!-- Primary SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Discover Pansy, Viola × wittrockiana. Explore its botanical description, classification, habitat, ecology, uses, cultivation and interesting facts."
+    >
+    <meta
+      name="keywords"
+      content="Pansy, Viola × wittrockiana, Garden Pansy, Heartsease, Flowering Plant, Violaceae, Plantipedia, botany, plant care, botanical classification"
+    >
+    <meta name="author" content="Rayaan Tasnim">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#082619">
+    <link rel="icon" type="image/svg+xml" href="../assets/vectors/favicon.svg">
+    <link rel="shortcut icon" href="../assets/vectors/favicon.svg">
+    <link rel="canonical" href="https://rayaantasnim.github.io/plantipedia-clone/plants/pansy.html">
 
-        .article-container {
-            width: min(1100px, 92%);
-            margin: 110px auto 60px;
-        }
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:site_name" content="Plantipedia">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Pansy (Viola × wittrockiana) | Plantipedia">
+    <meta
+      property="og:description"
+      content="Discover Pansy, Viola × wittrockiana. Explore its botanical description, classification, habitat, ecology, uses, cultivation and interesting facts."
+    >
+    <meta property="og:url" content="https://rayaantasnim.github.io/plantipedia-clone/plants/pansy.html">
+    <meta property="og:image" content="https://images.pexels.com/photos/23961442/pexels-photo-23961442.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
 
-        .article-header {
-            margin-bottom: 30px;
-        }
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Pansy (Viola × wittrockiana) | Plantipedia">
+    <meta
+      name="twitter:description"
+      content="Discover Pansy, Viola × wittrockiana. Explore its botanical description, classification, habitat, ecology, uses, cultivation and interesting facts."
+    >
+    <meta name="twitter:image" content="https://images.pexels.com/photos/23961442/pexels-photo-23961442.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
 
-        .article-header h1 {
-            font-size: clamp(2.4rem, 5vw, 3.8rem);
-            color: var(--primary);
-            margin-bottom: 8px;
-        }
+    <!-- Modular Stylesheet -->
+    <link rel="stylesheet" href="../styles/main.css">
 
-        .scientific-name {
-            font-size: 1.15rem;
-            color: var(--text-secondary);
-            font-style: italic;
-        }
-
-        .article-layout {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) 310px;
-            gap: 35px;
-            align-items: start;
-        }
-
-        .article-content {
-            min-width: 0;
-        }
-
-        .article-content section {
-            margin-bottom: 35px;
-            scroll-margin-top: 100px;
-        }
-
-        .article-content h2 {
-            color: var(--primary);
-            font-size: 1.65rem;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 10px;
-            margin-bottom: 16px;
-        }
-
-        .article-content p {
-            color: var(--text-primary);
-            line-height: 1.85;
-            margin-bottom: 15px;
-        }
-
-        .article-content ul {
-            padding-left: 25px;
-            line-height: 1.9;
-            color: var(--text-primary);
-        }
-
-        .plant-image {
-            margin: 25px 0;
-        }
-
-        .plant-image img {
-            display: block;
-            width: 100%;
-            max-height: 430px;
-            object-fit: cover;
-            border-radius: 14px;
-            border: 1px solid var(--border);
-        }
-
-        .plant-image figcaption {
-            text-align: center;
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            margin-top: 9px;
-        }
-
-        /* Table of contents */
-
-        .article-toc {
-            background: rgba(165, 255, 155, 0.06);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 20px;
-            margin: 25px 0;
-        }
-
-        .article-toc h3 {
-            color: var(--primary);
-            margin-bottom: 10px;
-        }
-
-        .article-toc ol {
-            padding-left: 22px;
-            line-height: 1.9;
-        }
-
-        .article-toc a {
-            color: var(--text-primary);
-            text-decoration: none;
-        }
-
-        .article-toc a:hover {
-            color: var(--primary);
-        }
-
-        /* Botanical profile card */
-
-        .plant-infobox {
-            position: sticky;
-            top: 100px;
-            height: calc(100vh - 125px);
-            overflow-y: auto;
-            overflow-x: hidden;
-            padding: 0;
-            border: 1px solid rgba(165, 255, 155, 0.2);
-            border-radius: 22px;
-            background: linear-gradient(
-                160deg,
-                rgba(20, 65, 43, 0.98),
-                rgba(6, 27, 19, 0.98)
-            );
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
-            scrollbar-width: thin;
-            scrollbar-color: #6baf75 transparent;
-        }
-
-        .plant-infobox::-webkit-scrollbar {
-            width: 6px;
-        }
-
-        .plant-infobox::-webkit-scrollbar-track {
-            background: transparent;
-        }
-
-        .plant-infobox::-webkit-scrollbar-thumb {
-            background: #6baf75;
-            border-radius: 10px;
-        }
-
-        .plant-info-heading {
-            padding: 22px 20px 18px;
-            background: linear-gradient(135deg, #66521b, #3b3514);
-            border-bottom: 1px solid rgba(255, 220, 120, 0.18);
-        }
-
-        .plant-info-heading span {
-            display: block;
-            color: #ffe18a;
-            font-size: 0.72rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 7px;
-        }
-
-        .plant-info-heading h2 {
-            color: #ffffff;
-            font-size: 1.8rem;
-            margin: 0;
-        }
-
-        .plant-info-heading p {
-            color: #f2e5bc;
-            font-style: italic;
-            margin: 5px 0 0;
-            font-size: 0.95rem;
-        }
-
-        .plant-info-image {
-            padding: 14px 14px 0;
-        }
-
-        .plant-info-image img {
-            display: block;
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            border-radius: 14px;
-        }
-
-        .plant-info-details {
-            padding: 18px 14px;
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-        }
-
-        .info-item {
-            min-height: 78px;
-            padding: 12px;
-            background: rgba(255, 220, 120, 0.055);
-            border: 1px solid rgba(255, 220, 120, 0.12);
-            border-radius: 12px;
-            transition: 0.25s ease;
-        }
-
-        .info-item:hover {
-            background: rgba(255, 220, 120, 0.12);
-            transform: translateY(-3px);
-        }
-
-        .info-item span {
-            display: block;
-            color: #d6c58d;
-            font-size: 0.72rem;
-            margin-bottom: 7px;
-            text-transform: uppercase;
-            letter-spacing: 0.7px;
-        }
-
-        .info-item strong {
-            display: block;
-            color: #fff5d8;
-            font-size: 0.91rem;
-            line-height: 1.4;
-            font-weight: 600;
-        }
-
-        .plant-info-footer {
-            padding: 13px 18px;
-            border-top: 1px solid rgba(255, 220, 120, 0.15);
-            color: #ffe18a;
-            font-size: 0.78rem;
-            text-align: center;
-            letter-spacing: 1px;
-        }
-
-        /* Highlight box */
-
-        .fact-box {
-            padding: 18px;
-            margin: 20px 0;
-            border-left: 4px solid var(--primary);
-            background: rgba(165, 255, 155, 0.07);
-            border-radius: 0 10px 10px 0;
-        }
-
-        .fact-box strong {
-            color: var(--primary);
-        }
-
-        @media (max-width: 800px) {
-            .article-layout {
-                grid-template-columns: 1fr;
+    <!-- Structured Data (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "TechArticle",
+            "@id": "https://rayaantasnim.github.io/plantipedia-clone/plants/pansy.html#article",
+            "headline": "Pansy (Viola × wittrockiana) | Plantipedia",
+            "name": "Pansy (Viola × wittrockiana)",
+            "description": "Discover Pansy, Viola × wittrockiana. Explore its botanical description, classification, habitat, ecology, uses, cultivation and interesting facts.",
+            "image": "https://images.pexels.com/photos/23961442/pexels-photo-23961442.jpeg?auto=compress&cs=tinysrgb&w=1200",
+            "mainEntityOfPage": "https://rayaantasnim.github.io/plantipedia-clone/plants/pansy.html",
+            "inLanguage": "en",
+            "articleSection": "Flowering Plant",
+            "keywords": "Pansy, Viola × wittrockiana, Garden Pansy, Heartsease, Flowering Plant, Violaceae, Plantipedia, botany, plant care, botanical classification",
+            "author": {
+              "@type": "Person",
+              "name": "Rayaan Tasnim"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Plantipedia",
+              "url": "https://rayaantasnim.github.io/plantipedia-clone/"
+            },
+            "about": {
+              "@type": "Thing",
+              "name": "Pansy",
+              "alternateName": [
+                "Viola × wittrockiana",
+                "Garden Pansy",
+                "Heartsease"
+              ],
+              "description": "A compact ornamental plant with colourful flowers and characteristic dark markings."
             }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Flowering Plants",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/explore.html?category=flowering-plants"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Pansy",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/plants/pansy.html"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the botanical classification and origin of Pansy?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Its scientific name is Viola × wittrockiana. It belongs to the botanical family Violaceae. Plant type: Cool-season garden hybrid. Native range: Cultivated hybrid; derived from European Viola species."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What sunlight and soil conditions does Pansy need?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sunlight: Full sun to partial shade"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How should Pansy be watered and propagated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Propagation: Seeds; nursery transplants"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are other common names for Pansy?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Pansy (Viola × wittrockiana) is also known as Garden Pansy, Heartsease."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
 
-            .plant-infobox {
-                position: static;
-                height: auto;
-                max-height: none;
-                overflow: visible;
-                grid-row: 1;
-            }
-
-            .plant-info-image img {
-                height: 260px;
-            }
-        }
-    
-
-        /* Plantipedia article footer */
-
-        .plantipedia-footer {
-            position: relative;
-            margin-top: 100px;
-            padding: 55px 8% 20px;
-            background: linear-gradient(135deg, #04150e, #09291b, #061b13);
-            border-top: 1px solid rgba(165, 255, 155, 0.18);
-            overflow: hidden;
-        }
-
-        .plantipedia-footer::before {
-            content: "";
-            position: absolute;
-            width: 300px;
-            height: 300px;
-            top: -180px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: rgba(104, 215, 123, 0.10);
-            filter: blur(80px);
-            border-radius: 50%;
-            pointer-events: none;
-        }
-
-        .footer-main {
-            position: relative;
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr;
-            gap: 60px;
-            max-width: 1150px;
-            margin: auto;
-            padding-bottom: 45px;
-        }
-
-        .footer-brand h2 {
-            color: #a5ff9b;
-            font-size: 28px;
-            font-weight: 700;
-            letter-spacing: 1px;
-            margin-bottom: 16px;
-        }
-
-        .footer-brand p {
-            max-width: 350px;
-            color: #a9c4b0;
-            font-size: 14px;
-            line-height: 1.8;
-        }
-
-        .footer-links {
-            display: flex;
-            flex-direction: column;
-            gap: 13px;
-        }
-
-        .footer-links h3 {
-            color: #e8f5e9;
-            font-size: 16px;
-            margin-bottom: 7px;
-        }
-
-        .footer-links a {
-            width: fit-content;
-            color: #a9c4b0;
-            text-decoration: none;
-            font-size: 14px;
-            transition: color 0.3s ease, transform 0.3s ease;
-        }
-
-        .footer-links a:hover {
-            color: #a5ff9b;
-            transform: translateX(5px);
-        }
-
-        .footer-bottom {
-            position: relative;
-            max-width: 1150px;
-            margin: auto;
-            padding-top: 20px;
-            border-top: 1px solid rgba(165, 255, 155, 0.12);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 15px;
-        }
-
-        .footer-bottom p,
-        .footer-bottom span {
-            color: #779582;
-            font-size: 12px;
-            margin: 0;
-        }
-
-        @media (max-width: 700px) {
-            .plantipedia-footer {
-                padding: 45px 7% 20px;
-            }
-
-            .footer-main {
-                grid-template-columns: 1fr 1fr;
-                gap: 35px 25px;
-            }
-
-            .footer-brand {
-                grid-column: 1 / -1;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                text-align: center;
-            }
-        }
-
-        @media (max-width: 400px) {
-            .footer-main {
-                grid-template-columns: 1fr;
-            }
-
-            .footer-brand {
-                grid-column: auto;
-            }
-        }
-
-    
-        /* Plant-specific botanical profile palette */
-        .plant-info-heading { background: linear-gradient(135deg, #54418c,#29224e); border-bottom-color: #c9b8ff55; }
-        .plant-info-heading span, .plant-info-footer { color: #c9b8ff; }
-        .plant-info-heading p { color: #f4eafa; }
-        .info-item { background: #c9b8ff12; border-color: #c9b8ff30; }
-        .info-item span { color: #c9b8ff; }
-        .info-item strong { font-size: 0.86rem; }
-        .info-item.main-uses strong { font-size: 0.72rem; line-height: 1.3; }
-
-    </style>
-</head>
-<body>
-
+  <body id="top">
     <!-- Navigation -->
     <header class="navbar">
-        <a href="../index.html" class="logo">Plantipedia 🌺</a>
-        <nav class="nav-links">
-            <a href="../index.html">Home</a>
-            <a href="../index.html#plants">Plants</a>
-            <a href="../index.html#categories">Categories</a>
-            <a href="../index.html#about">About</a>
-        </nav>
+      <a href="../index.html" class="logo brand-logo" aria-label="Plantipedia Home">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0d3523"/>
+          <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+          <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+          <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+          <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../explore.html">Explore</a>
+        <a href="../index.html#categories">Categories</a>
+        <a href="../index.html#about">About</a>
+      </nav>
+      <button
+        type="button"
+        class="nav-search-toggle"
+        aria-label="Search plants"
+        aria-expanded="false"
+        aria-controls="nav-search-drawer"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2"/>
+          <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div id="nav-search-drawer" class="nav-search">
+        <form id="nav-search-form" class="nav-search-form" autocomplete="off">
+          <input type="search" id="nav-search-input" class="nav-search-input" placeholder="Search plants..." aria-label="Quick search plants" aria-autocomplete="list" aria-controls="nav-search-results" spellcheck="false">
+          <button type="submit">Go</button>
+          <button type="button" class="nav-search-close" aria-label="Close search">✕</button>
+        </form>
+        <div id="nav-search-results" class="nav-search-results" role="listbox" aria-label="Quick plant suggestions" hidden></div>
+      </div>
     </header>
-
     <main class="article-container">
-        <header class="article-header">
-            <h1>Pansy</h1>
-            <p class="scientific-name">Viola × wittrockiana</p>
-        </header>
-
-        <div class="article-layout">
-            <article class="article-content">
-<section id="introduction">
-<h2>Introduction</h2>
-<p>The garden pansy (<em>Viola × wittrockiana</em>) is a popular cool-season ornamental hybrid valued for its large, colourful flowers and compact growth. Its blooms often have contrasting patches or markings that resemble a face.</p>
-<p>Pansies are widely planted in beds, borders, window boxes and containers. They are especially useful for adding colour during cooler months when many heat-loving annuals are not flowering.</p>
-<figure class="plant-image"><img src="https://images.pexels.com/photos/23961442/pexels-photo-23961442.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Pansy flower in bloom" loading="lazy"><figcaption>Pansy (Viola × wittrockiana) in flower.</figcaption></figure>
-</section>
-<nav class="article-toc" aria-label="Table of contents"><h3>Contents</h3><ol><li><a href="#description">Botanical description</a></li><li><a href="#classification">Scientific classification</a></li><li><a href="#habitat">Habitat and distribution</a></li><li><a href="#ecology">Ecology and pollination</a></li><li><a href="#uses">Uses and importance</a></li><li><a href="#cultivation">Cultivation and care</a></li><li><a href="#facts">Interesting facts</a></li></ol></nav><section id="description">
-<h2>Botanical description</h2>
-<p>Pansies are usually compact, short-lived perennials grown as annuals or biennials. Plants commonly form low clumps with branching stems and rounded to oval leaves with toothed margins.</p>
-<p>Each flower has five petals arranged in a distinctive pattern, often with a broad lower petal and contrasting dark markings. Modern cultivars vary greatly in flower size, colour and pattern.</p>
-<figure class="plant-image"><img src="https://images.pexels.com/photos/7815225/pexels-photo-7815225.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Close-up or second view of Pansy" loading="lazy"><figcaption>A closer view of Pansy and its floral features.</figcaption></figure>
-</section>
-<section id="classification">
-<h2>Scientific classification</h2>
-<p>Garden pansy belongs to the violet family, <em>Violaceae</em>. It is a cultivated hybrid in the genus <em>Viola</em>. Its broader classification is Kingdom Plantae; Angiosperms; Eudicots; Order Malpighiales; Family Violaceae; Genus <em>Viola</em>; Hybrid <em>Viola × wittrockiana</em>.</p>
-</section>
-<section id="habitat">
-<h2>Habitat and distribution</h2>
-<p>Garden pansies are cultivated worldwide and are not a naturally occurring wild species with a single native range. They were developed through hybridisation of several European violet species.</p>
-<p>They perform best in cool, bright conditions. In hot climates, plants are usually grown through the cool season and may decline when temperatures rise.</p>
-</section>
-<section id="ecology">
-<h2>Ecology and pollination</h2>
-<p>Pansy flowers can be visited by bees and other insects, although flower form and weather influence pollinator access. Their nectar and pollen can contribute to resources in ornamental gardens.</p>
-<p>As cultivated hybrids, pansies are maintained mainly through horticultural propagation and seed production rather than as a distinct wild ecological population.</p>
-</section>
-<section id="uses">
-<h2>Uses and importance</h2>
-<p>Pansies are grown mainly for their colourful flowers and long cool-season display.</p>
-<p>They are suitable for flower beds, edging, hanging baskets, window boxes and patio containers. Some pansy flowers are used as edible decorations, but only flowers positively identified as edible and grown without unsuitable pesticides should be eaten.</p>
-</section>
-<section id="cultivation">
-<h2>Cultivation and care</h2>
-<p>Plant pansies in fertile, moisture-retentive but well-drained soil. Provide full sun in cool weather and partial shade where afternoons are warm.</p>
-<p>Water consistently without waterlogging. Remove faded flowers to encourage continued blooming, and use a balanced, moderate fertilizer. In Bangladesh, they are best treated as a cool-season ornamental and protected from intense heat.</p>
-</section>
-<section id="facts">
-<h2>Interesting facts</h2>
-<p>The dark markings on many pansy flowers are sometimes called a “face”. The name pansy is linked to a French word associated with thought or remembrance. Garden pansies have been bred into a huge range of colours and patterns.</p>
-</section>
-
-</article>
-
-            <!-- Botanical profile card: same structure and classes as the Sunflower template -->
-            <aside class="plant-infobox">
-<div class="plant-info-heading"><span>Botanical Profile</span><h2>Pansy</h2><p>Viola × wittrockiana</p></div>
-<div class="plant-info-image"><img src="https://images.pexels.com/photos/23961442/pexels-photo-23961442.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Pansy flower" loading="lazy"></div>
-<div class="plant-info-details">
-<div class="info-item"><span>Family</span><strong>Violaceae</strong></div>
-<div class="info-item"><span>Plant type</span><strong>Cool-season garden hybrid</strong></div>
-<div class="info-item"><span>Native range</span><strong>Cultivated hybrid; derived from European Viola species</strong></div>
-<div class="info-item"><span>Flower colour</span><strong>Purple, yellow, blue, white, red and mixed</strong></div>
-<div class="info-item"><span>Sunlight</span><strong>Full sun to partial shade</strong></div>
-<div class="info-item"><span>Propagation</span><strong>Seeds; nursery transplants</strong></div>
-<div class="info-item"><span>Flowering season</span><strong>Cool season; autumn to spring</strong></div>
-<div class="info-item main-uses"><span>Main uses</span><strong>Bedding displays; containers; edible decoration (only correctly identified, pesticide-free flowers)</strong></div>
-</div><div class="plant-info-footer">PLANTIPEDIA • PLANT PROFILE</div></aside>
-        </div>
+      <header class="article-header">
+        <h1>Pansy</h1>
+        <p class="scientific-name">Viola × wittrockiana</p>
+      </header>
+      <div class="article-layout">
+        <article class="article-content">
+          <section id="introduction">
+            <h2>Introduction</h2>
+            <p>The garden pansy (<em>Viola × wittrockiana</em>) is a popular cool-season ornamental hybrid valued for its large, colourful flowers and compact growth. Its blooms often have contrasting patches or markings that resemble a face.</p>
+            <p>Pansies are widely planted in beds, borders, window boxes and containers. They are especially useful for adding colour during cooler months when many heat-loving annuals are not flowering.</p>
+            <figure class="plant-image">
+              <img src="https://images.pexels.com/photos/23961442/pexels-photo-23961442.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Pansy flower in bloom" loading="lazy">
+              <figcaption>Pansy (Viola × wittrockiana) in flower.</figcaption>
+            </figure>
+          </section>
+          <nav class="article-toc" aria-label="Table of contents">
+            <h3>Contents</h3>
+            <ol>
+              <li><a href="#description">Botanical description</a></li>
+              <li><a href="#classification">Scientific classification</a></li>
+              <li><a href="#habitat">Habitat and distribution</a></li>
+              <li><a href="#ecology">Ecology and pollination</a></li>
+              <li><a href="#uses">Uses and importance</a></li>
+              <li><a href="#cultivation">Cultivation and care</a></li>
+              <li><a href="#facts">Interesting facts</a></li>
+            </ol>
+          </nav>
+          <section id="description">
+            <h2>Botanical description</h2>
+            <p>Pansies are usually compact, short-lived perennials grown as annuals or biennials. Plants commonly form low clumps with branching stems and rounded to oval leaves with toothed margins.</p>
+            <p>Each flower has five petals arranged in a distinctive pattern, often with a broad lower petal and contrasting dark markings. Modern cultivars vary greatly in flower size, colour and pattern.</p>
+            <figure class="plant-image">
+              <img src="https://images.pexels.com/photos/7815225/pexels-photo-7815225.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Close-up or second view of Pansy" loading="lazy">
+              <figcaption>A closer view of Pansy and its floral features.</figcaption>
+            </figure>
+          </section>
+          <section id="classification">
+            <h2>Scientific classification</h2>
+            <p>Garden pansy belongs to the violet family, <em>Violaceae</em>. It is a cultivated hybrid in the genus <em>Viola</em>. Its broader classification is Kingdom Plantae; Angiosperms; Eudicots; Order Malpighiales; Family Violaceae; Genus <em>Viola</em>; Hybrid <em>Viola × wittrockiana</em>.</p>
+          </section>
+          <section id="habitat">
+            <h2>Habitat and distribution</h2>
+            <p>Garden pansies are cultivated worldwide and are not a naturally occurring wild species with a single native range. They were developed through hybridisation of several European violet species.</p>
+            <p>They perform best in cool, bright conditions. In hot climates, plants are usually grown through the cool season and may decline when temperatures rise.</p>
+          </section>
+          <section id="ecology">
+            <h2>Ecology and pollination</h2>
+            <p>Pansy flowers can be visited by bees and other insects, although flower form and weather influence pollinator access. Their nectar and pollen can contribute to resources in ornamental gardens.</p>
+            <p>As cultivated hybrids, pansies are maintained mainly through horticultural propagation and seed production rather than as a distinct wild ecological population.</p>
+          </section>
+          <section id="uses">
+            <h2>Uses and importance</h2>
+            <p>Pansies are grown mainly for their colourful flowers and long cool-season display.</p>
+            <p>They are suitable for flower beds, edging, hanging baskets, window boxes and patio containers. Some pansy flowers are used as edible decorations, but only flowers positively identified as edible and grown without unsuitable pesticides should be eaten.</p>
+          </section>
+          <section id="cultivation">
+            <h2>Cultivation and care</h2>
+            <p>Plant pansies in fertile, moisture-retentive but well-drained soil. Provide full sun in cool weather and partial shade where afternoons are warm.</p>
+            <p>Water consistently without waterlogging. Remove faded flowers to encourage continued blooming, and use a balanced, moderate fertilizer. In Bangladesh, they are best treated as a cool-season ornamental and protected from intense heat.</p>
+          </section>
+          <section id="facts">
+            <h2>Interesting facts</h2>
+            <p>The dark markings on many pansy flowers are sometimes called a “face”. The name pansy is linked to a French word associated with thought or remembrance. Garden pansies have been bred into a huge range of colours and patterns.</p>
+          </section>
+        </article>
+        <!-- Botanical profile card: same structure and classes as the Sunflower template -->
+        <aside class="plant-infobox">
+          <div class="plant-info-heading">
+            <span>Botanical Profile</span>
+            <h2>Pansy</h2>
+            <p>Viola × wittrockiana</p>
+          </div>
+          <div class="plant-info-image">
+            <img src="https://images.pexels.com/photos/23961442/pexels-photo-23961442.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Pansy flower" loading="lazy">
+          </div>
+          <div class="plant-info-details">
+            <div class="info-item">
+              <span>Family</span>
+              <strong>Violaceae</strong>
+            </div>
+            <div class="info-item">
+              <span>Plant type</span>
+              <strong>Cool-season garden hybrid</strong>
+            </div>
+            <div class="info-item">
+              <span>Native range</span>
+              <strong>Cultivated hybrid; derived from European Viola species</strong>
+            </div>
+            <div class="info-item">
+              <span>Flower colour</span>
+              <strong>Purple, yellow, blue, white, red and mixed</strong>
+            </div>
+            <div class="info-item">
+              <span>Sunlight</span>
+              <strong>Full sun to partial shade</strong>
+            </div>
+            <div class="info-item">
+              <span>Propagation</span>
+              <strong>Seeds; nursery transplants</strong>
+            </div>
+            <div class="info-item">
+              <span>Flowering season</span>
+              <strong>Cool season; autumn to spring</strong>
+            </div>
+            <div class="info-item main-uses">
+              <span>Main uses</span>
+              <strong>Bedding displays; containers; edible decoration (only correctly identified, pesticide-free flowers)</strong>
+            </div>
+          </div>
+          <div class="plant-info-footer">
+            PLANTIPEDIA • PLANT PROFILE
+          </div>
+        </aside>
+      </div>
     </main>
-
     <footer class="plantipedia-footer">
-        <div class="footer-main">
-            <div class="footer-brand">
-                <h2>plantipedia 🌿</h2>
-                <p>Discover the beauty, diversity, and importance of the plant kingdom. Explore nature, one plant at a time.</p>
-            </div>
-            <div class="footer-links">
-                <h3>Explore</h3>
-                <a href="../index.html">Home</a>
-                <a href="../index.html#plants">Plants</a>
-                <a href="../index.html#categories">Categories</a>
-            </div>
-            <div class="footer-links">
-                <h3>Discover</h3>
-                <a href="../index.html#about">About Plantipedia</a>
-                <a href="#top">Back to Top ↑</a>
-            </div>
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand-logo brand-logo-footer" aria-label="Plantipedia Home">
+            <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="16" fill="#0d3523"/>
+              <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+              <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+              <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+              <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+          </a>
+          <p>Discover the beauty, diversity, and importance of the plant kingdom. Explore nature, one plant at a time.</p>
         </div>
-        <div class="footer-bottom">
-            <p>© 2026 Plantipedia. All rights reserved.</p>
-            <span>Made for nature lovers 🌱</span>
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="../index.html">Home</a>
+          <a href="../explore.html">All Plants (107)</a>
+          <a href="../index.html#categories">Categories</a>
+          <a href="../index.html#about">About</a>
         </div>
+        <div class="footer-links">
+          <h3>Featured Species</h3>
+          <a href="../plants/ixora.html">Ixora</a>
+          <a href="../plants/mango.html">Mango</a>
+          <a href="../plants/rose.html">Rose</a>
+          <a href="#top">Back to Top ↑</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Plantipedia. All rights reserved.</p>
+        <span>Made for nature lovers 🌱</span>
+      </div>
     </footer>
 
-    <script src="../script.js"></script>
-</body>
+    <script type="module" src="../src/main.js"></script>
+  </body>
 </html>

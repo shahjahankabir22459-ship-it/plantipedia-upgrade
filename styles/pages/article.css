@@ -1,0 +1,457 @@
+/* =========================================================
+   PLANTIPEDIA — Botanical Article Pages (Static & Dynamic)
+========================================================= */
+
+.article-container {
+    width: min(1100px, 92%);
+    margin: 120px auto 60px;
+    color: var(--text-primary);
+}
+
+.article-container a {
+    color: var(--primary);
+    transition: var(--transition);
+}
+
+.article-container a:hover {
+    color: white;
+}
+
+.article-container img {
+    max-width: 100%;
+}
+
+.article-container ul,
+.article-container ol {
+    padding-left: 25px;
+    color: var(--text-secondary);
+    line-height: 1.9;
+}
+
+.article-container li {
+    margin-bottom: 7px;
+}
+
+.article-container strong,
+.article-container b {
+    color: #d5f7d2;
+}
+
+.article-container i {
+    color: #b9dfbc;
+}
+
+.article-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.article-breadcrumb a {
+    color: var(--primary);
+}
+
+.article-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.article-header {
+    margin-bottom: 30px;
+}
+
+.article-header h1 {
+    font-size: clamp(2.4rem, 5vw, 3.8rem);
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.scientific-name {
+    font-size: 1.15rem;
+    color: var(--text-secondary);
+    font-style: italic;
+}
+
+.article-category-badge {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 5px 13px;
+    border-radius: 999px;
+    background: rgba(165, 255, 155, 0.1);
+    border: 1px solid rgba(165, 255, 155, 0.25);
+    color: var(--primary);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.article-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    gap: 35px;
+    align-items: start;
+}
+
+.article-content {
+    min-width: 0;
+}
+
+.article-content section {
+    margin-bottom: 35px;
+    scroll-margin-top: 110px;
+}
+
+.article-content h2 {
+    color: var(--primary);
+    font-size: 1.65rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+}
+
+.article-content h3 {
+    color: var(--secondary);
+    font-size: 1.18rem;
+    margin: 22px 0 10px;
+}
+
+.article-content p {
+    color: var(--text-primary);
+    line-height: 1.85;
+    margin-bottom: 15px;
+}
+
+.plant-image {
+    margin: 25px 0;
+}
+
+.plant-image img {
+    display: block;
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: #0b2a1c;
+}
+
+.plant-image figcaption {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-top: 9px;
+}
+
+.article-toc {
+    background: rgba(165, 255, 155, 0.06);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 25px 0;
+}
+
+.article-toc h3 {
+    color: var(--primary);
+    margin: 0 0 10px;
+}
+
+.article-toc ol {
+    padding-left: 22px;
+    line-height: 1.9;
+}
+
+.article-toc a {
+    color: var(--text-primary);
+    text-decoration: none;
+}
+
+.article-toc a:hover {
+    color: var(--primary);
+}
+
+.fact-box {
+    padding: 18px;
+    margin: 20px 0;
+    border-left: 4px solid var(--primary);
+    background: rgba(165, 255, 155, 0.07);
+    border-radius: 0 10px 10px 0;
+}
+
+.fact-box strong {
+    color: var(--primary);
+}
+
+/* Dynamic Plant Page Extras */
+
+.synonym-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none !important;
+    padding-left: 0 !important;
+    margin-top: 12px;
+}
+
+.synonym-chip {
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: rgba(165, 255, 155, 0.09);
+    border: 1px solid rgba(165, 255, 155, 0.22);
+    color: var(--secondary);
+    font-size: 0.88rem;
+}
+
+.related-plants-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.related-plant-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px;
+    border-radius: 14px;
+    background: var(--background-card);
+    border: 1px solid var(--border);
+    transition: var(--transition);
+}
+
+.related-plant-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(165, 255, 155, 0.45);
+}
+
+.related-plant-card span {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--primary);
+}
+
+.related-plant-card strong {
+    font-size: 1.05rem;
+    color: var(--text-primary);
+}
+
+.related-plant-card em {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.article-back-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.article-action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: 10px;
+    background: rgba(165, 255, 155, 0.12);
+    border: 1px solid rgba(165, 255, 155, 0.28);
+    color: var(--primary) !important;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.article-action-btn:hover {
+    background: var(--primary);
+    color: #062015 !important;
+}
+
+/* Marigold Custom Article Compatibility */
+
+.marigold-page {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 120px 28px 80px;
+    color: var(--text-primary, #e8f5e9);
+}
+
+.marigold-heading {
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(165, 255, 155, 0.2);
+}
+
+.marigold-label {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 30px;
+    background: rgba(165, 255, 155, 0.1);
+    color: #a5ff9b;
+    font-size: 0.78rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.marigold-heading h1 {
+    font-size: clamp(2.8rem, 6vw, 4.8rem);
+    margin: 0 0 10px;
+    line-height: 1.05;
+}
+
+.marigold-heading .scientific-name {
+    color: #a5ff9b;
+    font-size: 1.25rem;
+    font-style: italic;
+}
+
+.marigold-intro {
+    max-width: 850px;
+    color: var(--text-secondary, #a9c4b0);
+    font-size: 1.08rem;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+.marigold-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 45px;
+    align-items: start;
+}
+
+.marigold-article section {
+    margin-bottom: 45px;
+    scroll-margin-top: 110px;
+}
+
+.marigold-article h2 {
+    font-size: 1.75rem;
+    color: #b8ffad;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid rgba(165, 255, 155, 0.18);
+}
+
+.marigold-article h3 {
+    color: #d6f5d5;
+    font-size: 1.2rem;
+    margin: 25px 0 10px;
+}
+
+.marigold-article p,
+.marigold-article li {
+    color: var(--text-secondary, #a9c4b0);
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+.marigold-article ul,
+.marigold-article ol {
+    padding-left: 25px;
+}
+
+.marigold-photo {
+    margin: 25px 0;
+    padding: 10px;
+    border-radius: 17px;
+    background: rgba(165, 255, 155, 0.06);
+    border: 1px solid rgba(165, 255, 155, 0.15);
+}
+
+.marigold-photo img {
+    display: block;
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 11px;
+}
+
+.marigold-photo figcaption {
+    padding: 10px 5px 3px;
+    color: #91ae98;
+    font-size: 0.82rem;
+    line-height: 1.6;
+}
+
+.marigold-toc,
+.marigold-card,
+.marigold-tip {
+    background: rgba(165, 255, 155, 0.05);
+    border: 1px solid rgba(165, 255, 155, 0.15);
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.marigold-toc {
+    margin-bottom: 32px;
+}
+
+.marigold-toc h3 {
+    margin-top: 0;
+    color: var(--primary);
+}
+
+.marigold-toc a {
+    color: var(--text-primary);
+}
+
+.marigold-toc a:hover {
+    color: var(--primary);
+}
+
+.marigold-grid,
+.marigold-tips {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.marigold-card h4,
+.marigold-tip strong {
+    color: var(--primary);
+    display: block;
+    margin-bottom: 8px;
+}
+
+.marigold-back {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 18px;
+    border-radius: 10px;
+    background: rgba(165, 255, 155, 0.12);
+    border: 1px solid rgba(165, 255, 155, 0.28);
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.marigold-back:hover {
+    background: var(--primary);
+    color: #062015;
+}
+
+@media (max-width: 850px) {
+    .article-layout,
+    .marigold-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .related-plants-grid,
+    .marigold-grid,
+    .marigold-tips {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .article-container,
+    .marigold-page {
+        margin-top: 112px;
+    }
+}

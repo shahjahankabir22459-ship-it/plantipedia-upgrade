@@ -1,592 +1,388 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Jasmine (Jasminum sambac (L.)) | Plantipedia</title>
-    <meta name="description" content="Discover Jasmine, Jasminum sambac (L.) Aiton. Explore its botanical description, classification, habitat, ecology, uses, cultivation and fascinating facts.">
-    <link rel="stylesheet" href="../style.css">
 
-    <style>
-        /* Article layout */
+    <!-- Primary SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Discover Jasmine, Jasminum sambac (L.) Aiton. Explore its botanical description, classification, habitat, ecology, uses, cultivation and fascinating facts."
+    >
+    <meta
+      name="keywords"
+      content="Jasmine, Jasminum sambac, jasmine flower, jasmine plant, beli, mogra, arabian jasmine, Flowering Shrub, Oleaceae, Plantipedia, botany, plant care, botanical classification"
+    >
+    <meta name="author" content="Rayaan Tasnim">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#082619">
+    <link rel="icon" type="image/svg+xml" href="../assets/vectors/favicon.svg">
+    <link rel="shortcut icon" href="../assets/vectors/favicon.svg">
+    <link rel="canonical" href="https://rayaantasnim.github.io/plantipedia-clone/plants/jasmine.html">
 
-        .article-container {
-            width: min(1100px, 92%);
-            margin: 110px auto 60px;
-        }
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:site_name" content="Plantipedia">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Jasmine (Jasminum sambac (L.)) | Plantipedia">
+    <meta
+      property="og:description"
+      content="Discover Jasmine, Jasminum sambac (L.) Aiton. Explore its botanical description, classification, habitat, ecology, uses, cultivation and fascinating facts."
+    >
+    <meta property="og:url" content="https://rayaantasnim.github.io/plantipedia-clone/plants/jasmine.html">
+    <meta property="og:image" content="https://images.pexels.com/photos/8438328/pexels-photo-8438328.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
 
-        .article-header {
-            margin-bottom: 30px;
-        }
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jasmine (Jasminum sambac (L.)) | Plantipedia">
+    <meta
+      name="twitter:description"
+      content="Discover Jasmine, Jasminum sambac (L.) Aiton. Explore its botanical description, classification, habitat, ecology, uses, cultivation and fascinating facts."
+    >
+    <meta name="twitter:image" content="https://images.pexels.com/photos/8438328/pexels-photo-8438328.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
 
-        .article-header h1 {
-            font-size: clamp(2.4rem, 5vw, 3.8rem);
-            color: var(--primary);
-            margin-bottom: 8px;
-        }
+    <!-- Modular Stylesheet -->
+    <link rel="stylesheet" href="../styles/main.css">
 
-        .scientific-name {
-            font-size: 1.15rem;
-            color: var(--text-secondary);
-            font-style: italic;
-        }
-
-        .article-layout {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) 310px;
-            gap: 35px;
-            align-items: start;
-        }
-
-        .article-content {
-            min-width: 0;
-        }
-
-        .article-content section {
-            margin-bottom: 35px;
-            scroll-margin-top: 100px;
-        }
-
-        .article-content h2 {
-            color: var(--primary);
-            font-size: 1.65rem;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 10px;
-            margin-bottom: 16px;
-        }
-
-        .article-content p {
-            color: var(--text-primary);
-            line-height: 1.85;
-            margin-bottom: 15px;
-        }
-
-        .article-content ul {
-            padding-left: 25px;
-            line-height: 1.9;
-            color: var(--text-primary);
-        }
-
-        .plant-image {
-            margin: 25px 0;
-        }
-
-        .plant-image img {
-            display: block;
-            width: 100%;
-            max-height: 430px;
-            object-fit: cover;
-            border-radius: 14px;
-            border: 1px solid var(--border);
-        }
-
-        .plant-image figcaption {
-            text-align: center;
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            margin-top: 9px;
-        }
-
-        /* Table of contents */
-
-        .article-toc {
-            background: rgba(165, 255, 155, 0.06);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 20px;
-            margin: 25px 0;
-        }
-
-        .article-toc h3 {
-            color: var(--primary);
-            margin-bottom: 10px;
-        }
-
-        .article-toc ol {
-            padding-left: 22px;
-            line-height: 1.9;
-        }
-
-        .article-toc a {
-            color: var(--text-primary);
-            text-decoration: none;
-        }
-
-        .article-toc a:hover {
-            color: var(--primary);
-        }
-
-        /* Botanical profile card */
-
-        .plant-infobox {
-            position: sticky;
-            top: 100px;
-            height: calc(100vh - 125px);
-            overflow-y: auto;
-            overflow-x: hidden;
-            padding: 0;
-            border: 1px solid rgba(165, 255, 155, 0.2);
-            border-radius: 22px;
-            background: linear-gradient(
-                160deg,
-                rgba(20, 65, 43, 0.98),
-                rgba(6, 27, 19, 0.98)
-            );
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
-            scrollbar-width: thin;
-            scrollbar-color: #6baf75 transparent;
-        }
-
-        .plant-infobox::-webkit-scrollbar {
-            width: 6px;
-        }
-
-        .plant-infobox::-webkit-scrollbar-track {
-            background: transparent;
-        }
-
-        .plant-infobox::-webkit-scrollbar-thumb {
-            background: #6baf75;
-            border-radius: 10px;
-        }
-
-        .plant-info-heading {
-            padding: 22px 20px 18px;
-            background: linear-gradient(135deg, #66521b, #3b3514);
-            border-bottom: 1px solid rgba(255, 220, 120, 0.18);
-        }
-
-        .plant-info-heading span {
-            display: block;
-            color: #ffe18a;
-            font-size: 0.72rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 7px;
-        }
-
-        .plant-info-heading h2 {
-            color: #ffffff;
-            font-size: 1.8rem;
-            margin: 0;
-        }
-
-        .plant-info-heading p {
-            color: #f2e5bc;
-            font-style: italic;
-            margin: 5px 0 0;
-            font-size: 0.95rem;
-        }
-
-        .plant-info-image {
-            padding: 14px 14px 0;
-        }
-
-        .plant-info-image img {
-            display: block;
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            border-radius: 14px;
-        }
-
-        .plant-info-details {
-            padding: 18px 14px;
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-        }
-
-        .info-item {
-            min-height: 78px;
-            padding: 12px;
-            background: rgba(255, 220, 120, 0.055);
-            border: 1px solid rgba(255, 220, 120, 0.12);
-            border-radius: 12px;
-            transition: 0.25s ease;
-        }
-
-        .info-item:hover {
-            background: rgba(255, 220, 120, 0.12);
-            transform: translateY(-3px);
-        }
-
-        .info-item span {
-            display: block;
-            color: #d6c58d;
-            font-size: 0.72rem;
-            margin-bottom: 7px;
-            text-transform: uppercase;
-            letter-spacing: 0.7px;
-        }
-
-        .info-item strong {
-            display: block;
-            color: #fff5d8;
-            font-size: 0.91rem;
-            line-height: 1.4;
-            font-weight: 600;
-        }
-
-        .plant-info-footer {
-            padding: 13px 18px;
-            border-top: 1px solid rgba(255, 220, 120, 0.15);
-            color: #ffe18a;
-            font-size: 0.78rem;
-            text-align: center;
-            letter-spacing: 1px;
-        }
-
-        /* Highlight box */
-
-        .fact-box {
-            padding: 18px;
-            margin: 20px 0;
-            border-left: 4px solid var(--primary);
-            background: rgba(165, 255, 155, 0.07);
-            border-radius: 0 10px 10px 0;
-        }
-
-        .fact-box strong {
-            color: var(--primary);
-        }
-
-        @media (max-width: 800px) {
-            .article-layout {
-                grid-template-columns: 1fr;
+    <!-- Structured Data (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "TechArticle",
+            "@id": "https://rayaantasnim.github.io/plantipedia-clone/plants/jasmine.html#article",
+            "headline": "Jasmine (Jasminum sambac (L.)) | Plantipedia",
+            "name": "Jasmine (Jasminum sambac)",
+            "description": "Discover Jasmine, Jasminum sambac (L.) Aiton. Explore its botanical description, classification, habitat, ecology, uses, cultivation and fascinating facts.",
+            "image": "https://images.pexels.com/photos/8438328/pexels-photo-8438328.jpeg?auto=compress&cs=tinysrgb&w=1200",
+            "mainEntityOfPage": "https://rayaantasnim.github.io/plantipedia-clone/plants/jasmine.html",
+            "inLanguage": "en",
+            "articleSection": "Flowering Shrub",
+            "keywords": "Jasmine, Jasminum sambac, jasmine flower, jasmine plant, beli, mogra, arabian jasmine, Flowering Shrub, Oleaceae, Plantipedia, botany, plant care, botanical classification",
+            "author": {
+              "@type": "Person",
+              "name": "Rayaan Tasnim"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Plantipedia",
+              "url": "https://rayaantasnim.github.io/plantipedia-clone/"
+            },
+            "about": {
+              "@type": "Thing",
+              "name": "Jasmine",
+              "alternateName": [
+                "Jasminum sambac",
+                "jasmine flower",
+                "jasmine plant",
+                "beli",
+                "mogra",
+                "arabian jasmine"
+              ],
+              "description": "A fragrant flowering shrub widely cultivated for its beautiful white flowers."
             }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Flowering Plants",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/explore.html?category=flowering-plants"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Jasmine",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/plants/jasmine.html"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the botanical classification and origin of Jasmine?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Its scientific name is Jasminum sambac. It belongs to the botanical family Oleaceae. Plant type: Evergreen shrub or climber. Native range: South and Southeast Asia."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What sunlight and soil conditions does Jasmine need?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sunlight: Provide several hours of direct sunlight daily. Partial shade is tolerated, but heavy shade can reduce flowering. Soil: Use fertile, well-drained soil with organic matter."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How should Jasmine be watered and propagated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Watering: Keep the soil evenly moist during active growth without leaving the roots waterlogged. Propagation: Semi-hardwood cuttings and layering are commonly used. Keep cuttings humid until roots develop."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are other common names for Jasmine?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Jasmine (Jasminum sambac) is also known as jasmine flower, jasmine plant, beli, mogra, arabian jasmine."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
 
-            .plant-infobox {
-                position: static;
-                height: auto;
-                max-height: none;
-                overflow: visible;
-                grid-row: 1;
-            }
-
-            .plant-info-image img {
-                height: 260px;
-            }
-        }
-    
-
-        /* Plantipedia article footer */
-
-        .plantipedia-footer {
-            position: relative;
-            margin-top: 100px;
-            padding: 55px 8% 20px;
-            background: linear-gradient(135deg, #04150e, #09291b, #061b13);
-            border-top: 1px solid rgba(165, 255, 155, 0.18);
-            overflow: hidden;
-        }
-
-        .plantipedia-footer::before {
-            content: "";
-            position: absolute;
-            width: 300px;
-            height: 300px;
-            top: -180px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: rgba(104, 215, 123, 0.10);
-            filter: blur(80px);
-            border-radius: 50%;
-            pointer-events: none;
-        }
-
-        .footer-main {
-            position: relative;
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr;
-            gap: 60px;
-            max-width: 1150px;
-            margin: auto;
-            padding-bottom: 45px;
-        }
-
-        .footer-brand h2 {
-            color: #a5ff9b;
-            font-size: 28px;
-            font-weight: 700;
-            letter-spacing: 1px;
-            margin-bottom: 16px;
-        }
-
-        .footer-brand p {
-            max-width: 350px;
-            color: #a9c4b0;
-            font-size: 14px;
-            line-height: 1.8;
-        }
-
-        .footer-links {
-            display: flex;
-            flex-direction: column;
-            gap: 13px;
-        }
-
-        .footer-links h3 {
-            color: #e8f5e9;
-            font-size: 16px;
-            margin-bottom: 7px;
-        }
-
-        .footer-links a {
-            width: fit-content;
-            color: #a9c4b0;
-            text-decoration: none;
-            font-size: 14px;
-            transition: color 0.3s ease, transform 0.3s ease;
-        }
-
-        .footer-links a:hover {
-            color: #a5ff9b;
-            transform: translateX(5px);
-        }
-
-        .footer-bottom {
-            position: relative;
-            max-width: 1150px;
-            margin: auto;
-            padding-top: 20px;
-            border-top: 1px solid rgba(165, 255, 155, 0.12);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 15px;
-        }
-
-        .footer-bottom p,
-        .footer-bottom span {
-            color: #779582;
-            font-size: 12px;
-            margin: 0;
-        }
-
-        @media (max-width: 700px) {
-            .plantipedia-footer {
-                padding: 45px 7% 20px;
-            }
-
-            .footer-main {
-                grid-template-columns: 1fr 1fr;
-                gap: 35px 25px;
-            }
-
-            .footer-brand {
-                grid-column: 1 / -1;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                text-align: center;
-            }
-        }
-
-        @media (max-width: 400px) {
-            .footer-main {
-                grid-template-columns: 1fr;
-            }
-
-            .footer-brand {
-                grid-column: auto;
-            }
-        }
-
-    </style>
-</head>
-<body>
-
+  <body id="top">
     <!-- Navigation -->
     <header class="navbar">
-        <a href="../index.html" class="logo">Plantipedia 🌺</a>
-        <nav class="nav-links">
-            <a href="../index.html">Home</a>
-            <a href="../index.html#plants">Plants</a>
-            <a href="../index.html#categories">Categories</a>
-            <a href="../index.html#about">About</a>
-        </nav>
+      <a href="../index.html" class="logo brand-logo" aria-label="Plantipedia Home">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0d3523"/>
+          <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+          <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+          <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+          <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../explore.html">Explore</a>
+        <a href="../index.html#categories">Categories</a>
+        <a href="../index.html#about">About</a>
+      </nav>
+      <button
+        type="button"
+        class="nav-search-toggle"
+        aria-label="Search plants"
+        aria-expanded="false"
+        aria-controls="nav-search-drawer"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2"/>
+          <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div id="nav-search-drawer" class="nav-search">
+        <form id="nav-search-form" class="nav-search-form" autocomplete="off">
+          <input type="search" id="nav-search-input" class="nav-search-input" placeholder="Search plants..." aria-label="Quick search plants" aria-autocomplete="list" aria-controls="nav-search-results" spellcheck="false">
+          <button type="submit">Go</button>
+          <button type="button" class="nav-search-close" aria-label="Close search">✕</button>
+        </form>
+        <div id="nav-search-results" class="nav-search-results" role="listbox" aria-label="Quick plant suggestions" hidden></div>
+      </div>
     </header>
-
     <main class="article-container">
-        <header class="article-header">
-            <h1>Jasmine</h1>
-            <p class="scientific-name">Jasminum sambac (L.) Aiton</p>
-        </header>
-
-        <div class="article-layout">
-            <article class="article-content">
-
-                <section id="introduction">
-                    <h2>Introduction</h2>
-                    <p><strong>Arabian jasmine</strong> (<em>Jasminum sambac</em>) is a fragrant flowering shrub in the olive family, <em>Oleaceae</em>. Its small, white flowers are widely valued for their strong sweet scent and are used in gardens, garlands, ceremonies and the perfume industry.</p>
-                    <p>Despite its common name, the species is native to South and Southeast Asia. It is widely cultivated in tropical regions and is particularly familiar in Bangladesh, India and neighbouring countries, where it is known by names such as beli or mogra.</p>
-
-                    <figure class="plant-image">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7c9oBFwGtmtoDGxB299i30Y6Bxu4nokV67WO9vL_kvA&s=10" alt="White jasmine flowers growing among green leaves." loading="lazy">
-                        <figcaption>White jasmine flowers growing among green leaves.</figcaption>
-                    </figure>
-                </section>
-
-                <nav class="article-toc" aria-label="Table of contents">
-                    <h3>Contents</h3>
-                    <ol>
-
-                        <li><a href="#description">Botanical description</a></li>
-                        <li><a href="#classification">Scientific classification</a></li>
-                        <li><a href="#habitat">Habitat and distribution</a></li>
-                        <li><a href="#ecology">Ecology and pollination</a></li>
-                        <li><a href="#uses">Uses and importance</a></li>
-                        <li><a href="#cultivation">Cultivation and care</a></li>
-                        <li><a href="#facts">Interesting facts</a></li>
-                    </ol>
-                </nav>
-
-                <section id="description">
-                    <h2>Botanical description</h2>
-                    <p>Jasminum sambac is an evergreen or semi-evergreen shrub with flexible, branching stems. Depending on the cultivar and support available, it may grow as a bushy shrub or be trained along a support.</p>
-                    <p>The leaves are simple, opposite and usually broadly ovate, with smooth margins and a glossy surface. Their deep green colour contrasts with the white flowers.</p>
-                    <p>The flowers are borne singly or in small clusters near the ends of branches. The typical flower has a slender tubular base ending in a spreading, usually five- to eight-lobed white corolla. Cultivars may have single, semi-double or many-petalled flowers.</p>
-                    <p>The fragrance is especially noticeable in the evening and at night. Some cultivars produce flowers that open more fully after sunset, although flowering behaviour varies with cultivar and environmental conditions.</p>
-
-                    <figure class="plant-image">
-                        <img src="https://images.pexels.com/photos/287697/pexels-photo-287697.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A jasmine plant bearing clusters of white flowers." loading="lazy">
-                        <figcaption>A jasmine plant bearing clusters of white flowers.</figcaption>
-                    </figure>
-                </section>
-
-                <section id="classification">
-                    <h2>Scientific classification</h2>
-                    <p>Jasmine belongs to the family <em>Oleaceae</em>. Its classification is summarised below.</p>
-                    <ul>
-                        <li><strong>Kingdom:</strong> Plantae</li>
-                        <li><strong>Clade:</strong> Angiosperms</li>
-                        <li><strong>Clade:</strong> Eudicots</li>
-                        <li><strong>Order:</strong> Lamiales</li>
-                        <li><strong>Family:</strong> Oleaceae</li>
-                        <li><strong>Genus:</strong> <em>Jasminum</em></li>
-                        <li><strong>Species:</strong> <em>Jasminum sambac</em></li>
-                    </ul>
-                    <div class="fact-box">
-                        <strong>Botanical fact:</strong>
-                        The sweet fragrance of jasmine flowers is one of the main reasons the plant is cultivated so widely.
-                    </div>
-                </section>
-
-                <section id="habitat">
-                    <h2>Habitat and distribution</h2>
-                    <p>Jasminum sambac is native to parts of South and Southeast Asia, though its precise original distribution has been affected by centuries of cultivation and movement by people.</p>
-                    <p>It is now cultivated widely across tropical and subtropical Asia and in other warm regions. It grows well in gardens, courtyards and pots where it receives adequate light and moisture.</p>
-                    <p>In Bangladesh it is a familiar ornamental plant in homestead gardens. Warm temperatures and a sunny position encourage vigorous growth and flowering.</p>
-                </section>
-
-                <section id="ecology">
-                    <h2>Ecology and pollination</h2>
-                    <p>The flowers are fragrant and attract a range of insect visitors. Their scent can help guide pollinators to the flowers, particularly during the evening when the fragrance becomes more noticeable.</p>
-                    <p>Successful pollination may produce small berries, although fruiting is not always common in cultivated plants. Many garden cultivars are maintained by vegetative propagation to preserve their flower characteristics.</p>
-                    <p>Jasmine shrubs provide foliage cover and flowers in cultivated landscapes, but their ecological value depends on local planting conditions and the availability of other flowering plants.</p>
-                </section>
-
-                <section id="uses">
-                    <h2>Uses and importance</h2>
-                    <p>Jasmine is valued mainly for its ornamental qualities and its role in gardens, landscapes and horticulture.</p>
-                    <ul>
-                        <li><strong>Fragrant garlands:</strong> Flowers are widely used in garlands, hair adornments and decorative arrangements.</li>
-                        <li><strong>Perfume and fragrance:</strong> The flowers are valued for their scent and are used to produce jasmine extracts and fragrance materials.</li>
-                        <li><strong>Tea scenting:</strong> Jasmine flowers are used to scent certain teas, especially in traditions associated with East and Southeast Asia.</li>
-                        <li><strong>Religious and cultural occasions:</strong> Flowers are used in offerings, celebrations and ceremonies in several countries.</li>
-                        <li><strong>Ornamental planting:</strong> The shrub is grown in home gardens, courtyards, pots and warm-climate landscapes.</li>
-                    </ul>
-                </section>
-
-                <section id="cultivation">
-                    <h2>Cultivation and care</h2>
-                    <p>Jasmine can be grown successfully when its basic requirements for light, soil, water and seasonal care are met.</p>
-                    <ul>
-                        <li><strong>Sunlight:</strong> Provide several hours of direct sunlight daily. Partial shade is tolerated, but heavy shade can reduce flowering.</li>
-                        <li><strong>Soil:</strong> Use fertile, well-drained soil with organic matter.</li>
-                        <li><strong>Water:</strong> Keep the soil evenly moist during active growth without leaving the roots waterlogged.</li>
-                        <li><strong>Temperature:</strong> Grows best in warm, frost-free conditions.</li>
-                        <li><strong>Pruning:</strong> Prune lightly after flowering or when growth becomes untidy to encourage branching.</li>
-                        <li><strong>Fertilizer:</strong> Feed moderately during active growth with a balanced fertilizer; avoid excessive nitrogen.</li>
-                        <li><strong>Propagation:</strong> Semi-hardwood cuttings and layering are commonly used. Keep cuttings humid until roots develop.</li>
-                        <li><strong>Pests:</strong> Watch for aphids, mealybugs, scale insects and bud-feeding caterpillars.</li>
-                    </ul>
-                    <div class="fact-box">
-                        <strong>Growing tip:</strong>
-                        Match watering and pruning to the plant's growth cycle, and ensure that the roots are not left in waterlogged soil.
-                    </div>
-                </section>
-
-                <section id="facts">
-                    <h2>Interesting facts</h2>
-                    <ul>
-                        <li>Jasminum sambac is one of the most widely cultivated jasmine species in tropical Asia.</li>
-                        <li>The flowers are usually white and strongly scented.</li>
-                        <li>Different cultivars vary in petal number, flower size and flowering habit.</li>
-                        <li>Jasmine flowers are used to scent tea and to make fragrance products.</li>
-                        <li>In Bangladesh, the plant is commonly called beli or beli phul.</li>
-                    </ul>
-                </section>
-
-            </article>
-
-            <!-- Botanical profile card: same structure and classes as the Sunflower template -->
-            <aside class="plant-infobox">
-                <div class="plant-info-heading">
-                    <span>Botanical Profile</span>
-                    <h2>Jasmine</h2>
-                    <p>Jasminum sambac (L.) Aiton</p>
-                </div>
-
-                <div class="plant-info-image">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsdX4cey8pPF1Qa9GpMzNNf20iLuzys84cLwEJPGDD_w&s=10" alt="Jasmine flower" loading="lazy">
-                </div>
-
-                <div class="plant-info-details">
-                    <div class="info-item"><span>Family</span><strong>Oleaceae</strong></div>
-                    <div class="info-item"><span>Plant type</span><strong>Evergreen shrub or climber</strong></div>
-                    <div class="info-item"><span>Native range</span><strong>South and Southeast Asia</strong></div>
-                    <div class="info-item"><span>Flower colour</span><strong>White</strong></div>
-                    <div class="info-item"><span>Sunlight</span><strong>Full sun to partial shade</strong></div>
-                    <div class="info-item"><span>Propagation</span><strong>Stem cuttings; layering</strong></div>
-                    <div class="info-item"><span>Flowering season</span><strong>Warm season; often repeated flowering</strong></div>
-                    <div class="info-item"><span>Main value</span><strong>Fragrance; ornamental flowers</strong></div>
-                </div>
-
-                <div class="plant-info-footer">
-                    PLANTIPEDIA • PLANT PROFILE
-                </div>
-            </aside>
-        </div>
+      <header class="article-header">
+        <h1>Jasmine</h1>
+        <p class="scientific-name">Jasminum sambac (L.) Aiton</p>
+      </header>
+      <div class="article-layout">
+        <article class="article-content">
+          <section id="introduction">
+            <h2>Introduction</h2>
+            <p><strong>Arabian jasmine</strong> (<em>Jasminum sambac</em>) is a fragrant flowering shrub in the olive family, <em>Oleaceae</em>. Its small, white flowers are widely valued for their strong sweet scent and are used in gardens, garlands, ceremonies and the perfume industry.</p>
+            <p>Despite its common name, the species is native to South and Southeast Asia. It is widely cultivated in tropical regions and is particularly familiar in Bangladesh, India and neighbouring countries, where it is known by names such as beli or mogra.</p>
+            <figure class="plant-image">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Arabian_jasmin%2C_Tunisia_2010.jpg/960px-Arabian_jasmin%2C_Tunisia_2010.jpg" alt="White jasmine flowers growing among green leaves." loading="lazy">
+              <figcaption>White jasmine flowers growing among green leaves.</figcaption>
+            </figure>
+          </section>
+          <nav class="article-toc" aria-label="Table of contents">
+            <h3>Contents</h3>
+            <ol>
+              <li><a href="#description">Botanical description</a></li>
+              <li><a href="#classification">Scientific classification</a></li>
+              <li><a href="#habitat">Habitat and distribution</a></li>
+              <li><a href="#ecology">Ecology and pollination</a></li>
+              <li><a href="#uses">Uses and importance</a></li>
+              <li><a href="#cultivation">Cultivation and care</a></li>
+              <li><a href="#facts">Interesting facts</a></li>
+            </ol>
+          </nav>
+          <section id="description">
+            <h2>Botanical description</h2>
+            <p>Jasminum sambac is an evergreen or semi-evergreen shrub with flexible, branching stems. Depending on the cultivar and support available, it may grow as a bushy shrub or be trained along a support.</p>
+            <p>The leaves are simple, opposite and usually broadly ovate, with smooth margins and a glossy surface. Their deep green colour contrasts with the white flowers.</p>
+            <p>The flowers are borne singly or in small clusters near the ends of branches. The typical flower has a slender tubular base ending in a spreading, usually five- to eight-lobed white corolla. Cultivars may have single, semi-double or many-petalled flowers.</p>
+            <p>The fragrance is especially noticeable in the evening and at night. Some cultivars produce flowers that open more fully after sunset, although flowering behaviour varies with cultivar and environmental conditions.</p>
+            <figure class="plant-image">
+              <img src="https://images.pexels.com/photos/287697/pexels-photo-287697.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A jasmine plant bearing clusters of white flowers." loading="lazy">
+              <figcaption>A jasmine plant bearing clusters of white flowers.</figcaption>
+            </figure>
+          </section>
+          <section id="classification">
+            <h2>Scientific classification</h2>
+            <p>Jasmine belongs to the family <em>Oleaceae</em>. Its classification is summarised below.</p>
+            <ul>
+              <li><strong>Kingdom:</strong> Plantae</li>
+              <li><strong>Clade:</strong> Angiosperms</li>
+              <li><strong>Clade:</strong> Eudicots</li>
+              <li><strong>Order:</strong> Lamiales</li>
+              <li><strong>Family:</strong> Oleaceae</li>
+              <li><strong>Genus:</strong> <em>Jasminum</em></li>
+              <li><strong>Species:</strong> <em>Jasminum sambac</em></li>
+            </ul>
+            <div class="fact-box">
+              <strong>Botanical fact:</strong>
+              The sweet fragrance of jasmine flowers is one of the main reasons the plant is cultivated so widely.
+            </div>
+          </section>
+          <section id="habitat">
+            <h2>Habitat and distribution</h2>
+            <p>Jasminum sambac is native to parts of South and Southeast Asia, though its precise original distribution has been affected by centuries of cultivation and movement by people.</p>
+            <p>It is now cultivated widely across tropical and subtropical Asia and in other warm regions. It grows well in gardens, courtyards and pots where it receives adequate light and moisture.</p>
+            <p>In Bangladesh it is a familiar ornamental plant in homestead gardens. Warm temperatures and a sunny position encourage vigorous growth and flowering.</p>
+          </section>
+          <section id="ecology">
+            <h2>Ecology and pollination</h2>
+            <p>The flowers are fragrant and attract a range of insect visitors. Their scent can help guide pollinators to the flowers, particularly during the evening when the fragrance becomes more noticeable.</p>
+            <p>Successful pollination may produce small berries, although fruiting is not always common in cultivated plants. Many garden cultivars are maintained by vegetative propagation to preserve their flower characteristics.</p>
+            <p>Jasmine shrubs provide foliage cover and flowers in cultivated landscapes, but their ecological value depends on local planting conditions and the availability of other flowering plants.</p>
+          </section>
+          <section id="uses">
+            <h2>Uses and importance</h2>
+            <p>Jasmine is valued mainly for its ornamental qualities and its role in gardens, landscapes and horticulture.</p>
+            <ul>
+              <li><strong>Fragrant garlands:</strong> Flowers are widely used in garlands, hair adornments and decorative arrangements.</li>
+              <li><strong>Perfume and fragrance:</strong> The flowers are valued for their scent and are used to produce jasmine extracts and fragrance materials.</li>
+              <li><strong>Tea scenting:</strong> Jasmine flowers are used to scent certain teas, especially in traditions associated with East and Southeast Asia.</li>
+              <li><strong>Religious and cultural occasions:</strong> Flowers are used in offerings, celebrations and ceremonies in several countries.</li>
+              <li><strong>Ornamental planting:</strong> The shrub is grown in home gardens, courtyards, pots and warm-climate landscapes.</li>
+            </ul>
+          </section>
+          <section id="cultivation">
+            <h2>Cultivation and care</h2>
+            <p>Jasmine can be grown successfully when its basic requirements for light, soil, water and seasonal care are met.</p>
+            <ul>
+              <li><strong>Sunlight:</strong> Provide several hours of direct sunlight daily. Partial shade is tolerated, but heavy shade can reduce flowering.</li>
+              <li><strong>Soil:</strong> Use fertile, well-drained soil with organic matter.</li>
+              <li><strong>Water:</strong> Keep the soil evenly moist during active growth without leaving the roots waterlogged.</li>
+              <li><strong>Temperature:</strong> Grows best in warm, frost-free conditions.</li>
+              <li><strong>Pruning:</strong> Prune lightly after flowering or when growth becomes untidy to encourage branching.</li>
+              <li><strong>Fertilizer:</strong> Feed moderately during active growth with a balanced fertilizer; avoid excessive nitrogen.</li>
+              <li><strong>Propagation:</strong> Semi-hardwood cuttings and layering are commonly used. Keep cuttings humid until roots develop.</li>
+              <li><strong>Pests:</strong> Watch for aphids, mealybugs, scale insects and bud-feeding caterpillars.</li>
+            </ul>
+            <div class="fact-box">
+              <strong>Growing tip:</strong>
+              Match watering and pruning to the plant's growth cycle, and ensure that the roots are not left in waterlogged soil.
+            </div>
+          </section>
+          <section id="facts">
+            <h2>Interesting facts</h2>
+            <ul>
+              <li>Jasminum sambac is one of the most widely cultivated jasmine species in tropical Asia.</li>
+              <li>The flowers are usually white and strongly scented.</li>
+              <li>Different cultivars vary in petal number, flower size and flowering habit.</li>
+              <li>Jasmine flowers are used to scent tea and to make fragrance products.</li>
+              <li>In Bangladesh, the plant is commonly called beli or beli phul.</li>
+            </ul>
+          </section>
+        </article>
+        <!-- Botanical profile card: same structure and classes as the Sunflower template -->
+        <aside class="plant-infobox">
+          <div class="plant-info-heading">
+            <span>Botanical Profile</span>
+            <h2>Jasmine</h2>
+            <p>Jasminum sambac (L.) Aiton</p>
+          </div>
+          <div class="plant-info-image">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/JasminumSambac.jpg/960px-JasminumSambac.jpg" alt="Jasmine flower" loading="lazy">
+          </div>
+          <div class="plant-info-details">
+            <div class="info-item">
+              <span>Family</span>
+              <strong>Oleaceae</strong>
+            </div>
+            <div class="info-item">
+              <span>Plant type</span>
+              <strong>Evergreen shrub or climber</strong>
+            </div>
+            <div class="info-item">
+              <span>Native range</span>
+              <strong>South and Southeast Asia</strong>
+            </div>
+            <div class="info-item">
+              <span>Flower colour</span>
+              <strong>White</strong>
+            </div>
+            <div class="info-item">
+              <span>Sunlight</span>
+              <strong>Full sun to partial shade</strong>
+            </div>
+            <div class="info-item">
+              <span>Propagation</span>
+              <strong>Stem cuttings; layering</strong>
+            </div>
+            <div class="info-item">
+              <span>Flowering season</span>
+              <strong>Warm season; often repeated flowering</strong>
+            </div>
+            <div class="info-item">
+              <span>Main value</span>
+              <strong>Fragrance; ornamental flowers</strong>
+            </div>
+          </div>
+          <div class="plant-info-footer">
+            PLANTIPEDIA • PLANT PROFILE
+          </div>
+        </aside>
+      </div>
     </main>
-
     <footer class="plantipedia-footer">
-        <div class="footer-main">
-            <div class="footer-brand">
-                <h2>plantipedia 🌿</h2>
-                <p>Discover the beauty, diversity, and importance of the plant kingdom. Explore nature, one plant at a time.</p>
-            </div>
-            <div class="footer-links">
-                <h3>Explore</h3>
-                <a href="../index.html">Home</a>
-                <a href="../index.html#plants">Plants</a>
-                <a href="../index.html#categories">Categories</a>
-            </div>
-            <div class="footer-links">
-                <h3>Discover</h3>
-                <a href="../index.html#about">About Plantipedia</a>
-                <a href="#top">Back to Top ↑</a>
-            </div>
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand-logo brand-logo-footer" aria-label="Plantipedia Home">
+            <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="16" fill="#0d3523"/>
+              <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+              <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+              <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+              <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+          </a>
+          <p>Discover the beauty, diversity, and importance of the plant kingdom. Explore nature, one plant at a time.</p>
         </div>
-        <div class="footer-bottom">
-            <p>© 2026 Plantipedia. All rights reserved.</p>
-            <span>Made for nature lovers 🌱</span>
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="../index.html">Home</a>
+          <a href="../explore.html">All Plants (107)</a>
+          <a href="../index.html#categories">Categories</a>
+          <a href="../index.html#about">About</a>
         </div>
+        <div class="footer-links">
+          <h3>Featured Species</h3>
+          <a href="../plants/ixora.html">Ixora</a>
+          <a href="../plants/mango.html">Mango</a>
+          <a href="../plants/rose.html">Rose</a>
+          <a href="#top">Back to Top ↑</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Plantipedia. All rights reserved.</p>
+        <span>Made for nature lovers 🌱</span>
+      </div>
     </footer>
 
-    <script src="../script.js"></script>
-</body>
+    <script type="module" src="../src/main.js"></script>
+  </body>
 </html>

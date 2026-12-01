@@ -1,0 +1,318 @@
+/* =========================================================
+   PLANTIPEDIA — Homepage Sections (Hero, Intro, Knowledge, Mission)
+========================================================= */
+
+/* Hero */
+
+.hero {
+    min-height: 760px;
+    height: auto;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 150px 20px 130px;
+    overflow: visible;
+    isolation: isolate;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background:
+        linear-gradient(rgba(3, 22, 13, 0.78), rgba(3, 24, 15, 0.91)),
+        url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e") center / cover no-repeat;
+    transform: scale(1.02);
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(ellipse at center, transparent 15%, rgba(2, 17, 10, 0.5) 100%);
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 950px;
+    text-align: center;
+    animation: heroAppear 1s ease both;
+}
+
+.hero h1 {
+    max-width: 900px;
+    margin: auto;
+    font-size: clamp(2.8rem, 6vw, 5.3rem);
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+    font-weight: 750;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero-description {
+    max-width: 680px;
+    margin: 27px auto 35px;
+    color: #c2d8c7;
+    font-size: 1.08rem;
+    line-height: 1.9;
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 28px;
+    left: 5%;
+    right: 5%;
+    display: flex;
+    justify-content: space-between;
+    color: rgba(220, 240, 222, 0.55);
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+}
+
+/* Introduction Features */
+
+.introduction {
+    padding-top: 120px;
+}
+
+.introduction-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 60px;
+}
+
+.feature {
+    padding: 32px 28px;
+    background: var(--background-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-large);
+    transition: var(--transition);
+}
+
+.feature:hover {
+    transform: translateY(-7px);
+    border-color: rgba(165, 255, 155, 0.4);
+    background: rgba(24, 69, 43, 0.7);
+}
+
+.feature-icon {
+    display: block;
+    font-size: 2.4rem;
+    margin-bottom: 22px;
+}
+
+.feature h3 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    color: var(--primary);
+}
+
+.feature p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+
+/* Featured Plants Actions */
+
+.explore-section {
+    padding-top: 90px;
+    padding-bottom: 110px;
+}
+
+.explore-actions {
+    margin-top: 48px;
+    text-align: center;
+}
+
+.explore-all-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 30px;
+    border-radius: 12px;
+    background: rgba(165, 255, 155, 0.14);
+    border: 1px solid rgba(165, 255, 155, 0.35);
+    color: var(--primary);
+    font-size: 0.98rem;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.explore-all-btn:hover {
+    background: var(--primary);
+    color: #062015;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(165, 255, 155, 0.22);
+}
+
+/* Categories Section Container */
+
+.categories-section {
+    max-width: none;
+    width: 100%;
+    padding: 110px max(5%, calc((100% - 1200px) / 2));
+    background: linear-gradient(135deg, rgba(14, 53, 33, 0.75), rgba(5, 31, 20, 0.9));
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+/* Botanical Knowledge */
+
+.knowledge-section {
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+.knowledge-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.knowledge-card {
+    position: relative;
+    padding: 32px;
+    background: linear-gradient(135deg, rgba(17, 57, 36, 0.75), rgba(8, 37, 23, 0.8));
+    border: 1px solid var(--border);
+    border-radius: var(--radius-medium);
+    transition: var(--transition);
+}
+
+.knowledge-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 0;
+    background: var(--primary);
+    border-radius: 5px;
+    transition: var(--transition);
+}
+
+.knowledge-card:hover::before {
+    height: 100%;
+}
+
+.knowledge-card:hover {
+    transform: translateX(5px);
+    border-color: rgba(165, 255, 155, 0.3);
+}
+
+.knowledge-card h3 {
+    color: var(--primary);
+    font-size: 1.2rem;
+    margin-bottom: 14px;
+}
+
+.knowledge-card p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.9;
+}
+
+/* Mission Section */
+
+.mission-section {
+    padding: 110px 20px;
+    background:
+        linear-gradient(rgba(4, 25, 15, 0.78), rgba(4, 25, 15, 0.9)),
+        url("https://images.unsplash.com/photo-1472396961693-142e6e269027") center / cover no-repeat;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.mission-content {
+    max-width: 780px;
+    margin: auto;
+    text-align: center;
+}
+
+.mission-content h2 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.3;
+    margin-bottom: 24px;
+}
+
+.mission-content p {
+    max-width: 680px;
+    margin: auto;
+    color: #c7d9ca;
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+.mission-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 27px;
+    background: var(--primary);
+    color: #082416;
+    border-radius: 9px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.mission-button:hover {
+    background: white;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(165, 255, 155, 0.2);
+}
+
+@media (max-width: 699px) {
+    .hero {
+        min-height: 670px;
+        padding: 125px 18px 110px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.35rem, 9.5vw, 3.4rem);
+        letter-spacing: -1.5px;
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+        line-height: 1.8;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        text-align: center;
+        font-size: 0.62rem;
+    }
+
+    .categories-section {
+        width: 100%;
+        padding: 75px 5%;
+    }
+
+    .introduction-features,
+    .knowledge-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .knowledge-card {
+        padding: 25px;
+    }
+
+    .mission-section {
+        padding: 80px 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+}

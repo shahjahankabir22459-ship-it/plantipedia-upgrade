@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore All 107 Plants | Plantipedia</title>
+
+    <!-- Primary SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Browse and filter all 107 botanical species in Plantipedia by category group, exact plant type, scientific name, or common name."
+    >
+    <meta
+      name="keywords"
+      content="Plantipedia explore, plant catalog, 107 plant species, flowering plants, fruit trees, indoor plants, succulents, botanical filter"
+    >
+    <meta name="author" content="Rayaan Tasnim">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#082619">
+    <link rel="icon" type="image/svg+xml" href="assets/vectors/favicon.svg">
+    <link rel="shortcut icon" href="assets/vectors/favicon.svg">
+    <link rel="canonical" href="https://rayaantasnim.github.io/plantipedia-clone/explore.html">
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:site_name" content="Plantipedia">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Explore All 107 Plants | Plantipedia">
+    <meta
+      property="og:description"
+      content="Browse and filter all 107 botanical species in Plantipedia by category group, exact plant type, scientific name, or common name."
+    >
+    <meta property="og:url" content="https://rayaantasnim.github.io/plantipedia-clone/explore.html">
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80"
+    >
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Explore All 107 Plants | Plantipedia">
+    <meta
+      name="twitter:description"
+      content="Browse and filter all 107 botanical species in Plantipedia by category group, exact plant type, scientific name, or common name."
+    >
+    <meta
+      name="twitter:image"
+      content="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80"
+    >
+
+    <!-- Modular Stylesheet -->
+    <link rel="stylesheet" href="styles/main.css">
+
+    <!-- Structured Data (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://rayaantasnim.github.io/plantipedia-clone/explore.html#collection",
+            "url": "https://rayaantasnim.github.io/plantipedia-clone/explore.html",
+            "name": "Explore All 107 Plants | Plantipedia",
+            "description": "Filterable archive of 107 plant species across flowering plants, fruit trees, herbs, shrubs, palms, succulents, cacti, and indoor plants.",
+            "inLanguage": "en",
+            "author": {
+              "@type": "Person",
+              "name": "Rayaan Tasnim"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Explore Plants",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/explore.html"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+
+  <body id="top">
+    <!-- Navigation -->
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="index.html" class="logo brand-logo" aria-label="Plantipedia Home">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0d3523"/>
+          <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+          <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+          <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+          <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="explore.html" class="active">Explore</a>
+        <a href="index.html#categories">Categories</a>
+        <a href="index.html#about">About</a>
+      </div>
+
+      <button
+        type="button"
+        class="nav-search-toggle"
+        aria-label="Search plants"
+        aria-expanded="false"
+        aria-controls="nav-search-drawer"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2"/>
+          <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div id="nav-search-drawer" class="nav-search">
+        <form id="nav-search-form" class="nav-search-form" autocomplete="off">
+          <input
+            type="search"
+            id="nav-search-input"
+            class="nav-search-input"
+            placeholder="Search plants..."
+            aria-label="Quick search plants"
+            aria-autocomplete="list"
+            aria-controls="nav-search-results"
+            spellcheck="false"
+          >
+          <button type="submit">Go</button>
+          <button type="button" class="nav-search-close" aria-label="Close search">✕</button>
+        </form>
+        <div
+          id="nav-search-results"
+          class="nav-search-results"
+          role="listbox"
+          aria-label="Quick plant suggestions"
+          hidden
+        ></div>
+      </div>
+    </nav>
+
+    <main class="explore-page-main">
+      <header class="explore-page-hero">
+        <span class="section-label">BOTANICAL ARCHIVE</span>
+        <h1>Explore the <span>Plant Collection</span></h1>
+        <p>
+          Filter across all 107 cataloged species by botanical group,
+          exact plant type, or common and scientific name.
+        </p>
+      </header>
+
+      <section class="explore-controls" aria-label="Filter and sort plants">
+        <div class="explore-search-row">
+          <div class="explore-search-field">
+            <svg class="explore-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+              <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <input
+              type="search"
+              id="explore-filter-input"
+              class="explore-filter-input"
+              placeholder="Filter by name, scientific name, or synonym..."
+              aria-label="Filter plant collection"
+            >
+          </div>
+
+          <div class="explore-action-controls">
+            <div class="explore-sort-group">
+              <label for="explore-sort-select" class="explore-sort-label">Sort by</label>
+              <select
+                id="explore-sort-select"
+                class="explore-sort-select"
+                aria-label="Sort plants"
+              >
+                <option value="default">Default</option>
+                <option value="az">Name: A–Z</option>
+                <option value="za">Name: Z–A</option>
+                <option value="featured">Featured Articles First</option>
+              </select>
+            </div>
+
+            <button
+              type="button"
+              id="explore-reset-btn"
+              class="explore-reset-btn"
+              hidden
+            >
+              Clear Filters
+            </button>
+          </div>
+        </div>
+
+        <div
+          id="category-filter-pills"
+          class="category-filter-pills"
+          role="group"
+          aria-label="Botanical category groups"
+        ></div>
+      </section>
+
+      <div class="explore-meta-row">
+        <p id="explore-results-summary" role="status" aria-live="polite">
+          Loading plant collection...
+        </p>
+      </div>
+
+      <div id="explore-grid" class="plant-grid"></div>
+
+      <!-- Sticky Pagination Bar (10 plants per page) -->
+      <nav
+        id="sticky-pagination"
+        class="sticky-pagination"
+        aria-label="Plant collection pagination"
+      >
+        <span id="pagination-info" class="pagination-info"></span>
+        <div id="pagination-controls" class="pagination-controls"></div>
+      </nav>
+    </main>
+
+    <!-- Unified Footer -->
+    <footer class="plantipedia-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo brand-logo-footer" aria-label="Plantipedia Home">
+            <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="16" fill="#0d3523"/>
+              <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+              <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+              <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+              <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+          </a>
+          <p>
+            Discover the beauty, diversity, and importance of the
+            plant kingdom. Explore nature, one plant at a time.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="explore.html">All Plants (107)</a>
+          <a href="index.html#categories">Categories</a>
+          <a href="index.html#about">About</a>
+        </div>
+
+        <div class="footer-links">
+          <h3>Featured Species</h3>
+          <a href="plants/ixora.html">Ixora</a>
+          <a href="plants/mango.html">Mango</a>
+          <a href="plants/rose.html">Rose</a>
+          <a href="#top">Back to Top ↑</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Plantipedia. All rights reserved.</p>
+        <span>Made for nature lovers 🌱</span>
+      </div>
+    </footer>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

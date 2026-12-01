@@ -1,773 +1,413 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Periwinkle (Catharanthus roseus) | Plantipedia</title>
 
-    <meta name="description" content="Discover Madagascar periwinkle, Catharanthus roseus, also known as Sadabahar. Explore its botanical description, classification, habitat, uses, ecology and cultivation.">
+    <!-- Primary SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Discover Madagascar periwinkle, Catharanthus roseus, also known as Sadabahar. Explore its botanical description, classification, habitat, uses, ecology and cultivation."
+    >
+    <meta
+      name="keywords"
+      content="Periwinkle, Catharanthus roseus, sadabahar, vinca, madagascar periwinkle, nayantara, Flowering Plant, Apocynaceae, Plantipedia, botany, plant care, botanical classification"
+    >
+    <meta name="author" content="Rayaan Tasnim">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#082619">
+    <link rel="icon" type="image/svg+xml" href="../assets/vectors/favicon.svg">
+    <link rel="shortcut icon" href="../assets/vectors/favicon.svg">
+    <link rel="canonical" href="https://rayaantasnim.github.io/plantipedia-clone/plants/periwinkle.html">
 
-    <link rel="stylesheet" href="../style.css">
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:site_name" content="Plantipedia">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Periwinkle (Catharanthus roseus) | Plantipedia">
+    <meta
+      property="og:description"
+      content="Discover Madagascar periwinkle, Catharanthus roseus, also known as Sadabahar. Explore its botanical description, classification, habitat, uses, ecology and cultivation."
+    >
+    <meta property="og:url" content="https://rayaantasnim.github.io/plantipedia-clone/plants/periwinkle.html">
+    <meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Vinca_%28Catharanthus_roseus%29_cultivada_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55231652268.jpg/960px-Vinca_%28Catharanthus_roseus%29_cultivada_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55231652268.jpg">
 
-    <style>
-        /* Article layout */
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Periwinkle (Catharanthus roseus) | Plantipedia">
+    <meta
+      name="twitter:description"
+      content="Discover Madagascar periwinkle, Catharanthus roseus, also known as Sadabahar. Explore its botanical description, classification, habitat, uses, ecology and cultivation."
+    >
+    <meta name="twitter:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Vinca_%28Catharanthus_roseus%29_cultivada_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55231652268.jpg/960px-Vinca_%28Catharanthus_roseus%29_cultivada_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55231652268.jpg">
 
-        .article-container {
-            width: min(1100px, 92%);
-            margin: 110px auto 60px;
-        }
+    <!-- Modular Stylesheet -->
+    <link rel="stylesheet" href="../styles/main.css">
 
-        .article-header {
-            margin-bottom: 30px;
-        }
-
-        .article-header h1 {
-            font-size: clamp(2.4rem, 5vw, 3.8rem);
-            color: var(--primary);
-            margin-bottom: 8px;
-        }
-
-        .scientific-name {
-            font-size: 1.15rem;
-            color: var(--text-secondary);
-            font-style: italic;
-        }
-
-        .article-layout {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) 310px;
-            gap: 35px;
-            align-items: start;
-        }
-
-        .article-content {
-            min-width: 0;
-        }
-
-        .article-content section {
-            margin-bottom: 35px;
-            scroll-margin-top: 100px;
-        }
-
-        .article-content h2 {
-            color: var(--primary);
-            font-size: 1.65rem;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 10px;
-            margin-bottom: 16px;
-        }
-
-        .article-content p {
-            color: var(--text-primary);
-            line-height: 1.85;
-            margin-bottom: 15px;
-        }
-
-        .article-content ul {
-            padding-left: 25px;
-            line-height: 1.9;
-            color: var(--text-primary);
-        }
-
-        .plant-image {
-            margin: 25px 0;
-        }
-
-        .plant-image img {
-            display: block;
-            width: 100%;
-            max-height: 430px;
-            object-fit: cover;
-            border-radius: 14px;
-            border: 1px solid var(--border);
-        }
-
-        .plant-image figcaption {
-            text-align: center;
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            margin-top: 9px;
-        }
-
-        /* Table of contents */
-
-        .article-toc {
-            background: rgba(165, 255, 155, 0.06);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 20px;
-            margin: 25px 0;
-        }
-
-        .article-toc h3 {
-            color: var(--primary);
-            margin-bottom: 10px;
-        }
-
-        .article-toc ol {
-            padding-left: 22px;
-            line-height: 1.9;
-        }
-
-        .article-toc a {
-            color: var(--text-primary);
-            text-decoration: none;
-        }
-
-        .article-toc a:hover {
-            color: var(--primary);
-        }
-
-        /* Independently scrollable botanical profile */
-
-        .plant-infobox {
-            position: sticky;
-            top: 100px;
-            height: calc(100vh - 125px);
-            overflow-y: auto;
-            overflow-x: hidden;
-            padding: 0;
-            border: 1px solid rgba(205, 170, 255, 0.2);
-            border-radius: 22px;
-            background: linear-gradient(
-                160deg,
-                rgba(49, 31, 76, 0.98),
-                rgba(18, 15, 38, 0.98)
-            );
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
-            scrollbar-width: thin;
-            scrollbar-color: #a88bd8 transparent;
-        }
-
-        .plant-infobox::-webkit-scrollbar {
-            width: 6px;
-        }
-
-        .plant-infobox::-webkit-scrollbar-track {
-            background: transparent;
-        }
-
-        .plant-infobox::-webkit-scrollbar-thumb {
-            background: #a88bd8;
-            border-radius: 10px;
-        }
-
-        /* Violet profile heading */
-
-        .plant-info-heading {
-            padding: 22px 20px 18px;
-            background: linear-gradient(135deg, #68448e, #382353);
-            border-bottom: 1px solid rgba(220, 190, 255, 0.18);
-        }
-
-        .plant-info-heading span {
-            display: block;
-            color: #e2c6ff;
-            font-size: 0.72rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 7px;
-        }
-
-        .plant-info-heading h2 {
-            color: #ffffff;
-            font-size: 1.8rem;
-            margin: 0;
-        }
-
-        .plant-info-heading p {
-            color: #e0d0f2;
-            font-style: italic;
-            margin: 5px 0 0;
-            font-size: 0.95rem;
-        }
-
-        /* Profile image */
-
-        .plant-info-image {
-            padding: 14px 14px 0;
-        }
-
-        .plant-info-image img {
-            display: block;
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            border-radius: 14px;
-        }
-
-        /* Information tiles */
-
-        .plant-info-details {
-            padding: 18px 14px;
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-        }
-
-        .info-item {
-            min-height: 78px;
-            padding: 12px;
-            background: rgba(205, 170, 255, 0.055);
-            border: 1px solid rgba(205, 170, 255, 0.12);
-            border-radius: 12px;
-            transition: 0.25s ease;
-        }
-
-        .info-item:hover {
-            background: rgba(205, 170, 255, 0.13);
-            transform: translateY(-3px);
-        }
-
-        .info-item span {
-            display: block;
-            color: #c3a9df;
-            font-size: 0.72rem;
-            margin-bottom: 7px;
-            text-transform: uppercase;
-            letter-spacing: 0.7px;
-        }
-
-        .info-item strong {
-            display: block;
-            color: #f3eaff;
-            font-size: 0.91rem;
-            line-height: 1.4;
-            font-weight: 600;
-        }
-
-        .plant-info-footer {
-            padding: 13px 18px;
-            border-top: 1px solid rgba(205, 170, 255, 0.15);
-            color: #e2c6ff;
-            font-size: 0.78rem;
-            text-align: center;
-            letter-spacing: 1px;
-        }
-
-        /* Highlight box */
-
-        .fact-box {
-            padding: 18px;
-            margin: 20px 0;
-            border-left: 4px solid var(--primary);
-            background: rgba(165, 255, 155, 0.07);
-            border-radius: 0 10px 10px 0;
-        }
-
-        .fact-box strong {
-            color: var(--primary);
-        }
-
-        @media (max-width: 800px) {
-            .article-layout {
-                grid-template-columns: 1fr;
+    <!-- Structured Data (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "TechArticle",
+            "@id": "https://rayaantasnim.github.io/plantipedia-clone/plants/periwinkle.html#article",
+            "headline": "Periwinkle (Catharanthus roseus) | Plantipedia",
+            "name": "Periwinkle (Catharanthus roseus)",
+            "description": "Discover Madagascar periwinkle, Catharanthus roseus, also known as Sadabahar. Explore its botanical description, classification, habitat, uses, ecology and cultivation.",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Vinca_%28Catharanthus_roseus%29_cultivada_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55231652268.jpg/960px-Vinca_%28Catharanthus_roseus%29_cultivada_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55231652268.jpg",
+            "mainEntityOfPage": "https://rayaantasnim.github.io/plantipedia-clone/plants/periwinkle.html",
+            "inLanguage": "en",
+            "articleSection": "Flowering Plant",
+            "keywords": "Periwinkle, Catharanthus roseus, sadabahar, vinca, madagascar periwinkle, nayantara, Flowering Plant, Apocynaceae, Plantipedia, botany, plant care, botanical classification",
+            "author": {
+              "@type": "Person",
+              "name": "Rayaan Tasnim"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Plantipedia",
+              "url": "https://rayaantasnim.github.io/plantipedia-clone/"
+            },
+            "about": {
+              "@type": "Thing",
+              "name": "Periwinkle",
+              "alternateName": [
+                "Catharanthus roseus",
+                "sadabahar",
+                "vinca",
+                "madagascar periwinkle",
+                "nayantara"
+              ],
+              "description": "A tropical perennial plant known for its attractive pink and white flowers."
             }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Flowering Plants",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/explore.html?category=flowering-plants"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Periwinkle",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/plants/periwinkle.html"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the botanical classification and origin of Periwinkle?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Its scientific name is Catharanthus roseus. It belongs to the botanical family Apocynaceae. Plant type: Evergreen perennial. Native range: Madagascar."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What sunlight and soil conditions does Periwinkle need?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sunlight: Full sunlight encourages abundant flowering. Partial shade is tolerated. Soil: Prefers well-drained soil. A loose mixture containing garden soil, compost and sand works well for containers."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How should Periwinkle be watered and propagated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Watering: Water when the upper soil begins to dry. Avoid overwatering. Propagation: Commonly propagated by seeds and stem cuttings."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are other common names for Periwinkle?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Periwinkle (Catharanthus roseus) is also known as sadabahar, vinca, madagascar periwinkle, nayantara."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
 
-            .plant-infobox {
-                position: static;
-                height: auto;
-                max-height: none;
-                overflow: visible;
-                grid-row: 1;
-            }
-
-            .plant-info-image img {
-                height: 260px;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
+  <body id="top" data-plant-theme="periwinkle">
     <!-- Navigation -->
     <header class="navbar">
-        <a href="../index.html" class="logo">Plantipedia 🌺</a>
+      <a href="../index.html" class="logo brand-logo" aria-label="Plantipedia Home">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0d3523"/>
+          <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+          <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+          <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+          <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../explore.html">Explore</a>
+        <a href="../index.html#categories">Categories</a>
+        <a href="../index.html#about">About</a>
+      </nav>
+      <button
+        type="button"
+        class="nav-search-toggle"
+        aria-label="Search plants"
+        aria-expanded="false"
+        aria-controls="nav-search-drawer"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2"/>
+          <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
 
-        <nav class="nav-links">
-            <a href="../index.html">Home</a>
-            <a href="../index.html#plants">Plants</a>
-            <a href="../index.html#categories">Categories</a>
-            <a href="../index.html#about">About</a>
-        </nav>
+      <div id="nav-search-drawer" class="nav-search">
+        <form id="nav-search-form" class="nav-search-form" autocomplete="off">
+          <input type="search" id="nav-search-input" class="nav-search-input" placeholder="Search plants..." aria-label="Quick search plants" aria-autocomplete="list" aria-controls="nav-search-results" spellcheck="false">
+          <button type="submit">Go</button>
+          <button type="button" class="nav-search-close" aria-label="Close search">✕</button>
+        </form>
+        <div id="nav-search-results" class="nav-search-results" role="listbox" aria-label="Quick plant suggestions" hidden></div>
+      </div>
     </header>
-
-
     <main class="article-container">
-
-        <header class="article-header">
-            <h1>Periwinkle</h1>
-            <p class="scientific-name">Catharanthus roseus (L.) G.Don</p>
-        </header>
-
-
-        <div class="article-layout">
-
-            <article class="article-content">
-
-                <!-- Introduction -->
-                <section id="introduction">
-                    <h2>Introduction</h2>
-
-                    <p>
-                        <strong>Madagascar periwinkle</strong>
-                        (<em>Catharanthus roseus</em>) is an evergreen
-                        flowering perennial plant belonging to the family
-                        <em>Apocynaceae</em>. It is widely grown as an
-                        ornamental plant because of its attractive flowers
-                        and ability to grow in warm climates.
-                    </p>
-
-                    <p>
-                        In Bangladesh and several other South Asian countries,
-                        it is commonly known as <strong>Sadabahar</strong>,
-                        a name referring to its tendency to flower over
-                        much of the year under favourable conditions.
-                    </p>
-
-                    <figure class="plant-image">
-                        <img
-                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDpq56v04JONVvwzvXojvcE501AwnfYssi5Q_kEtZKTA&s=10"
-                            alt="Pink Madagascar periwinkle flowers"
-                            loading="lazy"
-                        >
-                        <figcaption>
-                            Madagascar periwinkle is valued for its simple,
-                            colourful flowers.
-                        </figcaption>
-                    </figure>
-
-                    <p>
-                        The flowers commonly appear in shades of pink,
-                        rose, white and purple, often with a contrasting
-                        central eye. Its adaptability, relatively low
-                        maintenance requirements and long flowering
-                        period make it popular in home gardens and
-                        landscape designs.
-                    </p>
-                </section>
-
-
-                <!-- Table of contents -->
-                <nav class="article-toc" aria-label="Table of contents">
-                    <h3>Contents</h3>
-                    <ol>
-                        <li><a href="#description">Botanical description</a></li>
-                        <li><a href="#classification">Scientific classification</a></li>
-                        <li><a href="#habitat">Habitat and distribution</a></li>
-                        <li><a href="#ecology">Ecology</a></li>
-                        <li><a href="#uses">Uses and importance</a></li>
-                        <li><a href="#cultivation">Cultivation and care</a></li>
-                        <li><a href="#facts">Interesting facts</a></li>
-                    </ol>
-                </nav>
-
-
-                <!-- Botanical description -->
-                <section id="description">
-                    <h2>Botanical description</h2>
-
-                    <p>
-                        <em>Catharanthus roseus</em> is a small,
-                        much-branched evergreen herb or subshrub.
-                        It commonly grows to approximately 30–100 cm
-                        tall, depending on environmental conditions
-                        and cultivar.
-                    </p>
-
-                    <p>
-                        Its stems are generally erect and become
-                        somewhat woody near the base as the plant
-                        matures. The leaves are simple, opposite,
-                        glossy and elliptic to oblong, with a
-                        prominent pale midrib.
-                    </p>
-
-                    <p>
-                        The flowers are usually borne singly or in
-                        small groups in the leaf axils. Each flower
-                        has five spreading petals forming a
-                        characteristic pinwheel-like shape.
-                    </p>
-
-                    <p>
-                        Flower colours include pink, rose, white
-                        and occasionally other shades in cultivated
-                        varieties. Many flowers have a contrasting
-                        central eye.
-                    </p>
-
-                    <figure class="plant-image">
-                        <img
-                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJvCqP1dP5FWCfwLQeirIfHWCvz28bJfGXMSGQtccLtQ&s=10"
-                            alt="Close-up of Madagascar periwinkle flowers"
-                            loading="lazy"
-                        >
-                        <figcaption>
-                            The five-petalled flowers have a distinctive
-                            pinwheel-like appearance.
-                        </figcaption>
-                    </figure>
-
-                    <p>
-                        The fruit consists of two narrow, elongated
-                        follicles. When mature, they split open to
-                        release small seeds.
-                    </p>
-                </section>
-
-
-                <!-- Classification -->
-                <section id="classification">
-                    <h2>Scientific classification</h2>
-
-                    <p>
-                        Madagascar periwinkle belongs to the
-                        dogbane family, Apocynaceae, which contains
-                        many flowering plants with milky latex.
-                    </p>
-
-                    <ul>
-                        <li><strong>Kingdom:</strong> Plantae</li>
-                        <li><strong>Clade:</strong> Angiosperms</li>
-                        <li><strong>Clade:</strong> Eudicots</li>
-                        <li><strong>Order:</strong> Gentianales</li>
-                        <li><strong>Family:</strong> Apocynaceae</li>
-                        <li><strong>Subfamily:</strong> Rauvolfioideae</li>
-                        <li><strong>Genus:</strong> <em>Catharanthus</em></li>
-                        <li><strong>Species:</strong> <em>Catharanthus roseus</em></li>
-                    </ul>
-
-                    <div class="fact-box">
-                        <strong>Taxonomic note:</strong>
-                        Madagascar periwinkle was formerly classified
-                        under the genus <em>Vinca</em>. Its currently
-                        accepted scientific name is
-                        <em>Catharanthus roseus</em>.
-                    </div>
-                </section>
-
-
-                <!-- Habitat -->
-                <section id="habitat">
-                    <h2>Habitat and distribution</h2>
-
-                    <p>
-                        Madagascar periwinkle is native to Madagascar,
-                        an island nation off the southeastern coast
-                        of Africa. Its natural habitats include
-                        open areas, grasslands and disturbed sites
-                        in tropical environments.
-                    </p>
-
-                    <p>
-                        Through ornamental cultivation, the plant
-                        has become widespread in tropical and
-                        subtropical regions around the world.
-                    </p>
-
-                    <p>
-                        It is commonly cultivated in South Asia,
-                        Southeast Asia, Africa, the Caribbean and
-                        parts of the Americas.
-                    </p>
-
-                    <p>
-                        In Bangladesh, it is a familiar garden plant
-                        and can grow in home gardens, roadsides,
-                        pots and flower beds. It generally performs
-                        well in warm weather with adequate sunlight
-                        and well-drained soil.
-                    </p>
-                </section>
-
-
-                <!-- Ecology -->
-                <section id="ecology">
-                    <h2>Ecology</h2>
-
-                    <p>
-                        The flowers of Madagascar periwinkle can
-                        attract butterflies and other insects.
-                        Their nectar provides a food resource for
-                        visiting pollinators.
-                    </p>
-
-                    <p>
-                        The plant is relatively tolerant of heat
-                        and short periods of dry weather once
-                        established. However, it does not perform
-                        well in persistently waterlogged soil.
-                    </p>
-
-                    <p>
-                        In regions where it has been introduced,
-                        it can sometimes establish outside gardens.
-                        Its spread should be monitored in areas
-                        where it is considered invasive or
-                        environmentally problematic.
-                    </p>
-                </section>
-
-
-                <!-- Uses -->
-                <section id="uses">
-                    <h2>Uses and importance</h2>
-
-                    <p>
-                        Madagascar periwinkle is important both
-                        as an ornamental plant and as a source
-                        of scientifically significant natural
-                        compounds.
-                    </p>
-
-                    <ul>
-                        <li>
-                            <strong>Ornamental gardening:</strong>
-                            Widely grown in flower beds, borders,
-                            pots and home gardens.
-                        </li>
-
-                        <li>
-                            <strong>Landscape decoration:</strong>
-                            Its long flowering period makes it
-                            useful for tropical landscaping.
-                        </li>
-
-                        <li>
-                            <strong>Pharmaceutical importance:</strong>
-                            The plant produces important alkaloids,
-                            including vincristine and vinblastine,
-                            which are used in certain cancer
-                            treatments.
-                        </li>
-
-                        <li>
-                            <strong>Scientific research:</strong>
-                            Its complex alkaloid chemistry has
-                            made it an important subject of
-                            pharmacological research.
-                        </li>
-                    </ul>
-
-                    <div class="fact-box">
-                        <strong>Important safety information:</strong>
-                        Madagascar periwinkle contains toxic alkaloids.
-                        It should not be eaten or used for self-treatment.
-                        Its medicinal compounds require controlled
-                        pharmaceutical preparation and medical supervision.
-                    </div>
-                </section>
-
-
-                <!-- Cultivation -->
-                <section id="cultivation">
-                    <h2>Cultivation and care</h2>
-
-                    <p>
-                        Madagascar periwinkle is relatively easy
-                        to cultivate in tropical climates. It is
-                        suitable for garden beds and containers
-                        and can flower for much of the year in
-                        favourable conditions.
-                    </p>
-
-                    <figure class="plant-image">
-                        <img
-                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGvB7SjoI4iNz1ADfI2gIjglYH_vPG0ZwZNWRHXVCDlA&s=10"
-                            alt="Periwinkle plants with pink flowers"
-                            loading="lazy"
-                        >
-                        <figcaption>
-                            Periwinkle plants growing in suitable
-                            warm conditions.
-                        </figcaption>
-                    </figure>
-
-                    <ul>
-                        <li>
-                            <strong>Sunlight:</strong>
-                            Full sunlight encourages abundant flowering.
-                            Partial shade is tolerated.
-                        </li>
-
-                        <li>
-                            <strong>Soil:</strong>
-                            Prefers well-drained soil. A loose mixture
-                            containing garden soil, compost and sand
-                            works well for containers.
-                        </li>
-
-                        <li>
-                            <strong>Water:</strong>
-                            Water when the upper soil begins to dry.
-                            Avoid overwatering.
-                        </li>
-
-                        <li>
-                            <strong>Temperature:</strong>
-                            Prefers warm conditions and is sensitive
-                            to frost.
-                        </li>
-
-                        <li>
-                            <strong>Fertilizer:</strong>
-                            Apply a balanced fertilizer in moderate
-                            amounts during active growth.
-                        </li>
-
-                        <li>
-                            <strong>Pruning:</strong>
-                            Pinching growing tips can encourage
-                            branching and a bushier appearance.
-                        </li>
-
-                        <li>
-                            <strong>Propagation:</strong>
-                            Commonly propagated by seeds and stem
-                            cuttings.
-                        </li>
-
-                        <li>
-                            <strong>Drainage:</strong>
-                            Good drainage is essential because
-                            prolonged waterlogging can damage
-                            the roots.
-                        </li>
-                    </ul>
-
-                    <div class="fact-box">
-                        <strong>Growing tip:</strong>
-                        In Bangladesh's warm climate, grow Sadabahar
-                        in a sunny location and use a pot with
-                        drainage holes. Avoid keeping the soil
-                        continuously wet.
-                    </div>
-                </section>
-
-
-                <!-- Interesting facts -->
-                <section id="facts">
-                    <h2>Interesting facts</h2>
-
-                    <ul>
-                        <li>
-                            Madagascar periwinkle is native to Madagascar.
-                        </li>
-
-                        <li>
-                            In Bangladesh, it is widely known as Sadabahar.
-                        </li>
-
-                        <li>
-                            Its flowers have five characteristic petals.
-                        </li>
-
-                        <li>
-                            It belongs to the dogbane family,
-                            Apocynaceae.
-                        </li>
-
-                        <li>
-                            It produces alkaloids that have important
-                            pharmaceutical applications.
-                        </li>
-
-                        <li>
-                            The plant can flower over much of the
-                            year in warm tropical conditions.
-                        </li>
-
-                        <li>
-                            Despite its attractive appearance,
-                            the plant is toxic if ingested.
-                        </li>
-                    </ul>
-                </section>
-
-            </article>
-
-
-            <!-- Botanical profile card -->
-            <aside class="plant-infobox">
-
-                <div class="plant-info-heading">
-                    <span>Botanical Profile</span>
-                    <h2>Periwinkle</h2>
-                    <p>Catharanthus roseus</p>
-                </div>
-
-                <div class="plant-info-image">
-                    <img
-                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6km7CPke4BhuEVNXvXrmzTevy7vCkFEUyUYG6G5WTbg&s=10"
-                        alt="Madagascar periwinkle flowers"
-                        loading="lazy"
-                    >
-                </div>
-
-                <div class="plant-info-details">
-
-                    <div class="info-item">
-                        <span>Family</span>
-                        <strong>Apocynaceae</strong>
-                    </div>
-
-                    <div class="info-item">
-                        <span>Plant type</span>
-                        <strong>Evergreen perennial</strong>
-                    </div>
-
-                    <div class="info-item">
-                        <span>Native range</span>
-                        <strong>Madagascar</strong>
-                    </div>
-
-                    <div class="info-item">
-                        <span>Flower colours</span>
-                        <strong>Pink, white, rose and purple</strong>
-                    </div>
-
-                    <div class="info-item">
-                        <span>Sunlight</span>
-                        <strong>Full sun to partial shade</strong>
-                    </div>
-
-                    <div class="info-item">
-                        <span>Propagation</span>
-                        <strong>Seeds and stem cuttings</strong>
-                    </div>
-
-                    <div class="info-item">
-                        <span>Common name</span>
-                        <strong>Sadabahar</strong>
-                    </div>
-
-                    <div class="info-item">
-                        <span>Growth habit</span>
-                        <strong>Herb or subshrub</strong>
-                    </div>
-
-                </div>
-
-                <div class="plant-info-footer">
-                    PLANTIPEDIA • PLANT PROFILE
-                </div>
-
-            </aside>
-
-        </div>
-
+      <header class="article-header">
+        <h1>Periwinkle</h1>
+        <p class="scientific-name">Catharanthus roseus (L.) G.Don</p>
+      </header>
+      <div class="article-layout">
+        <article class="article-content">
+          <!-- Introduction -->
+          <section id="introduction">
+            <h2>Introduction</h2>
+            <p><strong>Madagascar periwinkle</strong> (<em>Catharanthus roseus</em>) is an evergreen flowering perennial plant belonging to the family <em>Apocynaceae</em>. It is widely grown as an ornamental plant because of its attractive flowers and ability to grow in warm climates.</p>
+            <p>In Bangladesh and several other South Asian countries, it is commonly known as <strong>Sadabahar</strong>, a name referring to its tendency to flower over much of the year under favourable conditions.</p>
+            <figure class="plant-image">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Vinca_%28Catharanthus_roseus%29_cultivada_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55231652268.jpg/960px-Vinca_%28Catharanthus_roseus%29_cultivada_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55231652268.jpg" alt="Pink Madagascar periwinkle flowers" loading="lazy">
+              <figcaption>Madagascar periwinkle is valued for its simple, colourful flowers.</figcaption>
+            </figure>
+            <p>The flowers commonly appear in shades of pink, rose, white and purple, often with a contrasting central eye. Its adaptability, relatively low maintenance requirements and long flowering period make it popular in home gardens and landscape designs.</p>
+          </section>
+          <!-- Table of contents -->
+          <nav class="article-toc" aria-label="Table of contents">
+            <h3>Contents</h3>
+            <ol>
+              <li><a href="#description">Botanical description</a></li>
+              <li><a href="#classification">Scientific classification</a></li>
+              <li><a href="#habitat">Habitat and distribution</a></li>
+              <li><a href="#ecology">Ecology</a></li>
+              <li><a href="#uses">Uses and importance</a></li>
+              <li><a href="#cultivation">Cultivation and care</a></li>
+              <li><a href="#facts">Interesting facts</a></li>
+            </ol>
+          </nav>
+          <!-- Botanical description -->
+          <section id="description">
+            <h2>Botanical description</h2>
+            <p><em>Catharanthus roseus</em> is a small, much-branched evergreen herb or subshrub. It commonly grows to approximately 30–100 cm tall, depending on environmental conditions and cultivar.</p>
+            <p>Its stems are generally erect and become somewhat woody near the base as the plant matures. The leaves are simple, opposite, glossy and elliptic to oblong, with a prominent pale midrib.</p>
+            <p>The flowers are usually borne singly or in small groups in the leaf axils. Each flower has five spreading petals forming a characteristic pinwheel-like shape.</p>
+            <p>Flower colours include pink, rose, white and occasionally other shades in cultivated varieties. Many flowers have a contrasting central eye.</p>
+            <figure class="plant-image">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Catharanthus_roseus24_08_2012_%282%29.JPG/960px-Catharanthus_roseus24_08_2012_%282%29.JPG" alt="Close-up of Madagascar periwinkle flowers" loading="lazy">
+              <figcaption>The five-petalled flowers have a distinctive pinwheel-like appearance.</figcaption>
+            </figure>
+            <p>The fruit consists of two narrow, elongated follicles. When mature, they split open to release small seeds.</p>
+          </section>
+          <!-- Classification -->
+          <section id="classification">
+            <h2>Scientific classification</h2>
+            <p>Madagascar periwinkle belongs to the dogbane family, Apocynaceae, which contains many flowering plants with milky latex.</p>
+            <ul>
+              <li><strong>Kingdom:</strong> Plantae</li>
+              <li><strong>Clade:</strong> Angiosperms</li>
+              <li><strong>Clade:</strong> Eudicots</li>
+              <li><strong>Order:</strong> Gentianales</li>
+              <li><strong>Family:</strong> Apocynaceae</li>
+              <li><strong>Subfamily:</strong> Rauvolfioideae</li>
+              <li><strong>Genus:</strong> <em>Catharanthus</em></li>
+              <li><strong>Species:</strong> <em>Catharanthus roseus</em></li>
+            </ul>
+            <div class="fact-box">
+              <strong>Taxonomic note:</strong>
+              Madagascar periwinkle was formerly classified under the genus
+              <em>Vinca</em>
+              . Its currently accepted scientific name is
+              <em>Catharanthus roseus</em>
+              .
+            </div>
+          </section>
+          <!-- Habitat -->
+          <section id="habitat">
+            <h2>Habitat and distribution</h2>
+            <p>Madagascar periwinkle is native to Madagascar, an island nation off the southeastern coast of Africa. Its natural habitats include open areas, grasslands and disturbed sites in tropical environments.</p>
+            <p>Through ornamental cultivation, the plant has become widespread in tropical and subtropical regions around the world.</p>
+            <p>It is commonly cultivated in South Asia, Southeast Asia, Africa, the Caribbean and parts of the Americas.</p>
+            <p>In Bangladesh, it is a familiar garden plant and can grow in home gardens, roadsides, pots and flower beds. It generally performs well in warm weather with adequate sunlight and well-drained soil.</p>
+          </section>
+          <!-- Ecology -->
+          <section id="ecology">
+            <h2>Ecology</h2>
+            <p>The flowers of Madagascar periwinkle can attract butterflies and other insects. Their nectar provides a food resource for visiting pollinators.</p>
+            <p>The plant is relatively tolerant of heat and short periods of dry weather once established. However, it does not perform well in persistently waterlogged soil.</p>
+            <p>In regions where it has been introduced, it can sometimes establish outside gardens. Its spread should be monitored in areas where it is considered invasive or environmentally problematic.</p>
+          </section>
+          <!-- Uses -->
+          <section id="uses">
+            <h2>Uses and importance</h2>
+            <p>Madagascar periwinkle is important both as an ornamental plant and as a source of scientifically significant natural compounds.</p>
+            <ul>
+              <li><strong>Ornamental gardening:</strong> Widely grown in flower beds, borders, pots and home gardens.</li>
+              <li><strong>Landscape decoration:</strong> Its long flowering period makes it useful for tropical landscaping.</li>
+              <li><strong>Pharmaceutical importance:</strong> The plant produces important alkaloids, including vincristine and vinblastine, which are used in certain cancer treatments.</li>
+              <li><strong>Scientific research:</strong> Its complex alkaloid chemistry has made it an important subject of pharmacological research.</li>
+            </ul>
+            <div class="fact-box">
+              <strong>Important safety information:</strong>
+              Madagascar periwinkle contains toxic alkaloids. It should not be eaten or used for self-treatment. Its medicinal compounds require controlled pharmaceutical preparation and medical supervision.
+            </div>
+          </section>
+          <!-- Cultivation -->
+          <section id="cultivation">
+            <h2>Cultivation and care</h2>
+            <p>Madagascar periwinkle is relatively easy to cultivate in tropical climates. It is suitable for garden beds and containers and can flower for much of the year in favourable conditions.</p>
+            <figure class="plant-image">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Catharanthus_roseus_white%2C_West_Bengal%2C_India_20120903.jpg/960px-Catharanthus_roseus_white%2C_West_Bengal%2C_India_20120903.jpg" alt="Periwinkle plants with pink flowers" loading="lazy">
+              <figcaption>Periwinkle plants growing in suitable warm conditions.</figcaption>
+            </figure>
+            <ul>
+              <li><strong>Sunlight:</strong> Full sunlight encourages abundant flowering. Partial shade is tolerated.</li>
+              <li><strong>Soil:</strong> Prefers well-drained soil. A loose mixture containing garden soil, compost and sand works well for containers.</li>
+              <li><strong>Water:</strong> Water when the upper soil begins to dry. Avoid overwatering.</li>
+              <li><strong>Temperature:</strong> Prefers warm conditions and is sensitive to frost.</li>
+              <li><strong>Fertilizer:</strong> Apply a balanced fertilizer in moderate amounts during active growth.</li>
+              <li><strong>Pruning:</strong> Pinching growing tips can encourage branching and a bushier appearance.</li>
+              <li><strong>Propagation:</strong> Commonly propagated by seeds and stem cuttings.</li>
+              <li><strong>Drainage:</strong> Good drainage is essential because prolonged waterlogging can damage the roots.</li>
+            </ul>
+            <div class="fact-box">
+              <strong>Growing tip:</strong>
+              In Bangladesh's warm climate, grow Sadabahar in a sunny location and use a pot with drainage holes. Avoid keeping the soil continuously wet.
+            </div>
+          </section>
+          <!-- Interesting facts -->
+          <section id="facts">
+            <h2>Interesting facts</h2>
+            <ul>
+              <li>Madagascar periwinkle is native to Madagascar.</li>
+              <li>In Bangladesh, it is widely known as Sadabahar.</li>
+              <li>Its flowers have five characteristic petals.</li>
+              <li>It belongs to the dogbane family, Apocynaceae.</li>
+              <li>It produces alkaloids that have important pharmaceutical applications.</li>
+              <li>The plant can flower over much of the year in warm tropical conditions.</li>
+              <li>Despite its attractive appearance, the plant is toxic if ingested.</li>
+            </ul>
+          </section>
+        </article>
+        <!-- Botanical profile card -->
+        <aside class="plant-infobox">
+          <div class="plant-info-heading">
+            <span>Botanical Profile</span>
+            <h2>Periwinkle</h2>
+            <p>Catharanthus roseus</p>
+          </div>
+          <div class="plant-info-image">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Catharanthus_roseus_MHNT.BOT.2005.0962.jpg/960px-Catharanthus_roseus_MHNT.BOT.2005.0962.jpg" alt="Madagascar periwinkle flowers" loading="lazy">
+          </div>
+          <div class="plant-info-details">
+            <div class="info-item">
+              <span>Family</span>
+              <strong>Apocynaceae</strong>
+            </div>
+            <div class="info-item">
+              <span>Plant type</span>
+              <strong>Evergreen perennial</strong>
+            </div>
+            <div class="info-item">
+              <span>Native range</span>
+              <strong>Madagascar</strong>
+            </div>
+            <div class="info-item">
+              <span>Flower colours</span>
+              <strong>Pink, white, rose and purple</strong>
+            </div>
+            <div class="info-item">
+              <span>Sunlight</span>
+              <strong>Full sun to partial shade</strong>
+            </div>
+            <div class="info-item">
+              <span>Propagation</span>
+              <strong>Seeds and stem cuttings</strong>
+            </div>
+            <div class="info-item">
+              <span>Common name</span>
+              <strong>Sadabahar</strong>
+            </div>
+            <div class="info-item">
+              <span>Growth habit</span>
+              <strong>Herb or subshrub</strong>
+            </div>
+          </div>
+          <div class="plant-info-footer">
+            PLANTIPEDIA • PLANT PROFILE
+          </div>
+        </aside>
+      </div>
     </main>
-
-
-    <footer class="footer">
-        <p>© 2026 Plantipedia. Explore the fascinating world of plants.</p>
+    <footer class="plantipedia-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand-logo brand-logo-footer" aria-label="Plantipedia Home">
+            <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="16" fill="#0d3523"/>
+              <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+              <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+              <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+              <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+          </a>
+          <p>Discover the beauty, diversity, and importance of the plant kingdom. Explore nature, one plant at a time.</p>
+        </div>
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="../index.html">Home</a>
+          <a href="../explore.html">All Plants (107)</a>
+          <a href="../index.html#categories">Categories</a>
+          <a href="../index.html#about">About</a>
+        </div>
+        <div class="footer-links">
+          <h3>Featured Species</h3>
+          <a href="../plants/ixora.html">Ixora</a>
+          <a href="../plants/mango.html">Mango</a>
+          <a href="../plants/rose.html">Rose</a>
+          <a href="#top">Back to Top ↑</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Plantipedia. All rights reserved.</p>
+        <span>Made for nature lovers 🌱</span>
+      </div>
     </footer>
 
-    <script src="../script.js"></script>
-
-</body>
+    <script type="module" src="../src/main.js"></script>
+  </body>
 </html>

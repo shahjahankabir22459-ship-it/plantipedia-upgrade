@@ -1,0 +1,62 @@
+/* =========================================================
+   PLANTIPEDIA — Shared Section Wrappers & Headings
+========================================================= */
+
+section {
+    position: relative;
+}
+
+.introduction,
+.explore-section,
+.categories-section,
+.knowledge-section {
+    width: min(90%, var(--content-width));
+    margin: auto;
+    padding: 105px 0;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.hero-label,
+.section-label {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.section-heading .section-label {
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.25;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+}
+
+.section-heading > p {
+    max-width: 680px;
+    margin: 0 auto 12px;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+@media (max-width: 700px) {
+    .introduction,
+    .explore-section,
+    .categories-section,
+    .knowledge-section {
+        width: 90%;
+        padding: 75px 0;
+    }
+}

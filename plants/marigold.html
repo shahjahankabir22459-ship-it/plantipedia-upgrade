@@ -1,813 +1,400 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description"
-            content="Explore marigold, Tagetes erecta: its botanical characteristics, classification, habitat, uses, and cultivation.">
-        <title>Marigold | Plantipedia</title>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marigold | Plantipedia</title>
 
-        <link rel="stylesheet" href="../style.css">
+    <!-- Primary SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Explore marigold, Tagetes erecta: its botanical characteristics, classification, habitat, uses, and cultivation."
+    >
+    <meta
+      name="keywords"
+      content="Marigold, Tagetes, genda, genda phool, african marigold, tagetes, Flowering Plant, Asteraceae, Plantipedia, botany, plant care, botanical classification"
+    >
+    <meta name="author" content="Rayaan Tasnim">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#082619">
+    <link rel="icon" type="image/svg+xml" href="../assets/vectors/favicon.svg">
+    <link rel="shortcut icon" href="../assets/vectors/favicon.svg">
+    <link rel="canonical" href="https://rayaantasnim.github.io/plantipedia-clone/plants/marigold.html">
 
-        <style>
-        .marigold-page {
-            max-width: 1250px;
-            margin: 0 auto;
-            padding: 120px 28px 80px;
-            color: var(--text-primary, #e8f5e9);
-        }
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:site_name" content="Plantipedia">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Marigold | Plantipedia">
+    <meta
+      property="og:description"
+      content="Explore marigold, Tagetes erecta: its botanical characteristics, classification, habitat, uses, and cultivation."
+    >
+    <meta property="og:url" content="https://rayaantasnim.github.io/plantipedia-clone/plants/marigold.html">
+    <meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tagetes_erecta_chendumalli_chedi.jpg/960px-Tagetes_erecta_chendumalli_chedi.jpg">
 
-        .marigold-heading {
-            margin-bottom: 35px;
-            padding-bottom: 25px;
-            border-bottom: 1px solid rgba(165,255,155,.2);
-        }
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Marigold | Plantipedia">
+    <meta
+      name="twitter:description"
+      content="Explore marigold, Tagetes erecta: its botanical characteristics, classification, habitat, uses, and cultivation."
+    >
+    <meta name="twitter:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tagetes_erecta_chendumalli_chedi.jpg/960px-Tagetes_erecta_chendumalli_chedi.jpg">
 
-        .marigold-label {
-            display: inline-block;
-            padding: 7px 13px;
-            border-radius: 30px;
-            background: rgba(165,255,155,.1);
-            color: #a5ff9b;
-            font-size: .78rem;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            margin-bottom: 15px;
-        }
+    <!-- Modular Stylesheet -->
+    <link rel="stylesheet" href="../styles/main.css">
 
-        .marigold-heading h1 {
-            font-size: clamp(2.8rem, 6vw, 4.8rem);
-            margin: 0 0 10px;
-            line-height: 1.05;
-        }
-
-        .marigold-heading .scientific-name {
-            color: #a5ff9b;
-            font-size: 1.25rem;
-            font-style: italic;
-        }
-
-        .marigold-intro {
-            max-width: 850px;
-            color: var(--text-secondary, #a9c4b0);
-            font-size: 1.08rem;
-            line-height: 1.9;
-            margin-top: 20px;
-        }
-
-        .marigold-layout {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) 320px;
-            gap: 45px;
-            align-items: start;
-        }
-
-        .marigold-article section {
-            margin-bottom: 45px;
-            scroll-margin-top: 100px;
-        }
-
-        .marigold-article h2 {
-            font-size: 1.75rem;
-            color: #b8ffad;
-            padding-bottom: 12px;
-            margin-bottom: 18px;
-            border-bottom: 1px solid rgba(165,255,155,.18);
-        }
-
-        .marigold-article h3 {
-            color: #d6f5d5;
-            font-size: 1.2rem;
-            margin: 25px 0 10px;
-        }
-
-        .marigold-article p,
-        .marigold-article li {
-            color: var(--text-secondary, #a9c4b0);
-            font-size: 1rem;
-            line-height: 1.9;
-        }
-
-        .marigold-article ul,
-        .marigold-article ol {
-            padding-left: 25px;
-        }
-
-        .marigold-photo {
-            margin: 25px 0;
-            padding: 10px;
-            border-radius: 17px;
-            background: rgba(165,255,155,.06);
-            border: 1px solid rgba(165,255,155,.15);
-        }
-
-        .marigold-photo img {
-            display: block;
-            width: 100%;
-            max-height: 430px;
-            object-fit: cover;
-            border-radius: 11px;
-        }
-
-        .marigold-photo figcaption {
-            padding: 10px 5px 3px;
-            color: #91ae98;
-            font-size: .82rem;
-            line-height: 1.6;
-        }
-
-        .marigold-facts {
-    position: sticky;
-    top: 100px;
-    max-height: calc(100vh - 125px);
-    overflow-y: auto;
-    border-radius: 16px;
-    background: rgba(12, 43, 28, 0.95);
-    border: 1px solid rgba(165, 255, 155, 0.2);
-    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
-    scrollbar-width: thin;
-    scrollbar-color: #68a978 transparent;
-}
-
-.marigold-facts-header {
-    text-align: center;
-    padding: 20px;
-    background: rgba(165, 255, 155, 0.07);
-    border-bottom: 1px solid rgba(165, 255, 155, 0.15);
-}
-
-.marigold-facts-header span {
-    color: #a5ff9b;
-    font-size: 0.75rem;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-.marigold-facts-header h2 {
-    margin: 8px 0;
-    font-size: 1.6rem;
-    color: #e8f5e9;
-}
-
-.marigold-facts-header p {
-    margin: 0;
-    color: #a5ff9b;
-}
-
-.marigold-facts-image {
-    padding: 15px 15px 5px;
-    text-align: center;
-}
-
-.marigold-facts-image img {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-.marigold-facts-image small {
-    display: block;
-    margin-top: 8px;
-    color: #a9c4b0;
-    font-size: 0.8rem;
-}
-
-.marigold-facts-body {
-    padding: 12px 16px 18px;
-}
-
-.marigold-facts-body table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 0.88rem;
-}
-
-.marigold-facts-body th,
-.marigold-facts-body td {
-    padding: 11px 8px;
-    border-bottom: 1px solid rgba(165, 255, 155, 0.13);
-    text-align: left;
-    vertical-align: top;
-    line-height: 1.5;
-}
-
-.marigold-facts-body th {
-    width: 42%;
-    color: #a5ff9b;
-    font-weight: 600;
-}
-
-.marigold-facts-body td {
-    color: #d6e9d9;
-}
-
-.marigold-facts-body tr:last-child th,
-.marigold-facts-body tr:last-child td {
-    border-bottom: none;
-}
-
-@media(max-width: 850px) {
-    .marigold-facts {
-        position: static;
-        max-height: 450px;
-        order: -1;
-    }
-}
-.plant-infobox {
-            position: sticky;
-            top: 100px;
-            height: calc(100vh - 125px);
-            overflow-y: auto;
-            overflow-x: hidden;
-            padding: 0;
-            border: 1px solid rgba(165, 255, 155, 0.2);
-            border-radius: 22px;
-            background: linear-gradient(
-                160deg,
-                rgba(20, 65, 43, 0.98),
-                rgba(6, 27, 19, 0.98)
-            );
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
-            scrollbar-width: thin;
-            scrollbar-color: #6baf75 transparent;
-        }
-
-        .plant-infobox::-webkit-scrollbar {
-            width: 6px;
-        }
-
-        .plant-infobox::-webkit-scrollbar-track {
-            background: transparent;
-        }
-
-        .plant-infobox::-webkit-scrollbar-thumb {
-            background: #6baf75;
-            border-radius: 10px;
-        }
-
-        .plant-info-heading {
-            padding: 22px 20px 18px;
-            background: linear-gradient(135deg, #66521b, #3b3514);
-            border-bottom: 1px solid rgba(255, 220, 120, 0.18);
-        }
-
-        .plant-info-heading span {
-            display: block;
-            color: #ffe18a;
-            font-size: 0.72rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 7px;
-        }
-
-        .plant-info-heading h2 {
-            color: #ffffff;
-            font-size: 1.8rem;
-            margin: 0;
-        }
-
-        .plant-info-heading p {
-            color: #f2e5bc;
-            font-style: italic;
-            margin: 5px 0 0;
-            font-size: 0.95rem;
-        }
-
-        .plant-info-image {
-            padding: 14px 14px 0;
-        }
-
-        .plant-info-image img {
-            display: block;
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            border-radius: 14px;
-        }
-
-        .plant-info-details {
-            padding: 18px 14px;
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-        }
-
-        .info-item {
-            min-height: 78px;
-            padding: 12px;
-            background: rgba(255, 220, 120, 0.055);
-            border: 1px solid rgba(255, 220, 120, 0.12);
-            border-radius: 12px;
-            transition: 0.25s ease;
-        }
-
-        .info-item:hover {
-            background: rgba(255, 220, 120, 0.12);
-            transform: translateY(-3px);
-        }
-
-        .info-item span {
-            display: block;
-            color: #d6c58d;
-            font-size: 0.72rem;
-            margin-bottom: 7px;
-            text-transform: uppercase;
-            letter-spacing: 0.7px;
-        }
-
-        .info-item strong {
-            display: block;
-            color: #fff5d8;
-            font-size: 0.91rem;
-            line-height: 1.4;
-            font-weight: 600;
-        }
-
-        .plant-info-footer {
-            padding: 13px 18px;
-            border-top: 1px solid rgba(255, 220, 120, 0.15);
-            color: #ffe18a;
-            font-size: 0.78rem;
-            text-align: center;
-            letter-spacing: 1px;
-        }
-
-        /* Highlight box */
-
-        .fact-box {
-            padding: 18px;
-            margin: 20px 0;
-            border-left: 4px solid var(--primary);
-            background: rgba(165, 255, 155, 0.07);
-            border-radius: 0 10px 10px 0;
-        }
-
-        .fact-box strong {
-            color: var(--primary);
-        }
-
-        @media (max-width: 800px) {
-            .article-layout {
-                grid-template-columns: 1fr;
+    <!-- Structured Data (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "TechArticle",
+            "@id": "https://rayaantasnim.github.io/plantipedia-clone/plants/marigold.html#article",
+            "headline": "Marigold | Plantipedia",
+            "name": "Marigold (Tagetes)",
+            "description": "Explore marigold, Tagetes erecta: its botanical characteristics, classification, habitat, uses, and cultivation.",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tagetes_erecta_chendumalli_chedi.jpg/960px-Tagetes_erecta_chendumalli_chedi.jpg",
+            "mainEntityOfPage": "https://rayaantasnim.github.io/plantipedia-clone/plants/marigold.html",
+            "inLanguage": "en",
+            "articleSection": "Flowering Plant",
+            "keywords": "Marigold, Tagetes, genda, genda phool, african marigold, tagetes, Flowering Plant, Asteraceae, Plantipedia, botany, plant care, botanical classification",
+            "author": {
+              "@type": "Person",
+              "name": "Rayaan Tasnim"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Plantipedia",
+              "url": "https://rayaantasnim.github.io/plantipedia-clone/"
+            },
+            "about": {
+              "@type": "Thing",
+              "name": "Marigold",
+              "alternateName": [
+                "Tagetes",
+                "genda",
+                "genda phool",
+                "african marigold",
+                "tagetes"
+              ],
+              "description": "A popular flowering plant recognized for its bright orange and yellow flowers."
             }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Flowering Plants",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/explore.html?category=flowering-plants"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Marigold",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/plants/marigold.html"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the botanical classification and origin of Marigold?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Its scientific name is Tagetes. It belongs to the botanical family Asteraceae. Plant type: Erect Annual herb. Native range: Americas."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What sunlight and soil conditions does Marigold need?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sunlight: Full sun"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How should Marigold be watered and propagated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Propagation: Stem cutting"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are other common names for Marigold?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Marigold (Tagetes) is also known as genda, genda phool, african marigold, tagetes."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
 
-            .plant-infobox {
-                position: static;
-                height: auto;
-                max-height: none;
-                overflow: visible;
-                grid-row: 1;
-            }
+  <body id="top">
+    <!-- Navigation -->
+    <header class="navbar">
+      <a href="../index.html" class="logo brand-logo" aria-label="Plantipedia Home">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0d3523"/>
+          <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+          <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+          <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+          <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../explore.html">Explore</a>
+        <a href="../index.html#categories">Categories</a>
+        <a href="../index.html#about">About</a>
+      </nav>
+      <button
+        type="button"
+        class="nav-search-toggle"
+        aria-label="Search plants"
+        aria-expanded="false"
+        aria-controls="nav-search-drawer"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2"/>
+          <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
 
-            .plant-info-image img {
-                height: 260px;
-            }
-        }
-
-    </style>
-    </head>
-
-    <body>
-
-        <nav class="navbar">
-            <a href="../index.html" class="logo">Plantipedia 🌺</a>
-
-            <div class="nav-links">
-                <a href="../index.html">Home</a>
-                <a href="#description">Description</a>
-                <a href="#classification">Classification</a>
-                <a href="#habitat">Habitat</a>
-                <a href="#uses">Uses</a>
-                <a href="#cultivation">Cultivation</a>
+      <div id="nav-search-drawer" class="nav-search">
+        <form id="nav-search-form" class="nav-search-form" autocomplete="off">
+          <input type="search" id="nav-search-input" class="nav-search-input" placeholder="Search plants..." aria-label="Quick search plants" aria-autocomplete="list" aria-controls="nav-search-results" spellcheck="false">
+          <button type="submit">Go</button>
+          <button type="button" class="nav-search-close" aria-label="Close search">✕</button>
+        </form>
+        <div id="nav-search-results" class="nav-search-results" role="listbox" aria-label="Quick plant suggestions" hidden></div>
+      </div>
+    </header>
+    <main class="marigold-page">
+      <header class="marigold-heading">
+        <span class="marigold-label">Flowering Plant · Asteraceae</span>
+        <h1>Marigold</h1>
+        <div class="scientific-name">
+          Tagetes erecta L.
+        </div>
+        <p class="marigold-intro">Marigold is a popular flowering plant known for its vibrant yellow, golden and orange flower heads. It is widely grown in gardens, parks and agricultural landscapes. Its colourful blooms, relatively easy cultivation and cultural importance have made it one of the most familiar ornamental flowers across many tropical and subtropical regions.</p>
+      </header>
+      <div class="marigold-layout">
+        <article class="marigold-article">
+          <section id="description">
+            <h2>01. Description</h2>
+            <p>African marigold (<i>Tagetes erecta</i>) is an annual herbaceous flowering plant belonging to the sunflower family, Asteraceae. It generally grows upright and develops a branched stem with characteristic divided leaves.</p>
+            <figure class="marigold-photo">
+              <img src="https://images.pexels.com/photos/17118640/pexels-photo-17118640.jpeg?cs=srgb&dl=pexels-kamal-b-nandasena-13141461-17118640.jpg&fm=jpg" alt="Orange African marigold flower surrounded by green foliage" loading="lazy">
+              <figcaption>An orange African marigold in bloom. Photograph: Kamal B Nandasena / Pexels.</figcaption>
+            </figure>
+            <h3>Flowers</h3>
+            <p>The flowers are arranged in dense flower heads called capitula. Depending on the variety, they may be single or double, with colours ranging from pale yellow to deep orange. Some cultivated varieties produce large, rounded flower heads with numerous overlapping ray florets.</p>
+            <h3>Leaves and Stem</h3>
+            <p>The leaves are generally pinnately divided into several narrow leaflets. They are green and aromatic when crushed. The stems are upright, branched and may become somewhat woody near the base as the plant matures.</p>
+            <h3>Fruit and Seeds</h3>
+            <p>After pollination, the flower heads produce elongated, dark-coloured dry fruits called achenes. These contain the seeds used for propagation.</p>
+            <div class="marigold-note">
+              <strong>Botanical distinction:</strong>
+              The name marigold is used for several plants. African marigold is
+              <i>Tagetes erecta</i>
+              , while French marigold is generally
+              <i>Tagetes patula</i>
+              . Pot marigold (
+              <i>Calendula officinalis</i>
+              ) is a different plant and should not be confused with them.
             </div>
-        </nav>
-
-        <main class="marigold-page">
-
-            <header class="marigold-heading">
-                <span class="marigold-label">Flowering Plant · Asteraceae</span>
-
-                <h1>Marigold</h1>
-
-                <div class="scientific-name">Tagetes erecta L.</div>
-
-                <p class="marigold-intro">
-                    Marigold is a popular flowering plant known for its vibrant
-                    yellow, golden and orange flower heads. It is widely grown
-                    in gardens, parks and agricultural landscapes. Its colourful
-                    blooms, relatively easy cultivation and cultural importance
-                    have made it one of the most familiar ornamental flowers
-                    across many tropical and subtropical regions.
-                </p>
-            </header>
-
-            <div class="marigold-layout">
-
-                <article class="marigold-article">
-
-                    <section id="description">
-                        <h2>01. Description</h2>
-
-                        <p>
-                            African marigold (<i>Tagetes erecta</i>) is an
-                            annual herbaceous flowering plant belonging to the
-                            sunflower family, Asteraceae. It generally grows
-                            upright and develops a branched stem with
-                            characteristic divided leaves.
-                        </p>
-
-                        <figure class="marigold-photo">
-                            <img
-                                src="https://images.pexels.com/photos/17118640/pexels-photo-17118640.jpeg?cs=srgb&dl=pexels-kamal-b-nandasena-13141461-17118640.jpg&fm=jpg"
-                                alt="Orange African marigold flower surrounded by green foliage"
-                                loading="lazy">
-                            <figcaption>
-                                An orange African marigold in bloom.
-                                Photograph: Kamal B Nandasena / Pexels.
-                            </figcaption>
-                        </figure>
-
-                        <h3>Flowers</h3>
-
-                        <p>
-                            The flowers are arranged in dense flower heads
-                            called capitula. Depending on the variety, they
-                            may be single or double, with colours ranging from
-                            pale yellow to deep orange. Some cultivated
-                            varieties
-                            produce large, rounded flower heads with numerous
-                            overlapping ray florets.
-                        </p>
-
-                        <h3>Leaves and Stem</h3>
-
-                        <p>
-                            The leaves are generally pinnately divided into
-                            several narrow leaflets. They are green and
-                            aromatic when crushed. The stems are upright,
-                            branched and may become somewhat woody near
-                            the base as the plant matures.
-                        </p>
-
-                        <h3>Fruit and Seeds</h3>
-
-                        <p>
-                            After pollination, the flower heads produce
-                            elongated, dark-coloured dry fruits called
-                            achenes. These contain the seeds used for
-                            propagation.
-                        </p>
-
-                        <div class="marigold-note">
-                            <strong>Botanical distinction:</strong>
-                            The name marigold is used for several plants.
-                            African marigold is <i>Tagetes erecta</i>,
-                            while French marigold is generally
-                            <i>Tagetes patula</i>. Pot marigold
-                            (<i>Calendula officinalis</i>) is a different
-                            plant and should not be confused with them.
-                        </div>
-                    </section>
-
-                    <section id="classification">
-                        <h2>02. Classification</h2>
-
-                        <p>
-                            Marigold belongs to the family Asteraceae,
-                            one of the largest families of flowering plants.
-                            Its botanical classification is presented below.
-                        </p>
-
-                        <ul>
-                            <li><strong>Kingdom:</strong> Plantae</li>
-                            <li><strong>Clade:</strong> Angiosperms</li>
-                            <li><strong>Clade:</strong> Eudicots</li>
-                            <li><strong>Order:</strong> Asterales</li>
-                            <li><strong>Family:</strong> Asteraceae</li>
-                            <li><strong>Genus:</strong> <i>Tagetes</i></li>
-                            <li><strong>Species:</strong> <i>Tagetes
-                                    erecta</i></li>
-                        </ul>
-
-                        <h3>Common Types of Marigold</h3>
-
-                        <p>
-                            Several species and cultivated varieties are
-                            commonly known as marigolds. Two especially
-                            familiar garden types are:
-                        </p>
-
-                        <ul>
-                            <li>
-                                <strong>African marigold:</strong>
-                                <i>Tagetes erecta</i>, generally taller
-                                and known for its large flower heads.
-                            </li>
-                            <li>
-                                <strong>French marigold:</strong>
-                                <i>Tagetes patula</i>, usually shorter,
-                                bushier and often bearing smaller flowers.
-                            </li>
-                        </ul>
-                    </section>
-
-                    <section id="habitat">
-                        <h2>03. Habitat and Distribution</h2>
-
-                        <p>
-                            <i>Tagetes erecta</i> is native to Mexico and
-                            Guatemala. Despite the common name African
-                            marigold, the species originated in the
-                            Americas rather than Africa.
-                        </p>
-
-                        <p>
-                            Through cultivation, marigold has spread to
-                            many parts of the world. It is now widely
-                            grown in tropical, subtropical and warm
-                            temperate regions, including South Asia.
-                        </p>
-
-                        <h3>Growing Environment</h3>
-
-                        <p>
-                            Marigold grows well in open areas receiving
-                            abundant sunlight. It is commonly found in
-                            gardens, flower beds, parks, roadside
-                            plantings and cultivated landscapes.
-                        </p>
-
-                        <p>
-                            The plant prefers moderately fertile,
-                            well-drained soil. Although it can tolerate
-                            some variation in soil conditions, prolonged
-                            waterlogging can damage its roots.
-                        </p>
-
-                        <div class="marigold-note">
-                            Marigold is cultivated in Bangladesh as a
-                            popular ornamental flower. Its bright blooms
-                            are particularly familiar in home gardens,
-                            nurseries and seasonal flower markets.
-                        </div>
-                    </section>
-
-                    <section id="uses">
-                        <h2>04. Uses and Importance</h2>
-
-                        <h3>Ornamental Gardening</h3>
-
-                        <p>
-                            Marigold is widely cultivated for its
-                            colourful flowers. It is suitable for
-                            flower beds, borders, containers, public
-                            gardens and landscape decoration.
-                        </p>
-
-                        <h3>Garlands and Decoration</h3>
-
-                        <p>
-                            The flowers are frequently used in
-                            garlands, floral arrangements, festivals,
-                            ceremonies and other cultural occasions.
-                            Their bright colours make them especially
-                            popular for decorative purposes.
-                        </p>
-
-                        <h3>Natural Pigments</h3>
-
-                        <p>
-                            Marigold petals contain carotenoid pigments,
-                            including lutein. Extracts from the flowers
-                            are commercially used as natural colour
-                            sources, particularly in certain food and
-                            animal-feed applications.
-                        </p>
-
-                        <h3>Gardening and Soil Management</h3>
-
-                        <p>
-                            Some marigold species, particularly
-                            French marigold, are used in crop rotations
-                            and soil-management practices because
-                            certain varieties can help suppress
-                            root-knot nematodes.
-                        </p>
-
-                        <div class="marigold-note">
-                            Traditional medicinal uses are reported
-                            for marigold, but traditional use does not
-                            by itself establish that a preparation is
-                            safe or medically effective.
-                        </div>
-                    </section>
-
-                    <section id="cultivation">
-                        <h2>05. Cultivation</h2>
-
-                        <p>
-                            Marigold is relatively easy to grow and
-                            can be propagated from seeds. Successful
-                            cultivation mainly depends on sunlight,
-                            suitable soil, proper watering and
-                            regular removal of faded flowers.
-                        </p>
-
-                        <h3>Propagation</h3>
-
-                        <p>
-                            Seeds are the most common method of
-                            propagation. They can be sown in seed
-                            trays or nursery beds. Once seedlings
-                            develop several true leaves and become
-                            strong enough, they can be transplanted
-                            into individual pots or garden beds.
-                        </p>
-
-                        <h3>Soil Preparation</h3>
-
-                        <p>
-                            Use loose, fertile and well-drained soil.
-                            A mixture of garden soil, compost and
-                            coarse sand can provide a suitable
-                            growing medium for container plants.
-                        </p>
-
-                        <h3>Sunlight</h3>
-
-                        <p>
-                            Marigold performs best in full sunlight.
-                            A location receiving approximately
-                            six or more hours of direct sunlight
-                            each day generally encourages
-                            healthy growth and flowering.
-                        </p>
-
-                        <h3>Watering</h3>
-
-                        <p>
-                            Water the plant when the upper layer
-                            of soil begins to dry. Keep the soil
-                            moderately moist but avoid excessive
-                            watering and stagnant water around
-                            the roots.
-                        </p>
-
-                        <h3>Pruning and Maintenance</h3>
-
-                        <p>
-                            Pinching the growing tips of young
-                            plants can encourage branching and
-                            a bushier appearance. Remove faded
-                            flower heads regularly to improve
-                            appearance and encourage further
-                            flowering.
-                        </p>
-
-                        <div class="marigold-tips">
-
-                            <div class="marigold-tip">
-                                <strong>☀ Sunlight</strong>
-                                <p>Choose an open, sunny location.</p>
-                            </div>
-
-                            <div class="marigold-tip">
-                                <strong>🌱 Soil</strong>
-                                <p>Use fertile, loose and well-drained soil.</p>
-                            </div>
-
-                            <div class="marigold-tip">
-                                <strong>💧 Water</strong>
-                                <p>Water regularly without waterlogging.</p>
-                            </div>
-
-                            <div class="marigold-tip">
-                                <strong>✂ Maintenance</strong>
-                                <p>Remove faded flowers and pinch young
-                                    tips.</p>
-                            </div>
-
-                        </div>
-                    </section>
-
-                    <section id="references">
-                        <h2>06. References and Further Reading</h2>
-
-                        <ul class="marigold-reference-list">
-                            <li>
-                                <a
-                                    href="https://powo.science.kew.org/taxon/252092-1"
-                                    target="_blank" rel="noopener">
-                                    Kew Science — Plants of the World Online:
-                                    Tagetes erecta
-                                </a>
-                            </li>
-
-                            <li>
-                                <a
-                                    href="https://plants.ces.ncsu.edu/plants/tagetes-erecta/"
-                                    target="_blank" rel="noopener">
-                                    North Carolina State University —
-                                    Tagetes erecta
-                                </a>
-                            </li>
-
-                            <li>
-                                <a
-                                    href="https://hort.extension.wisc.edu/articles/marigolds/"
-                                    target="_blank" rel="noopener">
-                                    University of Wisconsin —
-                                    Marigolds
-                                </a>
-                            </li>
-
-                            <li>
-                                <a
-                                    href="https://www.rhs.org.uk/plants/151627/tagetes-erecta/details"
-                                    target="_blank" rel="noopener">
-                                    Royal Horticultural Society —
-                                    Tagetes erecta
-                                </a>
-                            </li>
-                        </ul>
-                    </section>
-
-                    <a href="../index.html" class="marigold-back">
-                        ← Back to Plantipedia
-                    </a>
-
-                </article>
-
-                <aside class="plant-infobox">
-
-                    <div class="plant-info-heading">
-                        <span>Botanical Profile</span>
-                        <h2>Marigold</h2>
-                        <p>Tagetes erecta</p>
-                    </div>
-
-                    <div class="plant-info-image">
-                        <img
-                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB3ohnEYB8MrFNZ6Bc21cdK52Mr6FXAtgfm3u4H6CYTw&s=10"
-                            alt="Common sunflower"
-                            loading="lazy">
-                    </div>
-
-                    <div class="plant-info-details">
-
-                        <div class="info-item">
-                            <span>Family</span>
-                            <strong>Asteraceae</strong>
-                        </div>
-
-                        <div class="info-item">
-                            <span>Plant type</span>
-                            <strong>Erect Annual herb</strong>
-                        </div>
-
-                        <div class="info-item">
-                            <span>Native range</span>
-                            <strong>Americas</strong>
-                        </div>
-
-                        <div class="info-item">
-                            <span>Flower colour</span>
-                            <strong>Usually yellow to Orange</strong>
-                        </div>
-
-                        <div class="info-item">
-                            <span>Sunlight</span>
-                            <strong>Full sun</strong>
-                        </div>
-
-                        <div class="info-item">
-                            <span>Propagation</span>
-                            <strong>Stem cutting</strong>
-                        </div>
-
-                        <div class="info-item">
-                            <span>Growing season</span>
-                            <strong>cold season</strong>
-                        </div>
-
-                        <div class="info-item">
-                            <span>Main products</span>
-                            <strong>Herbal medicine</strong>
-                        </div>
-
-                    </div>
-
-                    <div class="plant-info-footer">
-                        PLANTIPEDIA • PLANT PROFILE
-                    </div>
-
-                </aside>
-
+          </section>
+          <section id="classification">
+            <h2>02. Classification</h2>
+            <p>Marigold belongs to the family Asteraceae, one of the largest families of flowering plants. Its botanical classification is presented below.</p>
+            <ul>
+              <li><strong>Kingdom:</strong> Plantae</li>
+              <li><strong>Clade:</strong> Angiosperms</li>
+              <li><strong>Clade:</strong> Eudicots</li>
+              <li><strong>Order:</strong> Asterales</li>
+              <li><strong>Family:</strong> Asteraceae</li>
+              <li><strong>Genus:</strong> <i>Tagetes</i></li>
+              <li><strong>Species:</strong> <i>Tagetes erecta</i></li>
+            </ul>
+            <h3>Common Types of Marigold</h3>
+            <p>Several species and cultivated varieties are commonly known as marigolds. Two especially familiar garden types are:</p>
+            <ul>
+              <li><strong>African marigold:</strong> <i>Tagetes erecta</i>, generally taller and known for its large flower heads.</li>
+              <li><strong>French marigold:</strong> <i>Tagetes patula</i>, usually shorter, bushier and often bearing smaller flowers.</li>
+            </ul>
+          </section>
+          <section id="habitat">
+            <h2>03. Habitat and Distribution</h2>
+            <p><i>Tagetes erecta</i> is native to Mexico and Guatemala. Despite the common name African marigold, the species originated in the Americas rather than Africa.</p>
+            <p>Through cultivation, marigold has spread to many parts of the world. It is now widely grown in tropical, subtropical and warm temperate regions, including South Asia.</p>
+            <h3>Growing Environment</h3>
+            <p>Marigold grows well in open areas receiving abundant sunlight. It is commonly found in gardens, flower beds, parks, roadside plantings and cultivated landscapes.</p>
+            <p>The plant prefers moderately fertile, well-drained soil. Although it can tolerate some variation in soil conditions, prolonged waterlogging can damage its roots.</p>
+            <div class="marigold-note">
+              Marigold is cultivated in Bangladesh as a popular ornamental flower. Its bright blooms are particularly familiar in home gardens, nurseries and seasonal flower markets.
             </div>
-        </main>
+          </section>
+          <section id="uses">
+            <h2>04. Uses and Importance</h2>
+            <h3>Ornamental Gardening</h3>
+            <p>Marigold is widely cultivated for its colourful flowers. It is suitable for flower beds, borders, containers, public gardens and landscape decoration.</p>
+            <h3>Garlands and Decoration</h3>
+            <p>The flowers are frequently used in garlands, floral arrangements, festivals, ceremonies and other cultural occasions. Their bright colours make them especially popular for decorative purposes.</p>
+            <h3>Natural Pigments</h3>
+            <p>Marigold petals contain carotenoid pigments, including lutein. Extracts from the flowers are commercially used as natural colour sources, particularly in certain food and animal-feed applications.</p>
+            <h3>Gardening and Soil Management</h3>
+            <p>Some marigold species, particularly French marigold, are used in crop rotations and soil-management practices because certain varieties can help suppress root-knot nematodes.</p>
+            <div class="marigold-note">
+              Traditional medicinal uses are reported for marigold, but traditional use does not by itself establish that a preparation is safe or medically effective.
+            </div>
+          </section>
+          <section id="cultivation">
+            <h2>05. Cultivation</h2>
+            <p>Marigold is relatively easy to grow and can be propagated from seeds. Successful cultivation mainly depends on sunlight, suitable soil, proper watering and regular removal of faded flowers.</p>
+            <h3>Propagation</h3>
+            <p>Seeds are the most common method of propagation. They can be sown in seed trays or nursery beds. Once seedlings develop several true leaves and become strong enough, they can be transplanted into individual pots or garden beds.</p>
+            <h3>Soil Preparation</h3>
+            <p>Use loose, fertile and well-drained soil. A mixture of garden soil, compost and coarse sand can provide a suitable growing medium for container plants.</p>
+            <h3>Sunlight</h3>
+            <p>Marigold performs best in full sunlight. A location receiving approximately six or more hours of direct sunlight each day generally encourages healthy growth and flowering.</p>
+            <h3>Watering</h3>
+            <p>Water the plant when the upper layer of soil begins to dry. Keep the soil moderately moist but avoid excessive watering and stagnant water around the roots.</p>
+            <h3>Pruning and Maintenance</h3>
+            <p>Pinching the growing tips of young plants can encourage branching and a bushier appearance. Remove faded flower heads regularly to improve appearance and encourage further flowering.</p>
+            <div class="marigold-tips">
+              <div class="marigold-tip">
+                <strong>☀ Sunlight</strong>
+                <p>Choose an open, sunny location.</p>
+              </div>
+              <div class="marigold-tip">
+                <strong>🌱 Soil</strong>
+                <p>Use fertile, loose and well-drained soil.</p>
+              </div>
+              <div class="marigold-tip">
+                <strong>💧 Water</strong>
+                <p>Water regularly without waterlogging.</p>
+              </div>
+              <div class="marigold-tip">
+                <strong>✂ Maintenance</strong>
+                <p>Remove faded flowers and pinch young tips.</p>
+              </div>
+            </div>
+          </section>
+          <section id="references">
+            <h2>06. References and Further Reading</h2>
+            <ul class="marigold-reference-list">
+              <li><a href="https://powo.science.kew.org/taxon/252092-1" target="_blank" rel="noopener"> Kew Science — Plants of the World Online: Tagetes erecta </a></li>
+              <li><a href="https://plants.ces.ncsu.edu/plants/tagetes-erecta/" target="_blank" rel="noopener"> North Carolina State University — Tagetes erecta </a></li>
+              <li><a href="https://hort.extension.wisc.edu/articles/marigolds/" target="_blank" rel="noopener"> University of Wisconsin — Marigolds </a></li>
+              <li><a href="https://www.rhs.org.uk/plants/151627/tagetes-erecta/details" target="_blank" rel="noopener"> Royal Horticultural Society — Tagetes erecta </a></li>
+            </ul>
+          </section>
+          <a href="../index.html" class="marigold-back">← Back to Plantipedia</a>
+        </article>
+        <aside class="plant-infobox">
+          <div class="plant-info-heading">
+            <span>Botanical Profile</span>
+            <h2>Marigold</h2>
+            <p>Tagetes erecta</p>
+          </div>
+          <div class="plant-info-image">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tagetes_erecta_chendumalli_chedi.jpg/960px-Tagetes_erecta_chendumalli_chedi.jpg" alt="African marigold (Tagetes erecta) flower in bloom" loading="lazy">
+          </div>
+          <div class="plant-info-details">
+            <div class="info-item">
+              <span>Family</span>
+              <strong>Asteraceae</strong>
+            </div>
+            <div class="info-item">
+              <span>Plant type</span>
+              <strong>Erect Annual herb</strong>
+            </div>
+            <div class="info-item">
+              <span>Native range</span>
+              <strong>Americas</strong>
+            </div>
+            <div class="info-item">
+              <span>Flower colour</span>
+              <strong>Usually yellow to Orange</strong>
+            </div>
+            <div class="info-item">
+              <span>Sunlight</span>
+              <strong>Full sun</strong>
+            </div>
+            <div class="info-item">
+              <span>Propagation</span>
+              <strong>Stem cutting</strong>
+            </div>
+            <div class="info-item">
+              <span>Growing season</span>
+              <strong>cold season</strong>
+            </div>
+            <div class="info-item">
+              <span>Main products</span>
+              <strong>Herbal medicine</strong>
+            </div>
+          </div>
+          <div class="plant-info-footer">
+            PLANTIPEDIA • PLANT PROFILE
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="plantipedia-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand-logo brand-logo-footer" aria-label="Plantipedia Home">
+            <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="16" fill="#0d3523"/>
+              <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+              <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+              <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+              <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+          </a>
+          <p>Discover the beauty, diversity, and importance of the plant kingdom. Explore nature, one plant at a time.</p>
+        </div>
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="../index.html">Home</a>
+          <a href="../explore.html">All Plants (107)</a>
+          <a href="../index.html#categories">Categories</a>
+          <a href="../index.html#about">About</a>
+        </div>
+        <div class="footer-links">
+          <h3>Featured Species</h3>
+          <a href="../plants/ixora.html">Ixora</a>
+          <a href="../plants/mango.html">Mango</a>
+          <a href="../plants/rose.html">Rose</a>
+          <a href="#top">Back to Top ↑</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Plantipedia. All rights reserved.</p>
+        <span>Made for nature lovers 🌱</span>
+      </div>
+    </footer>
 
-        <script src="../script.js" defer></script>
-
-    </body>
+    <script type="module" src="../src/main.js"></script>
+  </body>
 </html>

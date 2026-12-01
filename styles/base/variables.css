@@ -1,0 +1,42 @@
+/* =========================================================
+   PLANTIPEDIA — Design Tokens & Theme Variables
+========================================================= */
+
+:root {
+    /* Core Surface & Brand Palette */
+    --background: #061b13;
+    --background-secondary: #0a281b;
+    --background-card: rgba(17, 52, 35, 0.65);
+    --background-glass: rgba(9, 35, 24, 0.82);
+
+    --primary: #a5ff9b;
+    --primary-dark: #68d77b;
+    --secondary: #d6f5d5;
+
+    --text-primary: #e8f5e9;
+    --text-secondary: #a9c4b0;
+    --text-muted: #779582;
+
+    --border: rgba(165, 255, 155, 0.16);
+    --shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+
+    --transition: 0.3s ease;
+
+    --radius-small: 8px;
+    --radius-medium: 14px;
+    --radius-large: 22px;
+
+    --content-width: 1200px;
+
+    /* Default Article Botanical Profile (Infobox) Tokens */
+    --infobox-heading-bg: linear-gradient(135deg, #66521b, #3b3514);
+    --infobox-accent: #ffe18a;
+    --infobox-subtitle: #f2e5bc;
+    --infobox-border: rgba(255, 220, 120, 0.18);
+    --infobox-item-bg: rgba(255, 220, 120, 0.055);
+    --infobox-item-hover: rgba(255, 220, 120, 0.12);
+    --infobox-item-border: rgba(255, 220, 120, 0.12);
+    --infobox-label: #d6c58d;
+    --infobox-value: #fff5d8;
+    --infobox-footer-border: rgba(255, 220, 120, 0.15);
+}
