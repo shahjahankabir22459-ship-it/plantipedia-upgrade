@@ -1,0 +1,322 @@
+/* =========================================================
+   PLANTIPEDIA — Glassmorphic Navigation & Mobile Menu
+========================================================= */
+
+.navbar {
+    width: min(92%, 1350px);
+    min-height: 74px;
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 10px 24px;
+    background: var(--background-glass);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.28);
+}
+
+/* Unified Botanical Brand Lockup (Shared with Footer) */
+
+.brand-logo,
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.48rem;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+    line-height: 1;
+    color: var(--text-primary);
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.brand-logo:hover,
+.logo:hover {
+    transform: translateY(-1px);
+}
+
+.brand-mark {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    display: block;
+    filter: drop-shadow(0 3px 10px rgba(165, 255, 155, 0.18));
+}
+
+.brand-wordmark {
+    display: inline-flex;
+    align-items: baseline;
+    letter-spacing: -0.7px;
+}
+
+.brand-wordmark strong,
+.logo span.brand-accent {
+    font-weight: 800;
+    background: linear-gradient(135deg, #c6ffbe 0%, var(--primary) 55%, var(--primary-dark) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links a {
+    position: relative;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: color 0.22s ease, background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    bottom: 4px;
+    height: 2px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, transparent, var(--primary), transparent);
+    opacity: 0;
+    transform: scaleX(0.4);
+    transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+.nav-links a:hover {
+    color: var(--text-primary);
+    background: rgba(165, 255, 155, 0.08);
+    border-color: rgba(165, 255, 155, 0.16);
+}
+
+.nav-links a.active {
+    color: var(--primary);
+    font-weight: 650;
+    background: rgba(165, 255, 155, 0.14);
+    border-color: rgba(165, 255, 155, 0.34);
+    box-shadow: 0 4px 18px rgba(165, 255, 155, 0.14);
+}
+
+.nav-links a.active::after {
+    opacity: 1;
+    transform: scaleX(1);
+}
+
+/* Mobile Action Icon Buttons (Search Toggle & Hamburger Menu Toggle) */
+
+.nav-search-toggle,
+.mobile-menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    background: rgba(165, 255, 155, 0.08);
+    border: 1px solid rgba(165, 255, 155, 0.24);
+    border-radius: 10px;
+    color: var(--primary);
+    cursor: pointer;
+    flex-shrink: 0;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: background-color 0.22s ease, border-color 0.22s ease, transform 0.2s ease;
+}
+
+.nav-search-toggle:hover,
+.mobile-menu-toggle:hover {
+    background: rgba(165, 255, 155, 0.18);
+    border-color: rgba(165, 255, 155, 0.45);
+}
+
+.nav-search-toggle.active,
+.mobile-menu-toggle.active {
+    background: rgba(165, 255, 155, 0.22);
+    border-color: rgba(165, 255, 155, 0.55);
+}
+
+.nav-search-toggle:focus-visible,
+.mobile-menu-toggle:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.nav-search-toggle svg {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+.mobile-menu-toggle {
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mobile-menu-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: var(--primary);
+    border-radius: 2px;
+    transition: transform 0.28s ease, opacity 0.22s ease;
+}
+
+.mobile-menu-toggle.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.mobile-menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-menu-toggle.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+.mobile-menu-panel {
+    display: none;
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    width: min(260px, 86vw);
+    padding: 12px;
+    background: rgba(9, 39, 25, 0.96);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    z-index: 1040;
+}
+
+.mobile-menu-panel.open {
+    display: block;
+    animation: searchAppear 0.2s ease both;
+}
+
+.mobile-menu-links {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.mobile-menu-links a {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 9px;
+    border: 1px solid transparent;
+    font-size: 0.94rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: var(--transition);
+}
+
+.mobile-menu-links a:hover,
+.mobile-menu-links a.active {
+    background: rgba(165, 255, 155, 0.14);
+    border-color: rgba(165, 255, 155, 0.28);
+    color: var(--primary);
+    font-weight: 650;
+}
+
+@media (max-width: 1000px) {
+    .navbar {
+        padding: 10px 18px;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 6px;
+    }
+
+    .nav-links a {
+        padding: 7px 11px;
+        font-size: 0.88rem;
+    }
+}
+
+@media (max-width: 699px) {
+    .navbar {
+        top: 10px;
+        width: 94%;
+        min-height: 60px;
+        padding: 10px 14px;
+        border-radius: 14px;
+        flex-wrap: nowrap;
+        gap: 8px;
+    }
+
+    .brand-logo,
+    .logo {
+        order: 1;
+        margin-right: auto;
+        font-size: 1.3rem;
+    }
+
+    .brand-mark {
+        width: 26px;
+        height: 26px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-search-toggle {
+        order: 2;
+        display: inline-flex;
+    }
+
+    .mobile-menu-toggle {
+        order: 3;
+        display: inline-flex;
+    }
+
+    .navbar .nav-search {
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-width: none;
+        padding: 10px;
+        background: rgba(9, 39, 25, 0.96);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        box-shadow: 0 16px 38px rgba(0, 0, 0, 0.36);
+        z-index: 1035;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(-8px);
+        transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.22s ease;
+    }
+
+    .navbar.search-open .nav-search {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+}

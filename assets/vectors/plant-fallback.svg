@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Plantipedia botanical specimen placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#072216"/>
+      <stop offset="55%" stop-color="#0e3a25"/>
+      <stop offset="100%" stop-color="#061b13"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#a5ff9b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a5ff9b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5ff9b"/>
+      <stop offset="100%" stop-color="#48a863"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <circle cx="400" cy="235" r="210" fill="url(#glow)"/>
+  <g stroke="#a5ff9b" stroke-opacity="0.12" fill="none">
+    <circle cx="400" cy="235" r="145" stroke-dasharray="6 8"/>
+    <circle cx="400" cy="235" r="185"/>
+  </g>
+  <g transform="translate(400 225)">
+    <path d="M0 95 C-4 35, -4 -20, 0 -85" stroke="#68d77b" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M0 20 C-72 5, -96 -58, -42 -96 C4 -82, 16 -22, 0 20 Z" fill="url(#leaf)" opacity="0.9"/>
+    <path d="M0 45 C75 28, 102 -36, 46 -78 C-4 -66, -16 -4, 0 45 Z" fill="url(#leaf)" opacity="0.72"/>
+    <path d="M0 20 C-28 -18, -42 -48, -36 -78" stroke="#082619" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.55"/>
+    <path d="M0 45 C30 8, 44 -22, 38 -56" stroke="#082619" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.55"/>
+  </g>
+  <text x="400" y="388" text-anchor="middle" fill="#a5ff9b" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="5">PLANTIPEDIA</text>
+  <text x="400" y="418" text-anchor="middle" fill="#a9c4b0" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">BOTANICAL SPECIMEN ARCHIVE</text>
+</svg>

@@ -1,0 +1,376 @@
+/* =========================================================
+   PLANTIPEDIA — Search Bars, Dropdowns & Pill Chips
+========================================================= */
+
+/* Navbar Mini Search */
+
+.nav-search {
+    position: relative;
+    width: 245px;
+    flex-shrink: 0;
+}
+
+.nav-search-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 5px 6px 5px 14px;
+    background: rgba(6, 27, 19, 0.78);
+    border: 1px solid rgba(165, 255, 155, 0.25);
+    border-radius: 999px;
+    transition: var(--transition);
+}
+
+.nav-search-form:focus-within {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(165, 255, 155, 0.14);
+}
+
+.nav-search-form input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text-primary);
+    font-size: 0.87rem;
+}
+
+.nav-search-form input::placeholder {
+    color: var(--text-muted);
+}
+
+.nav-search-form button[type="submit"] {
+    border: none;
+    outline: none;
+    padding: 6px 13px;
+    border-radius: 999px;
+    background: rgba(165, 255, 155, 0.16);
+    color: var(--primary);
+    font-size: 0.78rem;
+    font-weight: 650;
+    transition: var(--transition);
+    white-space: nowrap;
+}
+
+.nav-search-form button[type="submit"]:hover {
+    background: var(--primary);
+    color: #062015;
+}
+
+.nav-search-close {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border: 1px solid rgba(165, 255, 155, 0.22);
+    border-radius: 999px;
+    background: rgba(165, 255, 155, 0.08);
+    color: var(--text-secondary);
+    font-size: 0.84rem;
+    line-height: 1;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-search-close:hover {
+    background: rgba(165, 255, 155, 0.2);
+    border-color: rgba(165, 255, 155, 0.45);
+    color: var(--primary);
+}
+
+.nav-search-results {
+    display: none;
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    width: min(340px, 92vw);
+    max-height: 320px;
+    overflow-y: auto;
+    padding: 6px;
+    background: #f5fff6;
+    color: #163c25;
+    border: 1px solid #c6d9c8;
+    border-radius: 13px;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.32);
+    z-index: 1050;
+    scrollbar-width: thin;
+    scrollbar-color: #6baf75 transparent;
+}
+
+.nav-search-results.show {
+    display: block;
+    animation: searchAppear 0.18s ease both;
+}
+
+/* Hero Search Bar */
+
+.search-container {
+    position: relative;
+    width: min(100%, 700px);
+    margin: 0 auto;
+    text-align: left;
+    z-index: 40;
+}
+
+.search-form {
+    position: relative;
+}
+
+.search-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 68px;
+    padding: 8px 9px 8px 22px;
+    background: rgba(245, 255, 245, 0.96);
+    border: 2px solid transparent;
+    border-radius: 15px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+    transition: var(--transition);
+}
+
+.search-input-wrapper:focus-within {
+    border-color: var(--primary);
+    box-shadow:
+        0 0 0 5px rgba(165, 255, 155, 0.12),
+        0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+.search-input-wrapper input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #163c25;
+    font-size: 0.98rem;
+}
+
+.search-input-wrapper input::placeholder {
+    color: #84998a;
+}
+
+.search-input-wrapper input::-webkit-search-cancel-button {
+    cursor: pointer;
+}
+
+.search-input-wrapper button {
+    border: none;
+    outline: none;
+    padding: 14px 25px;
+    background: #1c683d;
+    color: white;
+    border-radius: 9px;
+    font-weight: 650;
+    transition: var(--transition);
+}
+
+.search-input-wrapper button:hover {
+    background: #124e2d;
+    transform: translateY(-2px);
+}
+
+.search-results {
+    display: none;
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-height: 320px;
+    overflow-y: auto;
+    padding: 8px;
+    background: #f5fff6;
+    color: #163c25;
+    border: 1px solid #c6d9c8;
+    border-radius: 13px;
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.32);
+    z-index: 60;
+    scrollbar-width: thin;
+    scrollbar-color: #6baf75 transparent;
+}
+
+.search-results::-webkit-scrollbar,
+.nav-search-results::-webkit-scrollbar {
+    width: 6px;
+}
+
+.search-results::-webkit-scrollbar-thumb,
+.nav-search-results::-webkit-scrollbar-thumb {
+    background: #6baf75;
+    border-radius: 8px;
+}
+
+.search-results.show {
+    display: block;
+    animation: searchAppear 0.2s ease both;
+}
+
+.suggestion-item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    border: none;
+    border-bottom: 1px solid #dce8dc;
+    background: transparent;
+    color: #17452a;
+    border-radius: 9px;
+    text-align: left;
+    transition: var(--transition);
+}
+
+.suggestion-item:last-child {
+    border-bottom: none;
+}
+
+.suggestion-item:hover,
+.suggestion-item.active {
+    background: #e2f6e4;
+}
+
+.suggestion-information {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.suggestion-information strong {
+    color: #17452a;
+    font-size: 0.95rem;
+}
+
+.suggestion-information small {
+    color: #698573;
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+.suggestion-category {
+    color: #36744b;
+    font-size: 0.72rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+#search-message {
+    color: #ffd2bc;
+    font-size: 0.86rem;
+    margin-top: 10px;
+    text-align: center;
+    min-height: 1.2em;
+}
+
+/* Try Example Pill Chips */
+
+.search-examples {
+    margin-top: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 0.84rem;
+    color: #bdcfbf;
+}
+
+.search-examples span {
+    margin-right: 4px;
+    color: var(--text-secondary);
+}
+
+.search-example {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(165, 255, 155, 0.11);
+    border: 1px solid rgba(165, 255, 155, 0.28);
+    color: var(--primary);
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.search-example:hover {
+    background: var(--primary);
+    color: #062015;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 1000px) {
+    .nav-search {
+        flex: 1 1 200px;
+        width: auto;
+        min-width: 165px;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 699px) {
+    .nav-search-form {
+        min-height: 44px;
+        padding: 5px 7px 5px 15px;
+    }
+
+    .nav-search-form input {
+        font-size: 0.94rem;
+    }
+
+    .nav-search-form button[type="submit"] {
+        padding: 7px 14px;
+        font-size: 0.82rem;
+    }
+
+    .nav-search-close {
+        display: inline-flex;
+    }
+
+    .nav-search-results {
+        left: 0;
+        right: 0;
+        width: 100%;
+    }
+
+    .search-input-wrapper {
+        min-height: 58px;
+        padding: 7px 8px 7px 14px;
+        gap: 8px;
+    }
+
+    .search-input-wrapper input {
+        font-size: 0.88rem;
+    }
+
+    .search-input-wrapper button {
+        padding: 11px 14px;
+        font-size: 0.85rem;
+    }
+
+    .suggestion-category {
+        display: none;
+    }
+}
+
+@media (max-width: 400px) {
+    .search-input-wrapper {
+        padding-left: 10px;
+    }
+
+    .search-input-wrapper input {
+        font-size: 0.8rem;
+    }
+
+    .search-input-wrapper button {
+        padding: 10px 12px;
+    }
+}

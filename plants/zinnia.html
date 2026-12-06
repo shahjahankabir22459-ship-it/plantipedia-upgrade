@@ -1,568 +1,371 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport"
-            content="width=device-width, initial-scale=1.0"><title>Zinnia
-            (Zinnia elegans Jacq.) | Plantipedia</title><meta name="description"
-            content="Discover Zinnia, Zinnia elegans Jacq.. Explore its botanical description, classification, habitat, ecology, uses, cultivation and interesting facts."><link
-            rel="stylesheet" href="../style.css"><style>
-        /* Article layout */
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zinnia (Zinnia elegans Jacq.) | Plantipedia</title>
 
-        .article-container {
-            width: min(1100px, 92%);
-            margin: 110px auto 60px;
-        }
+    <!-- Primary SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Discover Zinnia, Zinnia elegans Jacq.. Explore its botanical description, classification, habitat, ecology, uses, cultivation and interesting facts."
+    >
+    <meta
+      name="keywords"
+      content="Zinnia, Zinnia elegans, Common Zinnia, Youth-and-Age, Flowering Plant, Asteraceae, Plantipedia, botany, plant care, botanical classification"
+    >
+    <meta name="author" content="Rayaan Tasnim">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#082619">
+    <link rel="icon" type="image/svg+xml" href="../assets/vectors/favicon.svg">
+    <link rel="shortcut icon" href="../assets/vectors/favicon.svg">
+    <link rel="canonical" href="https://rayaantasnim.github.io/plantipedia-clone/plants/zinnia.html">
 
-        .article-header {
-            margin-bottom: 30px;
-        }
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:site_name" content="Plantipedia">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Zinnia (Zinnia elegans Jacq.) | Plantipedia">
+    <meta
+      property="og:description"
+      content="Discover Zinnia, Zinnia elegans Jacq.. Explore its botanical description, classification, habitat, ecology, uses, cultivation and interesting facts."
+    >
+    <meta property="og:url" content="https://rayaantasnim.github.io/plantipedia-clone/plants/zinnia.html">
+    <meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Zinnienbl%C3%BCte_Zinnia_elegans_stack15_20190722-RM-7222254.jpg/960px-Zinnienbl%C3%BCte_Zinnia_elegans_stack15_20190722-RM-7222254.jpg">
 
-        .article-header h1 {
-            font-size: clamp(2.4rem, 5vw, 3.8rem);
-            color: var(--primary);
-            margin-bottom: 8px;
-        }
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Zinnia (Zinnia elegans Jacq.) | Plantipedia">
+    <meta
+      name="twitter:description"
+      content="Discover Zinnia, Zinnia elegans Jacq.. Explore its botanical description, classification, habitat, ecology, uses, cultivation and interesting facts."
+    >
+    <meta name="twitter:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Zinnienbl%C3%BCte_Zinnia_elegans_stack15_20190722-RM-7222254.jpg/960px-Zinnienbl%C3%BCte_Zinnia_elegans_stack15_20190722-RM-7222254.jpg">
 
-        .scientific-name {
-            font-size: 1.15rem;
-            color: var(--text-secondary);
-            font-style: italic;
-        }
+    <!-- Modular Stylesheet -->
+    <link rel="stylesheet" href="../styles/main.css">
 
-        .article-layout {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) 310px;
-            gap: 35px;
-            align-items: start;
-        }
-
-        .article-content {
-            min-width: 0;
-        }
-
-        .article-content section {
-            margin-bottom: 35px;
-            scroll-margin-top: 100px;
-        }
-
-        .article-content h2 {
-            color: var(--primary);
-            font-size: 1.65rem;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 10px;
-            margin-bottom: 16px;
-        }
-
-        .article-content p {
-            color: var(--text-primary);
-            line-height: 1.85;
-            margin-bottom: 15px;
-        }
-
-        .article-content ul {
-            padding-left: 25px;
-            line-height: 1.9;
-            color: var(--text-primary);
-        }
-
-        .plant-image {
-            margin: 25px 0;
-        }
-
-        .plant-image img {
-            display: block;
-            width: 100%;
-            max-height: 430px;
-            object-fit: cover;
-            border-radius: 14px;
-            border: 1px solid var(--border);
-        }
-
-        .plant-image figcaption {
-            text-align: center;
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            margin-top: 9px;
-        }
-
-        /* Table of contents */
-
-        .article-toc {
-            background: rgba(165, 255, 155, 0.06);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 20px;
-            margin: 25px 0;
-        }
-
-        .article-toc h3 {
-            color: var(--primary);
-            margin-bottom: 10px;
-        }
-
-        .article-toc ol {
-            padding-left: 22px;
-            line-height: 1.9;
-        }
-
-        .article-toc a {
-            color: var(--text-primary);
-            text-decoration: none;
-        }
-
-        .article-toc a:hover {
-            color: var(--primary);
-        }
-
-        /* Botanical profile card */
-
-        .plant-infobox {
-            position: sticky;
-            top: 100px;
-            height: calc(100vh - 125px);
-            overflow-y: auto;
-            overflow-x: hidden;
-            padding: 0;
-            border: 1px solid rgba(165, 255, 155, 0.2);
-            border-radius: 22px;
-            background: linear-gradient(
-                160deg,
-                rgba(20, 65, 43, 0.98),
-                rgba(6, 27, 19, 0.98)
-            );
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
-            scrollbar-width: thin;
-            scrollbar-color: #6baf75 transparent;
-        }
-
-        .plant-infobox::-webkit-scrollbar {
-            width: 6px;
-        }
-
-        .plant-infobox::-webkit-scrollbar-track {
-            background: transparent;
-        }
-
-        .plant-infobox::-webkit-scrollbar-thumb {
-            background: #6baf75;
-            border-radius: 10px;
-        }
-
-        .plant-info-heading {
-            padding: 22px 20px 18px;
-            background: linear-gradient(135deg, #a85b32, #60331f);
-            border-bottom: 1px solid #ffe0bd55;
-        }
-
-        .plant-info-heading span {
-            display: block;
-            color: #ffe0bd;
-            font-size: 0.72rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 7px;
-        }
-
-        .plant-info-heading h2 {
-            color: #ffffff;
-            font-size: 1.8rem;
-            margin: 0;
-        }
-
-        .plant-info-heading p {
-            color: #fff1e5;
-            font-style: italic;
-            margin: 5px 0 0;
-            font-size: 0.95rem;
-        }
-
-        .plant-info-image {
-            padding: 14px 14px 0;
-        }
-
-        .plant-info-image img {
-            display: block;
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            border-radius: 14px;
-        }
-
-        .plant-info-details {
-            padding: 18px 14px;
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-        }
-
-        .info-item {
-            min-height: 78px;
-            padding: 12px;
-            background: #ffe0bd12;
-            border: 1px solid #ffe0bd28;
-            border-radius: 12px;
-            transition: 0.25s ease;
-        }
-
-        .info-item:hover {
-            background: #ffe0bd24;
-            transform: translateY(-3px);
-        }
-
-        .info-item span {
-            display: block;
-            color: #ffe0bd;
-            font-size: 0.72rem;
-            margin-bottom: 7px;
-            text-transform: uppercase;
-            letter-spacing: 0.7px;
-        }
-
-        .info-item strong {
-            display: block;
-            color: #fff1e5;
-            font-size: 0.91rem;
-            line-height: 1.4;
-            font-weight: 600;
-        }
-
-        .plant-info-footer {
-            padding: 13px 18px;
-            border-top: 1px solid #ffe0bd33;
-            color: #ffe0bd;
-            font-size: 0.78rem;
-            text-align: center;
-            letter-spacing: 1px;
-        }
-
-        /* Highlight box */
-
-        .fact-box {
-            padding: 18px;
-            margin: 20px 0;
-            border-left: 4px solid var(--primary);
-            background: rgba(165, 255, 155, 0.07);
-            border-radius: 0 10px 10px 0;
-        }
-
-        .fact-box strong {
-            color: var(--primary);
-        }
-
-        @media (max-width: 800px) {
-            .article-layout {
-                grid-template-columns: 1fr;
+    <!-- Structured Data (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "TechArticle",
+            "@id": "https://rayaantasnim.github.io/plantipedia-clone/plants/zinnia.html#article",
+            "headline": "Zinnia (Zinnia elegans Jacq.) | Plantipedia",
+            "name": "Zinnia (Zinnia elegans)",
+            "description": "Discover Zinnia, Zinnia elegans Jacq.. Explore its botanical description, classification, habitat, ecology, uses, cultivation and interesting facts.",
+            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Zinnienbl%C3%BCte_Zinnia_elegans_stack15_20190722-RM-7222254.jpg/960px-Zinnienbl%C3%BCte_Zinnia_elegans_stack15_20190722-RM-7222254.jpg",
+            "mainEntityOfPage": "https://rayaantasnim.github.io/plantipedia-clone/plants/zinnia.html",
+            "inLanguage": "en",
+            "articleSection": "Flowering Plant",
+            "keywords": "Zinnia, Zinnia elegans, Common Zinnia, Youth-and-Age, Flowering Plant, Asteraceae, Plantipedia, botany, plant care, botanical classification",
+            "author": {
+              "@type": "Person",
+              "name": "Rayaan Tasnim"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Plantipedia",
+              "url": "https://rayaantasnim.github.io/plantipedia-clone/"
+            },
+            "about": {
+              "@type": "Thing",
+              "name": "Zinnia",
+              "alternateName": [
+                "Zinnia elegans",
+                "Common Zinnia",
+                "Youth-and-Age"
+              ],
+              "description": "A sun-loving flowering plant producing bright, long-lasting blooms."
             }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Flowering Plants",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/explore.html?category=flowering-plants"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Zinnia",
+                "item": "https://rayaantasnim.github.io/plantipedia-clone/plants/zinnia.html"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the botanical classification and origin of Zinnia?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Its scientific name is Zinnia elegans. It belongs to the botanical family Asteraceae. Plant type: Annual flowering herb. Native range: Mexico."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What sunlight and soil conditions does Zinnia need?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sunlight: Full sun"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How should Zinnia be watered and propagated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Propagation: Seed"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are other common names for Zinnia?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Zinnia (Zinnia elegans) is also known as Common Zinnia, Youth-and-Age."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
 
-            .plant-infobox {
-                position: static;
-                height: auto;
-                max-height: none;
-                overflow: visible;
-                grid-row: 1;
-            }
+  <body id="top" data-plant-theme="zinnia">
+    <!-- Navigation -->
+    <header class="navbar">
+      <a href="../index.html" class="logo brand-logo" aria-label="Plantipedia Home">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0d3523"/>
+          <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+          <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+          <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+          <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../explore.html">Explore</a>
+        <a href="../index.html#categories">Categories</a>
+        <a href="../index.html#about">About</a>
+      </nav>
+      <button
+        type="button"
+        class="nav-search-toggle"
+        aria-label="Search plants"
+        aria-expanded="false"
+        aria-controls="nav-search-drawer"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2"/>
+          <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
 
-            .plant-info-image img {
-                height: 260px;
-            }
-        }
-    
+      <div id="nav-search-drawer" class="nav-search">
+        <form id="nav-search-form" class="nav-search-form" autocomplete="off">
+          <input type="search" id="nav-search-input" class="nav-search-input" placeholder="Search plants..." aria-label="Quick search plants" aria-autocomplete="list" aria-controls="nav-search-results" spellcheck="false">
+          <button type="submit">Go</button>
+          <button type="button" class="nav-search-close" aria-label="Close search">✕</button>
+        </form>
+        <div id="nav-search-results" class="nav-search-results" role="listbox" aria-label="Quick plant suggestions" hidden></div>
+      </div>
+    </header>
+    <main class="article-container">
+      <header class="article-header">
+        <h1>Zinnia</h1>
+        <p class="scientific-name"><em>Zinnia elegans Jacq.</em></p>
+      </header>
+      <div class="article-layout">
+        <article class="article-content">
+          <section id="introduction">
+            <h2>Introduction</h2>
+            <p>Zinnia is a sun-loving annual in the daisy family, Asteraceae. It is widely grown for its vivid, long-lasting flower heads and its ability to provide colour through warm growing seasons.</p>
+            <p>Zinnia is valued for its distinctive appearance and practical horticultural importance. Its growth habit, flowering pattern and preferred conditions vary with climate and cultivar.</p>
+            <figure class="plant-image">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Zinnienbl%C3%BCte_Zinnia_elegans_stack15_20190722-RM-7222254.jpg/960px-Zinnienbl%C3%BCte_Zinnia_elegans_stack15_20190722-RM-7222254.jpg" loading="lazy" alt="Zinnia">
+              <figcaption>A botanical view illustrating the plant's growing environment.</figcaption>
+            </figure>
+          </section>
+          <nav class="article-toc" aria-label="Table of contents">
+            <h3>Contents</h3>
+            <ol>
+              <li><a href="#description">Botanical description</a></li>
+              <li><a href="#classification">Scientific classification</a></li>
+              <li><a href="#habitat">Habitat and distribution</a></li>
+              <li><a href="#ecology">Ecology and pollination</a></li>
+              <li><a href="#uses">Uses and importance</a></li>
+              <li><a href="#cultivation">Cultivation and care</a></li>
+              <li><a href="#facts">Interesting facts</a></li>
+            </ol>
+          </nav>
+          <section id="description">
+            <h2>Botanical description</h2>
+            <p>Plants range from compact bedding forms to tall cut-flower varieties. The leaves are opposite, simple and usually oval to lance-shaped. Flower heads contain central disc florets surrounded by colourful ray florets.</p>
+            <p>Plant size, flower form and foliage characteristics can differ among cultivars and according to growing conditions. For identification, the combination of leaf arrangement, flower structure and growth habit is more useful than flower colour alone.</p>
+          </section>
+          <section id="classification">
+            <h2>Scientific classification</h2>
+            <p>Zinnia belongs to the family <em>Asteraceae</em>. Its accepted botanical name is <em>Zinnia elegans</em>.</p>
+            <ul>
+              <li><strong>Kingdom:</strong> Plantae</li>
+              <li><strong>Clade:</strong> Angiosperms</li>
+              <li><strong>Clade:</strong> Eudicots</li>
+              <li><strong>Order:</strong> Asterales</li>
+              <li><strong>Family:</strong> <em>Asteraceae</em></li>
+              <li><strong>Genus:</strong> <em>Zinnia</em></li>
+              <li><strong>Species:</strong> <em>Zinnia elegans Jacq.</em></li>
+            </ul>
+            <div class="fact-box">
+              <strong>Botanical note:</strong>
+              Cultivated varieties may differ substantially from wild or ancestral forms.
+            </div>
+          </section>
+          <section id="habitat">
+            <h2>Habitat and distribution</h2>
+            <p>Zinnia elegans is native to Mexico and has been developed into many cultivated forms. It is grown in gardens across tropical, subtropical and temperate regions during suitable warm seasons.</p>
+            <p>In cultivation, the plant performs best when its light, moisture and soil requirements are matched to local conditions. In humid tropical climates, drainage and airflow can be especially important.</p>
+          </section>
+          <section id="ecology">
+            <h2>Ecology and pollination</h2>
+            <p>Zinnia flower heads attract butterflies, bees and other flower-visiting insects. Open-centred varieties can make pollen and nectar more accessible to pollinators.</p>
+            <p>Flowering plants can contribute to garden biodiversity by providing food and shelter for insects. Avoid unnecessary pesticide use when flowers are attracting pollinators.</p>
+          </section>
+          <section id="uses">
+            <h2>Uses and importance</h2>
+            <p>Zinnia is primarily valued in horticulture, although its uses vary by species and cultivar.</p>
+            <ul>
+              <li>Cut flowers: long stems and bright flower heads are used in bouquets.</li>
+              <li>Pollinator gardens: flowers provide resources for butterflies and bees.</li>
+              <li>Bedding displays: compact cultivars add strong seasonal colour to garden beds.</li>
+              <li>Container planting: dwarf varieties can be grown in pots and patio planters.</li>
+            </ul>
+          </section>
+          <section id="cultivation">
+            <h2>Cultivation and care</h2>
+            <p>Successful cultivation depends on choosing a suitable site and avoiding extremes of moisture or temperature.</p>
+            <ul>
+              <li>Sunlight: choose an open site with full sun.</li>
+              <li>Soil: grow in fertile, well-drained soil.</li>
+              <li>Water: water at the base and avoid keeping foliage wet for long periods.</li>
+              <li>Spacing: allow good airflow between plants, especially in humid conditions.</li>
+              <li>Deadheading: remove faded flower heads to encourage further flowering.</li>
+              <li>Propagation: sow seeds directly in the growing position after conditions become warm.</li>
+            </ul>
+            <div class="fact-box">
+              <strong>Growing tip:</strong>
+              Observe the plant regularly and adjust watering to the soil's moisture rather than following a rigid daily schedule.
+            </div>
+          </section>
+          <section id="facts">
+            <h2>Interesting facts</h2>
+            <ul>
+              <li>Zinnias are native to Mexico.</li>
+              <li>The flower head is a composite structure made up of many individual florets.</li>
+              <li>They are popular beginner-friendly annuals because they grow readily from seed.</li>
+            </ul>
+          </section>
+        </article>
+        <aside class="plant-infobox">
+          <div class="plant-info-heading">
+            <span>Botanical Profile</span>
+            <h2>Zinnia</h2>
+            <p><em>Zinnia elegans Jacq.</em></p>
+          </div>
+          <div class="plant-info-image">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Zinnia_elegans_with_Bombus_01.JPG/960px-Zinnia_elegans_with_Bombus_01.JPG" alt="Zinnia botanical profile" loading="lazy">
+          </div>
+          <div class="plant-info-details">
+            <div class="info-item">
+              <span>Family</span>
+              <strong>Asteraceae</strong>
+            </div>
+            <div class="info-item">
+              <span>Plant type</span>
+              <strong>Annual flowering herb</strong>
+            </div>
+            <div class="info-item">
+              <span>Native range</span>
+              <strong>Mexico</strong>
+            </div>
+            <div class="info-item">
+              <span>Flower colour</span>
+              <strong>Red, orange, yellow, pink, purple and white</strong>
+            </div>
+            <div class="info-item">
+              <span>Sunlight</span>
+              <strong>Full sun</strong>
+            </div>
+            <div class="info-item">
+              <span>Propagation</span>
+              <strong>Seed</strong>
+            </div>
+            <div class="info-item">
+              <span>Flowering season</span>
+              <strong>Warm season; summer to autumn</strong>
+            </div>
+            <div class="info-item main-uses">
+              <span>Main uses</span>
+              <strong>Cut flowers, pollinator gardens, bedding displays</strong>
+            </div>
+          </div>
+          <div class="plant-info-footer">
+            PLANTIPEDIA • PLANT PROFILE
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="plantipedia-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand-logo brand-logo-footer" aria-label="Plantipedia Home">
+            <svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="16" fill="#0d3523"/>
+              <rect x="2" y="2" width="60" height="60" rx="14" stroke="#a5ff9b" stroke-opacity="0.35" stroke-width="2"/>
+              <path d="M18 46C18 28 29 17 47 17C47 35 36 46 18 46Z" fill="#a5ff9b"/>
+              <path d="M22 42C24 30 31 23 43 21C41 33 34 40 22 42Z" fill="#68d77b"/>
+              <path d="M17 47C24 40 31 33 39 25" stroke="#061b13" stroke-width="3.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-wordmark"><strong>plant</strong>ipedia</span>
+          </a>
+          <p>Discover the beauty, diversity, and importance of the plant kingdom. Explore nature, one plant at a time.</p>
+        </div>
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="../index.html">Home</a>
+          <a href="../explore.html">All Plants (107)</a>
+          <a href="../index.html#categories">Categories</a>
+          <a href="../index.html#about">About</a>
+        </div>
+        <div class="footer-links">
+          <h3>Featured Species</h3>
+          <a href="../plants/ixora.html">Ixora</a>
+          <a href="../plants/mango.html">Mango</a>
+          <a href="../plants/rose.html">Rose</a>
+          <a href="#top">Back to Top ↑</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Plantipedia. All rights reserved.</p>
+        <span>Made for nature lovers 🌱</span>
+      </div>
+    </footer>
 
-        /* Plantipedia article footer */
-
-        .plantipedia-footer {
-            position: relative;
-            margin-top: 100px;
-            padding: 55px 8% 20px;
-            background: linear-gradient(135deg, #04150e, #09291b, #061b13);
-            border-top: 1px solid rgba(165, 255, 155, 0.18);
-            overflow: hidden;
-        }
-
-        .plantipedia-footer::before {
-            content: "";
-            position: absolute;
-            width: 300px;
-            height: 300px;
-            top: -180px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: rgba(104, 215, 123, 0.10);
-            filter: blur(80px);
-            border-radius: 50%;
-            pointer-events: none;
-        }
-
-        .footer-main {
-            position: relative;
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr;
-            gap: 60px;
-            max-width: 1150px;
-            margin: auto;
-            padding-bottom: 45px;
-        }
-
-        .footer-brand h2 {
-            color: #a5ff9b;
-            font-size: 28px;
-            font-weight: 700;
-            letter-spacing: 1px;
-            margin-bottom: 16px;
-        }
-
-        .footer-brand p {
-            max-width: 350px;
-            color: #a9c4b0;
-            font-size: 14px;
-            line-height: 1.8;
-        }
-
-        .footer-links {
-            display: flex;
-            flex-direction: column;
-            gap: 13px;
-        }
-
-        .footer-links h3 {
-            color: #e8f5e9;
-            font-size: 16px;
-            margin-bottom: 7px;
-        }
-
-        .footer-links a {
-            width: fit-content;
-            color: #a9c4b0;
-            text-decoration: none;
-            font-size: 14px;
-            transition: color 0.3s ease, transform 0.3s ease;
-        }
-
-        .footer-links a:hover {
-            color: #a5ff9b;
-            transform: translateX(5px);
-        }
-
-        .footer-bottom {
-            position: relative;
-            max-width: 1150px;
-            margin: auto;
-            padding-top: 20px;
-            border-top: 1px solid rgba(165, 255, 155, 0.12);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 15px;
-        }
-
-        .footer-bottom p,
-        .footer-bottom span {
-            color: #779582;
-            font-size: 12px;
-            margin: 0;
-        }
-
-        @media (max-width: 700px) {
-            .plantipedia-footer {
-                padding: 45px 7% 20px;
-            }
-
-            .footer-main {
-                grid-template-columns: 1fr 1fr;
-                gap: 35px 25px;
-            }
-
-            .footer-brand {
-                grid-column: 1 / -1;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                text-align: center;
-            }
-        }
-
-        @media (max-width: 400px) {
-            .footer-main {
-                grid-template-columns: 1fr;
-            }
-
-            .footer-brand {
-                grid-column: auto;
-            }
-        }
-
-    
-        /* Keep the Main Uses value compact inside the infobox. */
-        .info-item.main-uses { min-height: 78px; }
-        .info-item.main-uses strong { font-size: 0.72rem; line-height: 1.3; }
-
-</style></head><body>
-        <header class="navbar"><a href="../index.html" class="logo">Plantipedia
-                🌺</a><nav class="nav-links"><a href="../index.html">Home</a><a
-                    href="../index.html#plants">Plants</a><a
-                    href="../index.html#categories">Categories</a><a
-                    href="../index.html#about">About</a></nav></header>
-        <main class="article-container"><header
-                class="article-header"><h1>Zinnia</h1><p
-                    class="scientific-name"><em>Zinnia elegans
-                        Jacq.</em></p></header><div
-                class="article-layout"><article class="article-content"><section
-                        id="introduction">
-                        <h2>Introduction</h2>
-                        <p>Zinnia is a sun-loving annual in the daisy family,
-                            Asteraceae. It is widely grown for its vivid,
-                            long-lasting flower heads and its ability to provide
-                            colour through warm growing seasons.</p>
-                        <p>Zinnia is valued for its distinctive appearance and
-                            practical horticultural importance. Its growth
-                            habit, flowering pattern and preferred conditions
-                            vary with climate and cultivar.</p>
-                        <figure class="plant-image">
-                            <img
-                                src="https://images.ctfassets.net/zma7thmmcinb/1BiKCUWjm5ac3A9toXkBE7/989bedbce52ce31d1308cd2a25938644/zinnia-flower-growing-guide.jpg">
-                            <figcaption>A botanical view illustrating the
-                                plant's growing environment.</figcaption>
-                        </figure>
-                    </section>
-                    <nav class="article-toc"
-                        aria-label="Table of contents"><h3>Contents</h3><ol>
-                            <li><a href="#description">Botanical
-                                    description</a></li><li><a
-                                    href="#classification">Scientific
-                                    classification</a></li><li><a
-                                    href="#habitat">Habitat and
-                                    distribution</a></li><li><a
-                                    href="#ecology">Ecology and
-                                    pollination</a></li><li><a href="#uses">Uses
-                                    and importance</a></li><li><a
-                                    href="#cultivation">Cultivation and
-                                    care</a></li><li><a
-                                    href="#facts">Interesting
-                                    facts</a></li></ol></nav>
-                    <section id="description"><h2>Botanical
-                            description</h2><p>Plants range from compact bedding
-                            forms to tall cut-flower varieties. The leaves are
-                            opposite, simple and usually oval to lance-shaped.
-                            Flower heads contain central disc florets surrounded
-                            by colourful ray florets.</p><p>Plant size, flower
-                            form and foliage characteristics can differ among
-                            cultivars and according to growing conditions. For
-                            identification, the combination of leaf arrangement,
-                            flower structure and growth habit is more useful
-                            than flower colour alone.</p></section>
-                    <section id="classification"><h2>Scientific
-                            classification</h2><p>Zinnia belongs to the family
-                            <em>Asteraceae</em>. Its accepted botanical name is
-                            <em>Zinnia
-                                elegans</em>.</p><ul><li><strong>Kingdom:</strong>
-                                Plantae</li><li><strong>Clade:</strong>
-                                Angiosperms</li><li><strong>Clade:</strong>
-                                Eudicots</li><li><strong>Order:</strong>
-                                Asterales</li><li><strong>Family:</strong>
-                                <em>Asteraceae</em></li><li><strong>Genus:</strong>
-                                <em>Zinnia</em></li><li><strong>Species:</strong>
-                                <em>Zinnia elegans Jacq.</em></li></ul><div
-                            class="fact-box"><strong>Botanical note:</strong>
-                            Cultivated varieties may differ substantially from
-                            wild or ancestral forms.</div></section>
-                    <section id="habitat"><h2>Habitat and
-                            distribution</h2><p>Zinnia elegans is native to
-                            Mexico and has been developed into many cultivated
-                            forms. It is grown in gardens across tropical,
-                            subtropical and temperate regions during suitable
-                            warm seasons.</p><p>In cultivation, the plant
-                            performs best when its light, moisture and soil
-                            requirements are matched to local conditions. In
-                            humid tropical climates, drainage and airflow can be
-                            especially important.</p></section>
-                    <section id="ecology"><h2>Ecology and
-                            pollination</h2><p>Zinnia flower heads attract
-                            butterflies, bees and other flower-visiting insects.
-                            Open-centred varieties can make pollen and nectar
-                            more accessible to pollinators.</p><p>Flowering
-                            plants can contribute to garden biodiversity by
-                            providing food and shelter for insects. Avoid
-                            unnecessary pesticide use when flowers are
-                            attracting pollinators.</p></section>
-                    <section id="uses"><h2>Uses and importance</h2><p>Zinnia is
-                            primarily valued in horticulture, although its uses
-                            vary by species and cultivar.</p><ul><li>Cut
-                                flowers: long stems and bright flower heads are
-                                used in bouquets.</li>
-                            <li>Pollinator gardens: flowers provide resources
-                                for butterflies and bees.</li>
-                            <li>Bedding displays: compact cultivars add strong
-                                seasonal colour to garden beds.</li>
-                            <li>Container planting: dwarf varieties can be grown
-                                in pots and patio planters.</li></ul></section>
-                    <section id="cultivation"><h2>Cultivation and
-                            care</h2><p>Successful cultivation depends on
-                            choosing a suitable site and avoiding extremes of
-                            moisture or temperature.</p><ul><li>Sunlight: choose
-                                an open site with full sun.</li>
-                            <li>Soil: grow in fertile, well-drained soil.</li>
-                            <li>Water: water at the base and avoid keeping
-                                foliage wet for long periods.</li>
-                            <li>Spacing: allow good airflow between plants,
-                                especially in humid conditions.</li>
-                            <li>Deadheading: remove faded flower heads to
-                                encourage further flowering.</li>
-                            <li>Propagation: sow seeds directly in the growing
-                                position after conditions become
-                                warm.</li></ul><div
-                            class="fact-box"><strong>Growing tip:</strong>
-                            Observe the plant regularly and adjust watering to
-                            the soil's moisture rather than following a rigid
-                            daily schedule.</div></section>
-                    <section id="facts"><h2>Interesting
-                            facts</h2><ul><li>Zinnias are native to Mexico.</li>
-                            <li>The flower head is a composite structure made up
-                                of many individual florets.</li>
-                            <li>They are popular beginner-friendly annuals
-                                because they grow readily from
-                                seed.</li></ul></section></article>
-                <aside class="plant-infobox"><div
-                        class="plant-info-heading"><span>Botanical
-                            Profile</span><h2>Zinnia</h2><p><em>Zinnia elegans
-                                Jacq.</em></p></div><div
-                        class="plant-info-image"><img
-                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrG3A99QNWtsveCwCjrs6fCuXyURXbcfESaOtWw5Y4EM8GItY0z__jGlg&s=10"
-                            alt="Zinnia botanical profile"
-                            loading="lazy"></div><div
-                        class="plant-info-details"><div
-                            class="info-item"><span>Family</span><strong>Asteraceae</strong></div>
-                        <div class="info-item"><span>Plant
-                                type</span><strong>Annual flowering
-                                herb</strong></div>
-                        <div class="info-item"><span>Native
-                                range</span><strong>Mexico</strong></div>
-                        <div class="info-item"><span>Flower
-                                colour</span><strong>Red, orange, yellow, pink,
-                                purple and white</strong></div>
-                        <div class="info-item"><span>Sunlight</span><strong>Full
-                                sun</strong></div>
-                        <div
-                            class="info-item"><span>Propagation</span><strong>Seed</strong></div>
-                        <div class="info-item"><span>Flowering
-                                season</span><strong>Warm season; summer to
-                                autumn</strong></div>
-                        <div class="info-item main-uses"><span>Main
-                                uses</span><strong>Cut flowers, pollinator
-                                gardens, bedding
-                                displays</strong></div></div><div
-                        class="plant-info-footer">PLANTIPEDIA • PLANT
-                        PROFILE</div></aside></div></main>
-        <footer class="plantipedia-footer"><div class="footer-main"><div
-                    class="footer-brand"><h2>plantipedia 🌿</h2><p>Discover the
-                        beauty, diversity, and importance of the plant kingdom.
-                        Explore nature, one plant at a time.</p></div><div
-                    class="footer-links"><h3>Explore</h3><a
-                        href="../index.html">Home</a><a
-                        href="../index.html#plants">Plants</a><a
-                        href="../index.html#categories">Categories</a></div><div
-                    class="footer-links"><h3>Discover</h3><a
-                        href="../index.html#about">About Plantipedia</a><a
-                        href="#top">Back to Top ↑</a></div></div><div
-                class="footer-bottom"><p>© 2026 Plantipedia. All rights
-                    reserved.</p><span>Made for nature lovers
-                    🌱</span></div></footer><script
-            src="../script.js"></script></body></html>
+    <script type="module" src="../src/main.js"></script>
+  </body>
+</html>
